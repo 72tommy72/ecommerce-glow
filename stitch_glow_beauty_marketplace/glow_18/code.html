@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;font-family:'IBM Plex Sans Arabic','Plus Jakarta Sans',sans-serif;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-background": "#281812", "surface": "#fff8f6", "on-secondary": "#ffffff", "surface-bright": "#fff8f6", "on-tertiary-fixed-variant": "#544600", "tertiary": "#705d00", "on-surface-variant": "#57423b", "inverse-primary": "#ffb59c", "inverse-on-surface": "#ffede8", "secondary-container": "#9deee4", "primary-fixed": "#ffdbcf", "surface-variant": "#fbdcd2", "error": "#ba1a1a", "primary": "#a43c12", "on-primary-fixed-variant": "#822800", "tertiary-container": "#c1a200", "primary-fixed-dim": "#ffb59c", "surface-container": "#ffe9e3", "on-secondary-fixed-variant": "#00504a", "on-error": "#ffffff", "tertiary-fixed-dim": "#e9c400", "inverse-surface": "#3f2c26", "on-error-container": "#93000a", "on-tertiary-fixed": "#221b00", "secondary": "#016a62", "on-secondary-fixed": "#00201d", "on-primary-fixed": "#380c00", "on-secondary-container": "#0c6f66", "surface-container-low": "#fff1ec", "surface-container-high": "#ffe2d9", "surface-dim": "#f2d3ca", "error-container": "#ffdad6", "secondary-fixed": "a0f1e7", "on-tertiary": "#ffffff", "outline": "#8b7169", "surface-container-highest": "#fbdcd2", "secondary-fixed-dim": "#84d5cb", "background": "#fff8f6", "tertiary-fixed": "#ffe16e", "surface-container-lowest": "#ffffff", "on-tertiary-container": "#463900", "surface-tint": "#a43c12", "on-primary-container": "#6c2000", "outline-variant": "#dec0b6", "primary-container": "#ff7f50", "on-primary": "#ffffff", "on-surface": "#281812" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xs": "0.25rem", "space-sm": "0.5rem", "margin-mobile": "1rem", "margin": "1.5rem", "space-lg": "1.5rem", "space-md": "1rem", "space-xl": "2rem", "gutter-mobile": "0.75rem", "gutter": "1rem" }, fontFamily: { "headline-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"] }, fontSize: { "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "30px", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "700" }], "display-lg": ["34px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-lg": ["26px", { "lineHeight": "38px", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface flex flex-col min-h-screen selection:bg-primary-container selection:text-on-primary"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)]"><div class="h-16 px-margin-mobile flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="رجوع" class="w-11 h-11 -mr-2 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container-low transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_forward</span></button><h1 class="font-headline-md text-headline-md text-on-surface tracking-tight truncate max-w-[200px]">Search Results</h1></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="flex flex-col relative w-full pt-16 pb-safe bg-surface min-h-screen"><div class="flex flex-col w-full text-on-surface">
+<!-- Interactive Search Query Strip -->
+<section class="px-margin-mobile pt-space-xs pb-space-sm w-full">
+<div class="relative flex items-center bg-surface-container-low rounded-full px-space-md py-space-xs shadow-sm transition-all focus-within:bg-surface-container-lowest focus-within:shadow-md">
+<span class="material-symbols-outlined text-primary text-[22px] ml-space-xs select-none">search</span>
+<input aria-label="ابحثي عن تصاميم، فساتين، أو براندات" class="w-full bg-transparent border-0 outline-none font-body-lg text-body-lg text-on-surface placeholder:text-on-surface-variant pr-space-xs pl-space-lg text-right" id="search-input" type="text" value="فستان كتان"/>
+<button aria-label="مسح البحث" class="absolute left-3 w-8 h-8 rounded-full bg-surface-variant/60 flex items-center justify-center text-on-surface-variant hover:bg-surface-variant transition-colors" onclick="clearSearchInput()" type="button">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+</section>
+<!-- Query Summary & Smart Did-You-Mean Delight Banner -->
+<section class="px-margin-mobile flex flex-col gap-space-xs mb-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs min-w-0">
+<h2 class="font-headline-sm text-headline-sm text-on-surface truncate">نتائج البحث عن “فستان كتان”</h2>
+</div>
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm whitespace-nowrap">
+        48 قطعة متوفرة
+      </span>
+</div>
+<!-- Suggestion Pill Banner -->
+<div class="flex items-center gap-space-xs bg-surface-container-low px-space-md py-2.5 rounded-xl shadow-[0_2px_12px_-2px_rgba(164,60,18,0.04)]">
+<span class="material-symbols-outlined text-primary text-[18px] select-none animate-pulse">auto_awesome</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        هل تقصد: 
+        <button class="font-label-lg text-label-lg text-primary hover:underline underline-offset-4 mr-1" onclick="applySuggestion('فستان كتان ريفييرا مطرز')" type="button">
+          فستان كتان ريفييرا مطرز؟
+        </button>
+</p>
+</div>
+</section>
+<!-- Sticky Controls Strip: Tabs, Sort & Filter Triggers -->
+<div class="sticky top-16 z-40 bg-surface/90 backdrop-blur-md pb-space-xs shadow-[0_4px_16px_-4px_rgba(164,60,18,0.06)]">
+<!-- Category Tabs -->
+<div class="flex items-center px-margin-mobile space-x-reverse space-x-6 border-b border-surface-container-high/60">
+<button aria-current="page" class="relative pb-2.5 font-label-lg text-label-lg text-primary flex items-center gap-1.5">
+<span>المنتجات</span>
+<span class="px-1.5 py-0.5 rounded-full bg-primary-container/20 text-primary font-label-sm text-label-sm">48</span>
+<span class="absolute bottom-0 inset-x-0 h-0.5 bg-primary rounded-full"></span>
+</button>
+<button class="relative pb-2.5 font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface flex items-center gap-1.5 transition-colors">
+<span>البراندات</span>
+<span class="px-1.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">4</span>
+</button>
+<button class="relative pb-2.5 font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface flex items-center gap-1.5 transition-colors">
+<span>البائعين</span>
+<span class="px-1.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">6</span>
+</button>
+</div>
+<!-- Quick Filters & Sort Bar -->
+<div class="flex items-center justify-between px-margin-mobile pt- space-sm gap-space-xs mt-2">
+<!-- Filter Button with badge -->
+<button aria-label="تصفية النتائج" class="h-10 px-3.5 rounded-full bg-surface-container flex items-center gap-2 hover:bg-surface-container-high transition-transform active:scale-95" onclick="toggleFilterDrawer(true)" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">tune</span>
+<span class="font-label-lg text-label-lg text-on-surface">الفلاتر</span>
+<span class="w-5 h-5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center justify-center">2</span>
+</button>
+<!-- Sort Selection dropdown -->
+<div class="relative flex items-center">
+<label class="sr-only" for="sort-select">ترتيب النتائج</label>
+<div class="h-10 px-3 rounded-full bg-surface-container-low flex items-center gap-1.5 text-on-surface hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">swap_vert</span>
+<select class="bg-transparent font-label-md text-label-md text-on-surface outline-none cursor-pointer appearance-none pl-5 pr-1 py-1" id="sort-select">
+<option value="rating">الأعلى تقييماً</option>
+<option value="newest">الأحدث وصولاً</option>
+<option value="price_asc">السعر: من الأقل للأعلى</option>
+<option value="price_desc">السعر: من الأعلى للأقل</option>
+</select>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant pointer-events-none -mr-4">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Active Filter Chips Carousel -->
+<section class="flex items-center gap-2 px-margin-mobile py-2.5 overflow-x-auto no-scrollbar w-full">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm whitespace-nowrap">
+<span>المقاس: M</span>
+<button aria-label="حذف فلتر المقاس" class="w-4 h-4 flex items-center justify-center rounded-full hover:bg-primary/20" onclick="this.parentElement.remove()">
+<span class="material-symbols-outlined text-[12px]">close</span>
+</button>
+</div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary/10 text-secondary font-label-sm text-label-sm whitespace-nowrap">
+<span>شحن فوري للساحل ⚡</span>
+<button aria-label="حذف فلتر الشحن" class="w-4 h-4 flex items-center justify-center rounded-full hover:bg-secondary/20" onclick="this.parentElement.remove()">
+<span class="material-symbols-outlined text-[12px]">close</span>
+</button>
+</div>
+<button class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary underline underline-offset-2 whitespace-nowrap px-1" onclick="clearAllFilters()">
+      مسح الكل
+    </button>
+</section>
+<!-- 2-Column Luxury Summer Dress Grid -->
+<section class="px-margin-mobile py-space-xs grid grid-cols-2 gap-gutter-mobile w-full">
+<!-- Product 1 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_16px_-2px_rgba(164,60,18,0.06)] group">
+<div class="relative w-full aspect-[3/4] bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Editorial fashion photography of a sun-kissed woman in an ivory resort linen dress with handcrafted delicate seashell embroidery, warm golden beach background in Alexandria North Coast, crisp sunlight, warm terracotta accents, high fashion editorial look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKf1OJs7OOaYvdkk6HsJEKKy5TF8vA0Im3gF6kis9Pcs7tO3C3JtfZmD5sfNdUDCw2rftK6zU17xnPrrnzN0Usg4jOZmKA5nx38XWBMdZ55U5QGMUbFJUqzQrlUkDlQ0hdoHZwf5UPoNmv3IhPXz4UDMtSvwRemOL-XRsfYh_272-0993J0DqPkuUMdVx71G5EQpG-ZUJqXYYcPstedzysGFdbcyH0sGfYB4zntGg"/>
+<!-- Wishlist toggle -->
+<button aria-label="إضافة للمفضلة" class="absolute top-2.5 left-2.5 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary transition-all active:scale-90" onclick="toggleWishlist(this)">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<!-- Immediate shipping badge -->
+<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-secondary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">bolt</span>
+<span>شحن فوري للساحل</span>
+</span>
+</div>
+<div class="p-2.5 flex flex-col justify-between flex-1">
+<div class="flex flex-col">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">دار كنعان</span>
+<div class="flex items-center gap-0.5 text-tertiary">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm font-bold">4.9</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">(128)</span>
+</div>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface line-clamp-2 leading-tight">فستان كتان ريفييرا مطرز بالأصداف</h3>
+</div>
+<div class="mt-2.5 flex items-baseline justify-between">
+<div class="flex items-baseline gap-1.5">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">1,850</span>
+<span class="font-label-sm text-label-sm text-primary">ج.م</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-through text-[11px]">2,200</span>
+</div>
+<button aria-label="إضافة سريعة للسلة" class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-colors" onclick="quickAddNotify(this)">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Product 2 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_16px_-2px_rgba(164,60,18,0.06)] group">
+<div class="relative w-full aspect-[3/4] bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern Mediterranean fashion model wearing an airy sage turquoise tinted pure linen summer dress against warm sand dunes, sunlight catching fabric texture, minimal luxurious styling, resort chic in Egypt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyP-ilxjErlwaPyolAXyiBpKT-LV32E7DEeMNh_ejf8-8Tj62hkpJWqRxcgKNMhkbVA4f4feiXK-RbKXa9X3QGTlVMJzcbNwSQPJzcYPxfYbtGFe1hbeJLGiI0wfUUHMj_i_bqRX6Mljat7laq1a3annUYz6nuasraJ2c95W9hcfcrelDYi6dWk7fPf2oujP59Q1GEyuNZWCWktMjoF61699o31XAx7WpYQhd7JcM"/>
+<button aria-label="إضافة للمفضلة" class="absolute top-2.5 left-2.5 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary transition-all active:scale-90" onclick="toggleWishlist(this)">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-full bg-secondary-container/90 backdrop-blur-sm text-on-secondary-container font-label-sm text-label-sm">
+          تصميم حصري
+        </span>
+</div>
+<div class="p-2.5 flex flex-col justify-between flex-1">
+<div class="flex flex-col">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Sol Riviera</span>
+<div class="flex items-center gap-0.5 text-tertiary">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm font-bold">4.8</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">(94)</span>
+</div>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface line-clamp-2 leading-tight">فستان لاجون صيفي كتان نقي</h3>
+</div>
+<div class="mt-2.5 flex items-baseline justify-between">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">1,450</span>
+<span class="font-label-sm text-label-sm text-primary">ج.م</span>
+</div>
+<button aria-label="إضافة سريعة للسلة" class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-colors" onclick="quickAddNotify(this)">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Product 3 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_16px_-2px_rgba(164,60,18,0.06)] group">
+<div class="relative w-full aspect-[3/4] bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Editorial lookbook image of an elegant relaxed beige bohemian linen caftan on an Egyptian model standing on a sun-drenched sunlit patio with terracotta tiles, Mediterranean architectural arches, soft breezy light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuiMoRjTVxT117iQZ0N0DpmZUUfR7xMyfyoRstDjZCDPbQEP9OpjikWy9X40XbruuPJEoRFrF9-suXaYxYOSB6m2a9chw1aKdKtDIqabkdwrHSRQ6vX_IEQeO7GasaqCIT9R5Qda5e8QxxtPuIG4v0MfxU4Q9gEmdyQcYqreK_lyoN_PBkQux9S9Rx_GEMdqWqibTkxP2UfJLz7Broq1qXela8T4fveZcc_bIASik"/>
+<button aria-label="إضافة للمفضلة" class="absolute top-2.5 left-2.5 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary transition-all active:scale-90" onclick="toggleWishlist(this)">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="p-2.5 flex flex-col justify-between flex-1">
+<div class="flex flex-col">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">أزياء مارينا</span>
+<div class="flex items-center gap-0.5 text-tertiary">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm font-bold">4.7</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">(52)</span>
+</div>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface line-clamp-2 leading-tight">قفطان كتان بوهيمي بيج هادئ</h3>
+</div>
+<div class="mt-2.5 flex items-baseline justify-between">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">1,600</span>
+<span class="font-label-sm text-label-sm text-primary">ج.م</span>
+</div>
+<button aria-label="إضافة سريعة للسلة" class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-colors" onclick="quickAddNotify(this)">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Product 4 -->
+<article class="flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_16px_-2px_rgba(164,60,18,0.06)] group">
+<div class="relative w-full aspect-[3/4] bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="High fashion photography of a sun-kissed woman wearing a structured coral one-shoulder linen beach cocktail dress beside sparkling turquoise sea water, warm sunset golden hour lighting, clean minimalist composition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUn2hYzro0z2nMhIftkvod382pDnG46sKKr2nY2xFm2Fj-4nOee2uoJWw_s4_7gCP3FLSJBLnqW6NbKUbmyMp_IYho-9-5MufKNeV1tjjHPueWlh37b6s3efmugO94JLsfuuiWoIl-JimRJ7V266Z4-Bt56QDIH8RX6tB7tddJuVqve9jg5TrvXb6eYoq9b_MS8h3hJsuXvsU5PnRcdR2u-T8h4ge7i2uAb25FA-U"/>
+<button aria-label="إضافة للمفضلة" class="absolute top-2.5 left-2.5 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary transition-all active:scale-90" onclick="toggleWishlist(this)">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm flex items-center gap-0.5">
+          خصم صيفي
+        </span>
+</div>
+<div class="p-2.5 flex flex-col justify-between flex-1">
+<div class="flex flex-col">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Glow Resort</span>
+<div class="flex items-center gap-0.5 text-tertiary">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm font-bold">5.0</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">(31)</span>
+</div>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface line-clamp-2 leading-tight">فستان شاطئ بكتف واحد وعقدة</h3>
+</div>
+<div class="mt-2.5 flex items-baseline justify-between">
+<div class="flex items-baseline gap-1.5">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">2,100</span>
+<span class="font-label-sm text-label-sm text-primary">ج.م</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-through text-[11px]">2,600</span>
+</div>
+<button aria-label="إضافة سريعة للسلة" class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-colors" onclick="quickAddNotify(this)">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</article>
+</section>
+<!-- Editorial Discovery Delight Section: Empty State Simulation & Recommendation Box -->
+<section class="mt-space-lg mx-margin-mobile mb-space-xl p-space-lg bg-surface-container-low rounded-2xl flex flex-col items-center text-center shadow-[0_8px_24px_-4px_rgba(164,60,18,0.05)]">
+<div class="w-14 h-14 rounded-full bg-surface-container-high flex items-center justify-center mb-space-sm text-primary">
+<span class="material-symbols-outlined text-[28px]">travel_explore</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-1">مفيش نتائج تطابق بحثك بدقة؟</h4>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-[280px] mb-space-md">
+      جربي استكشاف مجموعات الساحل الصيفية أو تصفحي التصاميم الأكثر طلباً هذا الأسبوع.
+    </p>
+<!-- Suggested category chips -->
+<div class="flex flex-wrap items-center justify-center gap-2 mb-space-lg">
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-lowest font-label-md text-label-md text-on-surface hover:text-primary transition-colors shadow-sm" onclick="applySuggestion('فساتين سهرة صيفية')">
+        فساتين سهرة صيفية 🐚
+      </button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-lowest font-label-md text-label-md text-on-surface hover:text-primary transition-colors shadow-sm" onclick="applySuggestion('أطقم كتان للشاطئ')">
+        أطقم كتان للشاطئ 🌊
+      </button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-lowest font-label-md text-label-md text-on-surface hover:text-primary transition-colors shadow-sm" onclick="applySuggestion('اكسسوارات صدف')">
+        إكسسوارات صدف
+      </button>
+</div>
+<button class="w-full py-3.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-md active:scale-95 transition-all flex items-center justify-center gap-2" onclick="resetToBrowseAll()" type="button">
+<span>تصفح كل التشكيلة</span>
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+</button>
+</section>
+<!-- Interactive Filter Bottom Sheet Drawer (Backdrop + Container) -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/40 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300" id="filter-drawer-backdrop" onclick="toggleFilterDrawer(false)"></div>
+<div class="fixed inset-x-0 bottom-0 z-50 max-h-[751px] bg-surface-container-lowest rounded-t-[28px] shadow-[0_-8px_32px_rgba(40,24,18,0.15)] flex flex-col translate-y-full transition-transform duration-300 ease-out" id="filter-drawer">
+<!-- Drawer Handle & Header -->
+<div class="px-margin-mobile pt-3 pb-2 flex flex-col items-center border-b border-surface-container-high/60">
+<div class="w-12 h-1.5 rounded-full bg-outline-variant mb-3"></div>
+<div class="w-full flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">tune</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">تصفية النتائج</h3>
+</div>
+<button aria-label="إغلاق التصفية" class="w-9 h-9 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors" onclick="toggleFilterDrawer(false)">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+</div>
+<!-- Scrollable Filter Content -->
+<div class="px-margin-mobile py-space-md flex flex-col gap-space-lg overflow-y-auto no-scrollbar">
+<!-- Size Filter Group -->
+<fieldset class="flex flex-col gap-2">
+<legend class="font-label-lg text-label-lg text-on-surface mb-1">المقاس</legend>
+<div class="flex items-center gap-2">
+<label class="cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<span class="w-12 h-10 rounded-xl bg-surface-container-low text-on-surface peer-checked:bg-primary peer-checked:text-on-primary font-label-lg text-label-lg flex items-center justify-center transition-all">
+              XS
+            </span>
+</label>
+<label class="cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<span class="w-12 h-10 rounded-xl bg-surface-container-low text-on-surface peer-checked:bg-primary peer-checked:text-on-primary font-label-lg text-label-lg flex items-center justify-center transition-all">
+              S
+            </span>
+</label>
+<label class="cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<span class="w-12 h-10 rounded-xl bg-surface-container-low text-on-surface peer-checked:bg-primary peer-checked:text-on-primary font-label-lg text-label-lg flex items-center justify-center transition-all">
+              M
+            </span>
+</label>
+<label class="cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<span class="w-12 h-10 rounded-xl bg-surface-container-low text-on-surface peer-checked:bg-primary peer-checked:text-on-primary font-label-lg text-label-lg flex items-center justify-center transition-all">
+              L
+            </span>
+</label>
+<label class="cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<span class="w-12 h-10 rounded-xl bg-surface-container-low text-on-surface peer-checked:bg-primary peer-checked:text-on-primary font-label-lg text-label-lg flex items-center justify-center transition-all">
+              XL
+            </span>
+</label>
+</div>
+</fieldset>
+<!-- Color Filter Group -->
+<fieldset class="flex flex-col gap-2">
+<legend class="font-label-lg text-label-lg text-on-surface mb-1">اللون المفضل</legend>
+<div class="flex items-center gap-3">
+<label class="cursor-pointer flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-low peer-checked:bg-surface-container transition-colors">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<span class="w-4 h-4 rounded-full bg-[#E5D7C5]"></span>
+<span class="font-label-md text-label-md text-on-surface">رملي</span>
+</label>
+<label class="cursor-pointer flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-low">
+<input class="sr-only peer" type="checkbox"/>
+<span class="w-4 h-4 rounded-full bg-[#FFFFFF] shadow-sm"></span>
+<span class="font-label-md text-label-md text-on-surface">أبيض عاجي</span>
+</label>
+<label class="cursor-pointer flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-low">
+<input class="sr-only peer" type="checkbox"/>
+<span class="w-4 h-4 rounded-full bg-[#FF7F50]"></span>
+<span class="font-label-md text-label-md text-on-surface">مرجاني</span>
+</label>
+</div>
+</fieldset>
+<!-- Price Range Slider Simulation -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface">السعر الأقصى</span>
+<span class="font-label-lg text-label-lg text-primary" id="price-output">حتى 2,500 ج.م</span>
+</div>
+<input class="w-full h-2 bg-surface-container-high rounded-lg appearance-none cursor-pointer accent-primary" id="price-range" max="5000" min="800" oninput="updatePriceText(this.value)" step="100" type="range" value="2500"/>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span>800 ج.م</span>
+<span>5,000+ ج.م</span>
+</div>
+</div>
+<!-- Immediate Shipping Toggle Switch -->
+<div class="flex items-center justify-between p-space-sm rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">شحن فوري للساحل</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">استلام خلال 24 ساعة في مارينا والساحل</span>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface rtl:peer-checked:after:-translate-x-full peer-checked:after:bg-on-secondary after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-on-surface-variant after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+<!-- Drawer Sticky Action Buttons -->
+<div class="p-margin-mobile bg-surface-container-lowest border-t border-surface-container-high/60 flex items-center gap-space-sm">
+<button class="flex-1 py-3 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-sm active:scale-95 transition-transform text-center" onclick="toggleFilterDrawer(false)" type="button">
+        عرض 48 نتيجة
+      </button>
+<button class="px-5 py-3 rounded-full bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg active:scale-95 transition-transform" onclick="resetDrawerFilters()" type="button">
+        إعادة ضبط
+      </button>
+</div>
+</div>
+<!-- Notification Toast feedback for instant add delight -->
+<div class="fixed bottom-6 inset-x-margin-mobile z-50 bg-inverse-surface text-inverse-on-surface py-3 px-space-md rounded-full shadow-lg flex items-center justify-between opacity-0 pointer-events-none transition-all duration-300 translate-y-4" id="glow-toast">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-container text-[20px]">check_circle</span>
+<span class="font-label-md text-label-md" id="toast-text">تمت إضافة الفستان إلى حقيبتك</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary-fixed underline cursor-pointer">عرض الحقيبة</span>
+</div>
+</div>
+<script>
+  function clearSearchInput() {
+    const input = document.getElementById('search-input');
+    if (input) {
+      input.value = '';
+      input.focus();
+    }
+  }
+
+  function applySuggestion(keyword) {
+    const input = document.getElementById('search-input');
+    if (input) {
+      input.value = keyword;
+    }
+    showToast('جاري تحديث النتائج لـ "' + keyword + '" ✨');
+  }
+
+  function resetToBrowseAll() {
+    const input = document.getElementById('search-input');
+    if (input) input.value = '';
+    showToast('تصفح جميع الموديلات والفساتين الصيفية 👗');
+  }
+
+  function toggleFilterDrawer(open) {
+    const drawer = document.getElementById('filter-drawer');
+    const backdrop = document.getElementById('filter-drawer-backdrop');
+    if (!drawer || !backdrop) return;
+
+    if (open) {
+      backdrop.classList.remove('opacity-0', 'pointer-events-none');
+      backdrop.classList.add('opacity-100', 'pointer-events-auto');
+      drawer.classList.remove('translate-y-full');
+      drawer.classList.add('translate-y-0');
+      document.body.style.overflow = 'hidden';
+    } else {
+      backdrop.classList.add('opacity-0', 'pointer-events-none');
+      backdrop.classList.remove('opacity-100', 'pointer-events-auto');
+      drawer.classList.add('translate-y-full');
+      drawer.classList.remove('translate-y-0');
+      document.body.style.overflow = '';
+    }
+  }
+
+  function updatePriceText(val) {
+    const out = document.getElementById('price-output');
+    if (out) {
+      out.textContent = 'حتى ' + Number(val).toLocaleString('ar-EG') + ' ج.م';
+    }
+  }
+
+  function resetDrawerFilters() {
+    const range = document.getElementById('price-range');
+    if (range) {
+      range.value = 2500;
+      updatePriceText(2500);
+    }
+    showToast('تمت إعادة ضبط الفلاتر');
+  }
+
+  function clearAllFilters() {
+    showToast('تمت إزالة الفلاتر المطبقة');
+  }
+
+  function toggleWishlist(btn) {
+    const icon = btn.querySelector('.material-symbols-outlined');
+    if (!icon) return;
+    const isFilled = icon.style.fontVariationSettings && icon.style.fontVariationSettings.includes("'FILL' 1");
+    if (isFilled) {
+      icon.style.fontVariationSettings = "'FILL' 0";
+      icon.classList.remove('text-primary');
+    } else {
+      icon.style.fontVariationSettings = "'FILL' 1";
+      icon.classList.add('text-primary');
+      showToast('أضيف إلى قائمة أمنياتك للصيف ❤️');
+    }
+  }
+
+  function quickAddNotify(btn) {
+    btn.classList.add('scale-125');
+    setTimeout(() => btn.classList.remove('scale-125'), 180);
+    showToast('تمت إضافة المقاس M إلى حقيبة التسوق ✨');
+  }
+
+  function showToast(message) {
+    const toast = document.getElementById('glow-toast');
+    const toastText = document.getElementById('toast-text');
+    if (!toast || !toastText) return;
+
+    toastText.textContent = message;
+    toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+    toast.classList.add('opacity-100', 'pointer-events-auto', 'translate-y-0');
+
+    setTimeout(() => {
+      toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+      toast.classList.remove('opacity-100', 'pointer-events-auto', 'translate-y-0');
+    }, 2800);
+  }
+</script></main></body></html>

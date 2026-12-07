@@ -1,0 +1,44 @@
+# Development stack: source mounted, hot reload, a local mailbox, no Nginx.
+services:
+  api:
+    build:
+      context: .
+      target: build
+    command: npm run dev
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    environment:
+      - NODE_ENV=development
+      - CONNECTED_WITH_DB=mongodb://mongo:27017/ecommerce?replicaSet=rs0
+      # MailHog speaks SMTP without credentials, so registration works locally.
+      - SMTP_HOST=mailhog
+      - SMTP_PORT=1025
+    volumes:
+      - ./src:/app/src
+      - ./scripts:/app/scripts
+      - /app/node_modules
+    depends_on:
+      mongo:
+        condition: service_healthy
+
+  mongo:
+    image: mongo:7
+    command: ["--replSet", "rs0", "--bind_ip_all"]
+    ports:
+      - "27017:27017"
+    healthcheck:
+      test: >
+        mongosh --quiet --eval "
+          try { rs.status().ok } catch (e) { rs.initiate({_id:'rs0',members:[{_id:0,host:'mongo:27017'}]}).ok }
+        "
+      interval: 10s
+      timeout: 10s
+      retries: 12
+
+  mailhog:
+    image: mailhog/mailhog
+    ports:
+      - "1025:1025"
+      - "8025:8025"   # http://localhost:8025 to read what the app sent

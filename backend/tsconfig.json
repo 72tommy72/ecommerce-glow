@@ -1,0 +1,26 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "lib": ["ES2022"],
+        "module": "NodeNext",
+        "moduleResolution": "NodeNext",
+
+        "rootDir": ".",
+        "outDir": "dist",
+
+        "strict": true,
+        "noImplicitOverride": true,
+        "noUncheckedIndexedAccess": false,
+        "exactOptionalPropertyTypes": false,
+        "forceConsistentCasingInFileNames": true,
+
+        "esModuleInterop": true,
+        "allowSyntheticDefaultImports": true,
+        "resolveJsonModule": true,
+        "skipLibCheck": true,
+        "sourceMap": true,
+        "declaration": false
+    },
+    "include": ["src/**/*", "api/**/*", "scripts/**/*", "docs/**/*"],
+    "exclude": ["node_modules", "dist"]
+}

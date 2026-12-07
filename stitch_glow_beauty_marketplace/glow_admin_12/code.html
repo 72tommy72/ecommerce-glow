@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary-fixed": "#ffe16e", "surface-tint": "#a43c12", "surface-dim": "#f2d3ca", "secondary-fixed-dim": "#84d5cb", "primary-container": "#ff7f50", "secondary-container": "#9deee4", "on-secondary": "#ffffff", "primary": "#a43c12", "on-secondary-container": "#0c6f66", "surface-container-high": "#ffe2d9", "inverse-primary": "#ffb59c", "on-surface-variant": "#57423b", "surface-container-highest": "#fbdcd2", "on-surface": "#281812", "on-primary-container": "#6c2000", "error-container": "#ffdad6", "outline-variant": "#dec0b6", "primary-fixed-dim": "#ffb59c", "on-error-container": "#93000a", "outline": "#8b7169", "on-secondary-fixed": "#00201d", "surface-bright": "#fff8f6", "inverse-surface": "#3f2c26", "on-tertiary-fixed-variant": "#544600", "inverse-on-surface": "#ffede8", "secondary-fixed": "#a0f1e7", "surface-container-lowest": "#ffffff", "surface-container-low": "#fff1ec", "on-tertiary-fixed": "#221b00", "surface-container": "#ffe9e3", "tertiary": "#705d00", "on-tertiary-container": "#463900", "on-primary-fixed": "#380c00", "error": "#ba1a1a", "on-primary": "#ffffff", "surface-variant": "#fbdcd2", "on-error": "#ffffff", "on-tertiary": "#ffffff", "on-background": "#281812", "surface": "#fff8f6", "background": "#fff8f6", "secondary": "#016a62", "on-primary-fixed-variant": "#822800", "tertiary-container": "#c1a200", "primary-fixed": "#ffdbcf", "tertiary-fixed-dim": "#e9c400", "on-secondary-fixed-variant": "#00504a" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "gutter-mobile": "0.75rem", "space-sm": "0.5rem", "space-xl": "2rem", "space-md": "1rem", "space-lg": "1.5rem", "gutter": "1rem", "margin": "1.5rem", "margin-mobile": "1rem" }, "fontFamily": { "headline-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"] }, "fontSize": { "headline-md": ["20px", { "lineHeight": "30px", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "700" }], "headline-lg": ["26px", { "lineHeight": "38px", "fontWeight": "700" }], "display-lg": ["34px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }] } } } }</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed right-0 top-0 h-full w-72 bg-surface-container-low shadow-[0_8px_24px_-4px_rgba(164,60,18,0.08)] z-50 flex flex-col justify-between overflow-y-auto"><div class="flex flex-col p-space-md"><div class="flex items-center gap-space-sm px-space-sm py-space-md mb-space-sm"><div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center shadow-[0_4px_16px_-2px_rgba(164,60,18,0.35)]"><span class="material-symbols-outlined text-on-primary text-[22px]">spa</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-wide">ADMIN GLOW</span><span class="font-label-sm text-label-sm text-on-surface-variant">إدارة المنصة الموحدة</span></div></div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-headline-sm rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.15)]"><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="control-center" href="#">لوحة التحكم المركزية</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="orders-operations" href="#">الطلبات والعمليات</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="returns-exchanges" href="#">المرتجعات والاستبدال</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="products-catalog" href="#">المنتجات والكتالوج</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="vendors-stores" href="#">البائعين والمتاجر</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="customers-shoppers" href="#">العميلات والمتسوقين</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="moderation-reported-content" href="#">رقابة التقييمات والمحتوى المُبلّغ عنه</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="payments-finance" href="#">المدفوعات والمالية</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="content-marketing" href="#">المحتوى والتسويق</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="roles-permissions" href="#">الصلاحيات والمشرفين</a><div class="my-space-xs pt-space-xs border-t border-outline-variant/30"><span class="px-space-md font-label-sm text-label-sm text-outline uppercase tracking-wider block mb-space-xs">الإعدادات المتقدمة</span></div><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="shipping-carriers-zones" href="#">شركات الشحن ومناطق التوصيل</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="tax-currency-settings" href="#">إعدادات الضرائب والعملة</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="audit-logs" href="#">سجل التدقيق والرقابة</a><a aria-current="page" class="flex items-center px-space-md py-space-sm transition-all bg-primary-container text-on-primary-container font-headline-sm rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.15)]" data-path="integrations-system-health" href="#">الربط البرمجي وصحة النظام</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="system-settings" href="#">الإعدادات العامة</a></nav></div><div class="p-space-md m-space-sm rounded-xl bg-surface-container flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-on-surface-variant">حالة النظام: مستقرة</span></div><span class="material-symbols-outlined text-[16px] text-secondary">shield</span></div></aside><div class="pr-72 min-h-screen"><header class="fixed top-0 left-0 right-72 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(164,60,18,0.04)] z-40 flex items-center justify-between px-space-xl"><div class="flex items-center gap-space-md w-96"><div class="relative w-full flex items-center"><span class="material-symbols-outlined absolute right-3 text-on-surface-variant text-[20px]">search</span><input class="w-full bg-surface-container-low text-on-surface placeholder:text-on-surface-variant font-body-sm text-body-sm rounded-full py-space-xs pr-10 pl-12 focus:outline-none focus:ring-1 focus:ring-primary" placeholder="بحث شامل في النظام..." type="text"/><kbd class="absolute left-3 px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface-variant shadow-sm">⌘K</kbd></div><span class="px-space-sm py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm whitespace-nowrap">صيف 2025</span></div><div class="flex items-center gap-space-md"><button class="flex items-center gap-space-xs bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-lg text-label-lg px-space-md py-space-xs rounded-full shadow-[0_4px_16px_-2px_rgba(164,60,18,0.12)] transition-all" type="button"><span class="material-symbols-outlined text-[18px]">add</span><span>إجراء جديد</span></button><div class="relative flex items-center justify-center"><button class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-on-surface-variant text-[20px]">notifications</span></button><span class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-error text-on-error font-label-sm text-label-sm flex items-center justify-center font-bold">3</span></div><div class="flex items-center gap-space-sm pr-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="flex flex-col text-right"><span class="font-label-lg text-label-lg text-on-surface leading-tight">م. أحمد كمال</span><span class="font-label-sm text-label-sm text-primary">مدير العمليات والنظام SUPER</span></div></div></div></header><main class="w-full pt-16 px-space-xl pb-space-xl bg-surface"><div class="flex flex-col w-full">
+<!-- Subtle Mediterranean Top Glow Decorator (Absolute within relative wrapper) -->
+<div class="relative w-full">
+<div class="absolute -top-12 right-1/4 w-96 h-48 bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute -top-10 left-1/3 w-80 h-40 bg-secondary/10 rounded-full blur-3xl pointer-events-none"></div>
+<!-- Breadcrumb Hierarchy -->
+<div class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant mb-space-md">
+<span class="hover:text-primary transition-colors cursor-pointer">الإدارة المركزية</span>
+<span class="material-symbols-outlined text-[14px] text-outline-variant">chevron_left</span>
+<span class="hover:text-primary transition-colors cursor-pointer">الإعدادات المتقدمة</span>
+<span class="material-symbols-outlined text-[14px] text-outline-variant">chevron_left</span>
+<span class="text-primary font-headline-sm text-label-md">الربط البرمجي وصحة النظام</span>
+</div>
+<!-- Incident Banner State (Amber/Yellow-Coral Notice) -->
+<div class="relative overflow-hidden rounded-xl bg-tertiary-fixed/30 p-space-md shadow-[0_4px_16px_-2px_rgba(164,60,18,0.06)] mb-space-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
+<div class="flex items-start md:items-center gap-space-md">
+<div class="w-10 h-10 rounded-xl bg-tertiary-container/30 flex items-center justify-center text-tertiary flex-shrink-0">
+<span class="material-symbols-outlined text-[24px]">warning</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs mb-0.5">
+<span class="font-label-lg text-label-lg text-on-surface">تنبيه تشغيلي نشط: طابور الشحن المتأخر</span>
+<span class="px-space-xs py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">استجابة منخفضة</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-4xl">
+            تأخر استجابة إشعارات Webhook من شركة الشحن Aramex بمعدل <span class="font-bold text-on-surface">420ms</span> خلال آخر ساعة. فرق العمليات تتابع الاتصال المباشر، وتم تفعيل طابور المعالجة الاحتياطي (Fallback Queue) تلقائياً لمنع فقدان التحديثات.
+          </p>
+</div>
+</div>
+<div class="flex items-center gap-space-xs flex-shrink-0 self-end md:self-auto">
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-lowest font-label-md text-label-md text-tertiary hover:bg-surface-container transition-all flex items-center gap-space-xs shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>فحص الطابور</span>
+</button>
+<button class="w-8 h-8 rounded-full bg-surface-container-lowest/80 text-on-surface-variant hover:text-on-surface flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<!-- Primary Screen Header & Operations Toolbar -->
+<div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-sm mb-1">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">الربط البرمجي، صحة النظام وإشعارات Webhooks</h1>
+<span class="px-space-sm py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+            مراقبة حية
+          </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">مراقبة مباشرة لحالة واجهات التطبيقات (APIs)، بوابات الدفع، مزودي الرسائل ومزامنة المخزون السحابي لحظة بلحظة</p>
+</div>
+<div class="flex items-center gap-space-sm flex-wrap">
+<button class="flex items-center gap-space-xs bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg px-space-md py-space-xs rounded-full shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] transition-all" id="runDiagnosticsBtn" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary" id="diagIcon">sync</span>
+<span id="diagText">فحص فوري لكافة المسارات</span>
+</button>
+<button class="flex items-center gap-space-xs bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-lg text-label-lg px-space-lg py-space-xs rounded-full shadow-[0_8px_24px_-4px_rgba(164,60,18,0.2)] transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">add_link</span>
+<span>إضافة نقطة نهاية Webhook جديدة</span>
+</button>
+</div>
+</div>
+<!-- Live Telemetry KPI Overview Strip -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-md mb-space-xl">
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-1">الجهوزية الإجمالية (30 يوم)</span>
+<span class="font-headline-md text-headline-md text-secondary">99.96%</span>
+</div>
+<div class="w-10 h-10 rounded-xl bg-secondary-container/40 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">health_and_safety</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-1">إجمالي نداءات الـ API اليوم</span>
+<span class="font-headline-md text-headline-md text-on-surface">1,084,210</span>
+</div>
+<div class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">hub</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-1">متوسط زمن الاستجابة (Latency)</span>
+<span class="font-headline-md text-headline-md text-on-surface">168ms</span>
+</div>
+<div class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[22px]">speed</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-1">إخفاقات الإرسال المعلقة</span>
+<span class="font-headline-md text-headline-md text-error">4 طلبات</span>
+</div>
+<div class="w-10 h-10 rounded-xl bg-error-container/40 flex items-center justify-center text-error">
+<span class="material-symbols-outlined text-[22px]">report</span>
+</div>
+</div>
+</div>
+<!-- Integration Health Cards Grid (5 Providers) -->
+<div class="mb-space-xl">
+<div class="flex items-center justify-between mb-space-md">
+<h2 class="font-headline-md text-headline-md text-on-surface flex items-center gap-space-xs">
+<span>حالة الربط والاتصال لمزودي الخدمات الحيوية</span>
+<span class="px-space-xs py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">5 خدمات موصولة</span>
+</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">معدل التحديث: كل 15 ثانية</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-space-md">
+<!-- Card 1: Stripe & CIB Payment Gateway -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] hover:shadow-[0_8px_24px_-4px_rgba(164,60,18,0.09)] transition-all flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[26px]">account_balance</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Stripe &amp; CIB Payment</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">بوابة المدفوعات والبطاقات البنكية</span>
+</div>
+</div>
+<span class="px-space-sm py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                سليم ومستقر (99.98%)
+              </span>
+</div>
+<div class="space-y-space-xs pt-space-xs border-t-0 bg-surface-container-low/40 p-space-sm rounded-lg mb-space-md">
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">آخر حدث مستلم:</span>
+<span class="font-label-sm text-label-sm text-on-surface" dir="ltr">payment_intent.succeeded (منذ 4 ثوانٍ)</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">معرف العملية:</span>
+<span class="font-label-sm text-label-sm text-primary" dir="ltr">ch_3MvY82_cib99</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">أخطاء التوقيع (Signature):</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">0 أخطاء (موثّق)</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs font-label-md text-label-md">
+<span class="text-on-surface-variant">زمن الاستجابة:</span>
+<span class="px-space-xs py-0.5 rounded bg-secondary-container/30 text-on-secondary-container font-bold" dir="ltr">140ms</span>
+</div>
+</div>
+<!-- Card 2: Glow Express & Local Carriers -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] hover:shadow-[0_8px_24px_-4px_rgba(164,60,18,0.09)] transition-all flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container-low flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[26px]">local_shipping</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">أسطول Glow Express</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">تتبع التوصيل الداخلي والشحن السريع</span>
+</div>
+</div>
+<span class="px-space-sm py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                سليم ومباشر
+              </span>
+</div>
+<div class="space-y-space-xs bg-surface-container-low/40 p-space-sm rounded-lg mb-space-md">
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">آخر حدث مستلم:</span>
+<span class="font-label-sm text-label-sm text-on-surface" dir="ltr">order.dispatched (منذ 18 ثانية)</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">فشل تسليم الـ Webhook:</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">0 إخفاقات</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">حزم الشحن النشطة:</span>
+<span class="font-label-sm text-label-sm text-on-surface">1,420 شحنة مباشرة</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs font-label-md text-label-md">
+<span class="text-on-surface-variant">زمن الاستجابة:</span>
+<span class="px-space-xs py-0.5 rounded bg-secondary-container/30 text-on-secondary-container font-bold" dir="ltr">95ms</span>
+</div>
+</div>
+<!-- Card 3: Aramex Webhooks (Degraded Latency) -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] hover:shadow-[0_8px_24px_-4px_rgba(164,60,18,0.09)] transition-all flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed/40 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[26px]">rv_hookup</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Aramex Webhooks</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">الشحن الإقليمي والمحافظات البعيدة</span>
+</div>
+</div>
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+                تأخر طفيف (Degraded)
+              </span>
+</div>
+<div class="space-y-space-xs bg-surface-container-low/40 p-space-sm rounded-lg mb-space-md">
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">آخر حدث مستلم:</span>
+<span class="font-label-sm text-label-sm text-on-surface">منذ دقيقتين (تحديث رقم التتبع)</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">نسبة نجاح الإشعار:</span>
+<span class="font-label-sm text-label-sm text-tertiary font-bold">94.2% (إعادة جدولة آمنة)</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">طابور الانتظار (Queue):</span>
+<span class="font-label-sm text-label-sm text-tertiary font-bold">48 إشعار قيد المعالجة</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs font-label-md text-label-md">
+<span class="text-on-surface-variant">زمن الاستجابة:</span>
+<span class="px-space-xs py-0.5 rounded bg-tertiary-fixed/60 text-on-tertiary-fixed-variant font-bold" dir="ltr">580ms (High)</span>
+</div>
+</div>
+<!-- Card 4: SendGrid / Firebase / Vodafone SMS -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] hover:shadow-[0_8px_24px_-4px_rgba(164,60,18,0.09)] transition-all flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[26px]">mark_chat_read</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">الرسائل والإشعارات (FCM / SMS)</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">SendGrid &amp; Vodafone &amp; Firebase</span>
+</div>
+</div>
+<span class="px-space-sm py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                سليم ومستقر
+              </span>
+</div>
+<div class="space-y-space-xs bg-surface-container-low/40 p-space-sm rounded-lg mb-space-md">
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">استهلاك الحصة اليومية:</span>
+<span class="font-label-sm text-label-sm text-on-surface">64% (248,500 / 400,000)</span>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1.5 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 64%"></div>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm pt-1">
+<span class="text-on-surface-variant">معدل التسليم الناجح:</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">99.4% Delivered</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs font-label-md text-label-md">
+<span class="text-on-surface-variant">زمن الاستجابة:</span>
+<span class="px-space-xs py-0.5 rounded bg-secondary-container/30 text-on-secondary-container font-bold" dir="ltr">112ms</span>
+</div>
+</div>
+<!-- Card 5: AWS S3 Cairo Region & Cloud CDN -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] hover:shadow-[0_8px_24px_-4px_rgba(164,60,18,0.09)] transition-all flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[26px]">cloud_queue</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">التخزين السحابي لمستندات المنتجات</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">AWS S3 ME-Central (Cairo Edge CDN)</span>
+</div>
+</div>
+<span class="px-space-sm py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                سليم (100% Uptime)
+              </span>
+</div>
+<div class="space-y-space-xs bg-surface-container-low/40 p-space-sm rounded-lg mb-space-md">
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">حجم الوسائط المخزنة:</span>
+<span class="font-label-sm text-label-sm text-on-surface">1.4 TB (صور المنتجات &amp; المستندات)</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">معدل نقل البيانات (CDN egress):</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">18.4 GB / س</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">إتاحة السيرفرات:</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">100% دائم</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs font-label-md text-label-md">
+<span class="text-on-surface-variant">زمن الاستجابة:</span>
+<span class="px-space-xs py-0.5 rounded bg-secondary-container/30 text-on-secondary-container font-bold" dir="ltr">48ms</span>
+</div>
+</div>
+<!-- Card 6: Database Replication & Redis Cache -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] hover:shadow-[0_8px_24px_-4px_rgba(164,60,18,0.09)] transition-all flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[26px]">database</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">مزامنة قواعد البيانات وذاكرة الكاش</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">PostgreSQL Multi-AZ &amp; Redis Cluster</span>
+</div>
+</div>
+<span class="px-space-sm py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                متزامن بالكامل
+              </span>
+</div>
+<div class="space-y-space-xs bg-surface-container-low/40 p-space-sm rounded-lg mb-space-md">
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">تأخر النسخ (Replication Lag):</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold" dir="ltr">0.02ms</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">نسبة إيجاد الكاش (Cache Hit):</span>
+<span class="font-label-sm text-label-sm text-on-surface">96.8%</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">الاتصالات النشطة (Active Pools):</span>
+<span class="font-label-sm text-label-sm text-on-surface">184 / 600</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs font-label-md text-label-md">
+<span class="text-on-surface-variant">زمن الاستجابة:</span>
+<span class="px-space-xs py-0.5 rounded bg-secondary-container/30 text-on-secondary-container font-bold" dir="ltr">8ms</span>
+</div>
+</div>
+</div>
+</div>
+<!-- API Rate-Limit Usage & Traffic Area Chart Section -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] mb-space-xl">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm mb-space-lg">
+<div>
+<div class="flex items-center gap-space-xs mb-1">
+<span class="material-symbols-outlined text-primary text-[20px]">ssid_chart</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">معدل استهلاك الـ API وحركة الطلبات بالدقيقة (RPM)</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            سجل حركة النداءات خلال ساعات اليوم: ذروة الطلب عند الساعة 2:00 ظهراً (1,450 طلب/د أثناء ذروة طلبات الساحل الشمالي) مقابل المعدل اللحظي الحالي 720 طلب/د (48% من الحد الأقصى المسموح).
+          </p>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-space-sm py-1 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface">حد الاستهلاك: 1,500 req/min</span>
+<span class="px-space-sm py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">الوضع: آمن (48%)</span>
+</div>
+</div>
+<!-- Area Chart (Pure Inline SVG, Responsive, RTL Respectful) -->
+<div class="w-full h-64 relative">
+<svg class="w-full h-full overflow-visible" preserveaspectratio="none" viewbox="0 0 1000 240">
+<defs>
+<lineargradient id="chartGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#ff7f50" stop-opacity="0.35"></stop>
+<stop offset="100%" stop-color="#ff7f50" stop-opacity="0.00"></stop>
+</lineargradient>
+<lineargradient id="limitLine" x1="0" x2="1" y1="0" y2="0">
+<stop offset="0%" stop-color="#ba1a1a" stop-opacity="0.4"></stop>
+<stop offset="100%" stop-color="#ba1a1a" stop-opacity="0.1"></stop>
+</lineargradient>
+</defs>
+<!-- Grid Lines -->
+<line stroke="#fbdcd2" stroke-dasharray="4 4" stroke-width="1" x1="0" x2="1000" y1="40" y2="40"></line>
+<line stroke="#fbdcd2" stroke-dasharray="4 4" stroke-width="1" x1="0" x2="1000" y1="100" y2="100"></line>
+<line stroke="#fbdcd2" stroke-dasharray="4 4" stroke-width="1" x1="0" x2="1000" y1="160" y2="160"></line>
+<line stroke="#fbdcd2" stroke-width="1" x1="0" x2="1000" y1="220" y2="220"></line>
+<!-- Rate Limit Warning Line (1500 RPM) -->
+<line stroke="url(#limitLine)" stroke-dasharray="6 4" stroke-width="1.5" x1="0" x2="1000" y1="30" y2="30"></line>
+<text class="font-label-sm text-[10px]" fill="#ba1a1a" font-weight="700" text-anchor="end" x="990" y="24">الحد الأقصى المسموح (1,500 req/min)</text>
+<!-- Area Fill -->
+<!-- 
+            Coordinates simulate timeline from 00:00 (Right) to 22:00 (Left in RTL scan, or standard LTR timeline mapped cleanly):
+            Peak at ~600px representing 2:00 PM afternoon peak (y=38), then smooth decline to 720 RPM (y=125).
+          -->
+<path d="M 0,220 L 0,180 C 80,175 140,165 200,150 C 260,135 320,110 380,95 C 440,80 500,45 580,38 C 660,32 720,80 780,110 C 840,135 910,128 1000,125 L 1000,220 Z" fill="url(#chartGradient)"></path>
+<!-- Trend Stroke -->
+<path d="M 0,180 C 80,175 140,165 200,150 C 260,135 320,110 380,95 C 440,80 500,45 580,38 C 660,32 720,80 780,110 C 840,135 910,128 1000,125" fill="none" stroke="#a43c12" stroke-linecap="round" stroke-width="2.5"></path>
+<!-- Peak Point Annotation -->
+<circle cx="580" cy="38" fill="#a43c12" r="4.5" stroke="#ffffff" stroke-width="2"></circle>
+<circle cx="580" cy="38" fill="#a43c12" fill-opacity="0.25" r="8"></circle>
+<!-- Current Point Annotation -->
+<circle cx="1000" cy="125" fill="#016a62" r="4.5" stroke="#ffffff" stroke-width="2"></circle>
+</svg>
+<!-- Peak Float Tooltip Tag -->
+<div class="absolute top-2 left-[58%] -translate-x-1/2 bg-surface-container-high px-space-xs py-1 rounded-md shadow-sm font-label-sm text-label-sm text-on-surface whitespace-nowrap pointer-events-none">
+<span class="font-bold text-primary">2:00 ظهراً:</span> 1,450 req/min (الذروة الصيفية)
+        </div>
+</div>
+<!-- Timeline Hour Markers -->
+<div class="flex items-center justify-between pt-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span>02:00 ص</span>
+<span>06:00 ص</span>
+<span>10:00 ص</span>
+<span class="text-primary font-bold">02:00 م (الذروة)</span>
+<span>06:00 م</span>
+<span class="text-secondary font-bold">الآن (09:45 م)</span>
+</div>
+</div>
+<!-- Recent Failed Webhook Deliveries Table Section -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] overflow-hidden mb-space-xl">
+<div class="p-space-lg flex flex-col md:flex-row md:items-center justify-between gap-space-sm bg-surface-container-low/30">
+<div>
+<div class="flex items-center gap-space-xs mb-1">
+<span class="material-symbols-outlined text-error text-[20px]">sync_problem</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">سجل محاولات الـ Webhook الفاشلة وإعادة الإرسال</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">الطلبات والإشعارات التي واجهت أخطاء مهلة زمنية أو حظر مؤقت، متاحة لإعادة المحاولة اليدوية أو استعراض حمولة البيانات (Payload).</p>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-error-container text-on-error-container hover:bg-error hover:text-on-error font-label-md text-label-md transition-all shadow-sm" id="retryAllBtn" type="button">
+<span class="material-symbols-outlined text-[16px]">replay</span>
+<span>إعادة محاولة كافة الإخفاقات (4)</span>
+</button>
+</div>
+</div>
+<!-- Responsive Table Container -->
+<div class="overflow-x-auto">
+<table class="w-full text-right font-body-md text-body-md">
+<thead>
+<tr class="bg-surface-container-low/60 text-on-surface-variant font-label-md text-label-md">
+<th class="py-space-sm px-space-md">معرّف الإرسال (Delivery ID)</th>
+<th class="py-space-sm px-space-md">الخدمة ونقطة النهاية (Endpoint)</th>
+<th class="py-space-sm px-space-md">الحدث البرمجي (Event)</th>
+<th class="py-space-sm px-space-md">كود الخطأ (HTTP Status)</th>
+<th class="py-space-sm px-space-md">المحاولات السابقة</th>
+<th class="py-space-sm px-space-md">وقت الإخفاق</th>
+<th class="py-space-sm px-space-md text-left">الإجراءات التشغيلية</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10 text-on-surface">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="py-space-md px-space-md font-mono text-label-sm font-bold text-primary" dir="ltr">WH-FAIL-8821</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span class="font-body-sm text-body-sm font-semibold" dir="ltr">bosta.co/webhooks/glow-shipment</span>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-xs py-0.5 rounded bg-surface-container font-label-sm text-label-sm font-mono" dir="ltr">shipment.status_update</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-xs py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-bold" dir="ltr">504 Gateway Timeout</span>
+</td>
+<td class="py-space-md px-space-md font-label-sm text-label-sm">
+<span class="text-error font-bold">2 / 5</span>
+</td>
+<td class="py-space-md px-space-md font-body-sm text-body-sm text-on-surface-variant">منذ 3 دقائق</td>
+<td class="py-space-md px-space-md text-left">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="px-space-sm py-1 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-label-sm text-label-sm flex items-center gap-1 transition-all" onclick="previewPayload('WH-FAIL-8821', 'bosta.co/webhooks/glow-shipment', 'shipment.status_update', '504 Gateway Timeout', '2/5')" type="button">
+<span class="material-symbols-outlined text-[14px]">code</span>
+<span>عرض الـ JSON</span>
+</button>
+<button class="px-space-sm py-1 rounded-full bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-sm text-label-sm flex items-center gap-1 transition-all" onclick="retrySingleRow(this)" type="button">
+<span class="material-symbols-outlined text-[14px]">replay</span>
+<span>إعادة المحاولة</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="py-space-md px-space-md font-mono text-label-sm font-bold text-primary" dir="ltr">WH-FAIL-8820</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="font-body-sm text-body-sm font-semibold" dir="ltr">aramex-hub.glow.eg/api/v2/dispatch</span>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-xs py-0.5 rounded bg-surface-container font-label-sm text-label-sm font-mono" dir="ltr">order.shipping_manifest</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-xs py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm font-bold" dir="ltr">429 Too Many Requests</span>
+</td>
+<td class="py-space-md px-space-md font-label-sm text-label-sm">
+<span class="text-tertiary font-bold">4 / 5</span>
+</td>
+<td class="py-space-md px-space-md font-body-sm text-body-sm text-on-surface-variant">منذ 8 دقائق</td>
+<td class="py-space-md px-space-md text-left">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="px-space-sm py-1 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-label-sm text-label-sm flex items-center gap-1 transition-all" onclick="previewPayload('WH-FAIL-8820', 'aramex-hub.glow.eg/api/v2/dispatch', 'order.shipping_manifest', '429 Rate Limit Exceeded', '4/5')" type="button">
+<span class="material-symbols-outlined text-[14px]">code</span>
+<span>عرض الـ JSON</span>
+</button>
+<button class="px-space-sm py-1 rounded-full bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-sm text-label-sm flex items-center gap-1 transition-all" onclick="retrySingleRow(this)" type="button">
+<span class="material-symbols-outlined text-[14px]">replay</span>
+<span>إعادة المحاولة</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="py-space-md px-space-md font-mono text-label-sm font-bold text-primary" dir="ltr">WH-FAIL-8819</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span class="font-body-sm text-body-sm font-semibold" dir="ltr">sms-gateway.vodafone.com.eg/sms/send</span>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-xs py-0.5 rounded bg-surface-container font-label-sm text-label-sm font-mono" dir="ltr">otp.customer_verification</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-xs py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-bold" dir="ltr">502 Bad Gateway</span>
+</td>
+<td class="py-space-md px-space-md font-label-sm text-label-sm">
+<span class="text-error font-bold">1 / 5</span>
+</td>
+<td class="py-space-md px-space-md font-body-sm text-body-sm text-on-surface-variant">منذ 14 دقيقة</td>
+<td class="py-space-md px-space-md text-left">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="px-space-sm py-1 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-label-sm text-label-sm flex items-center gap-1 transition-all" onclick="previewPayload('WH-FAIL-8819', 'sms-gateway.vodafone.com.eg/sms/send', 'otp.customer_verification', '502 Bad Gateway', '1/5')" type="button">
+<span class="material-symbols-outlined text-[14px]">code</span>
+<span>عرض الـ JSON</span>
+</button>
+<button class="px-space-sm py-1 rounded-full bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-sm text-label-sm flex items-center gap-1 transition-all" onclick="retrySingleRow(this)" type="button">
+<span class="material-symbols-outlined text-[14px]">replay</span>
+<span>إعادة المحاولة</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="py-space-md px-space-md font-mono text-label-sm font-bold text-primary" dir="ltr">WH-FAIL-8817</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span class="font-body-sm text-body-sm font-semibold" dir="ltr">erp-sync.glow-fashion.com/v1/inv</span>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-xs py-0.5 rounded bg-surface-container font-label-sm text-label-sm font-mono" dir="ltr">inventory.stock_decrement</span>
+</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-xs py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-bold" dir="ltr">500 Internal Error</span>
+</td>
+<td class="py-space-md px-space-md font-label-sm text-label-sm">
+<span class="text-error font-bold">3 / 5</span>
+</td>
+<td class="py-space-md px-space-md font-body-sm text-body-sm text-on-surface-variant">منذ 22 دقيقة</td>
+<td class="py-space-md px-space-md text-left">
+<div class="flex items-center justify-end gap-space-xs">
+<button class="px-space-sm py-1 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-label-sm text-label-sm flex items-center gap-1 transition-all" onclick="previewPayload('WH-FAIL-8817', 'erp-sync.glow-fashion.com/v1/inv', 'inventory.stock_decrement', '500 Server Error', '3/5')" type="button">
+<span class="material-symbols-outlined text-[14px]">code</span>
+<span>عرض الـ JSON</span>
+</button>
+<button class="px-space-sm py-1 rounded-full bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-sm text-label-sm flex items-center gap-1 transition-all" onclick="retrySingleRow(this)" type="button">
+<span class="material-symbols-outlined text-[14px]">replay</span>
+<span>إعادة المحاولة</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Quick JSON Payload Preview Drawer / Modal Simulation (Collapsible Panel) -->
+<div class="hidden fixed inset-0 z-50 overflow-hidden bg-inverse-surface/40 backdrop-blur-sm flex justify-start items-stretch transition-opacity" id="payloadDrawer">
+<div class="w-full max-w-2xl bg-surface-container-lowest h-full shadow-[0_16px_36px_-6px_rgba(42,23,4,0.2)] flex flex-col justify-between overflow-y-auto transform transition-transform duration-300">
+<div>
+<!-- Drawer Header -->
+<div class="p-space-lg bg-surface-container-low flex items-center justify-between border-b-0">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">data_object</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">تفاصيل حمولة الـ Webhook الفاشل</h3>
+<span class="font-mono text-label-sm text-primary font-bold" id="drawerDeliveryId">WH-FAIL-8821</span>
+</div>
+</div>
+<button class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" onclick="closePayloadDrawer()" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Drawer Body Content -->
+<div class="p-space-lg space-y-space-md">
+<!-- Meta Strip -->
+<div class="grid grid-cols-2 gap-space-sm bg-surface-container-low/40 p-space-md rounded-xl">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-1">الرابط المستهدف (Endpoint):</span>
+<span class="font-body-sm text-body-sm text-on-surface font-semibold" dir="ltr" id="drawerEndpoint">bosta.co/webhooks/glow-shipment</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-1">اسم الحدث (Event Name):</span>
+<span class="font-mono text-label-sm text-secondary font-bold" dir="ltr" id="drawerEvent">shipment.status_update</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-1">آخر رمز استجابة (Status):</span>
+<span class="font-mono text-label-sm text-error font-bold" dir="ltr" id="drawerStatus">504 Gateway Timeout</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-1">محاولات الإعادة المتبقية:</span>
+<span class="font-body-sm text-body-sm text-on-surface font-semibold" id="drawerRetries">2 / 5 (3 محاولات متبقية)</span>
+</div>
+</div>
+<!-- HTTP Request Headers -->
+<div>
+<span class="font-label-md text-label-md text-on-surface block mb-space-xs">ترويسات الطلب (Request Headers)</span>
+<pre class="bg-surface-container-low p-space-md rounded-xl font-mono text-body-sm text-on-surface-variant overflow-x-auto text-left" dir="ltr"><code>POST /webhooks/glow-shipment HTTP/1.1
+Host: bosta.co
+Content-Type: application/json
+User-Agent: Glow-Webhook-Engine/2.4
+X-Glow-Signature: t=1722874219,v1=98df89a1c6a2879ef793b827e8
+X-Glow-Event: shipment.status_update
+X-Glow-Delivery-Attempt: 2</code></pre>
+</div>
+<!-- Request Body JSON Payload -->
+<div>
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-md text-label-md text-on-surface">حمولة البيانات (JSON Body Payload)</span>
+<button class="font-label-sm text-label-sm text-primary hover:underline flex items-center gap-1" onclick="copyPayload()" type="button">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+<span id="copyFeedback">نسخ الكود</span>
+</button>
+</div>
+<pre class="bg-surface-container-low p-space-md rounded-xl font-mono text-body-sm text-on-surface-variant overflow-x-auto text-left" dir="ltr"><code id="rawPayloadJson">{
+  "event_id": "evt_991823746",
+  "created_at": "2025-07-28T14:42:19.420Z",
+  "event_type": "shipment.status_update",
+  "data": {
+    "order_id": "GLW-2025-8841",
+    "customer": {
+      "name": "فريدة الشامي",
+      "phone": "+201099234812",
+      "city": "الإسكندرية - سموحة"
+    },
+    "tracking_number": "BST-EGY-991822",
+    "carrier": "Bosta Express",
+    "status": "out_for_delivery",
+    "destination_hub": "ALX-H1",
+    "cod_amount_egp": 1650.00
+  }
+}</code></pre>
+</div>
+</div>
+</div>
+<!-- Drawer Footer Actions -->
+<div class="p-space-lg bg-surface-container-low flex items-center justify-end gap-space-sm">
+<button class="px-space-md py-space-xs rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" onclick="closePayloadDrawer()" type="button">
+            إغلاق
+          </button>
+<button class="px-space-lg py-space-xs rounded-full bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-md text-label-md shadow-sm transition-all flex items-center gap-space-xs" onclick="triggerRetryFromDrawer()" type="button">
+<span class="material-symbols-outlined text-[16px]">replay</span>
+<span>إعادة إرسال هذا الطلب الآن</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Diagnostics simulation trigger
+  const runDiagnosticsBtn = document.getElementById('runDiagnosticsBtn');
+  const diagIcon = document.getElementById('diagIcon');
+  const diagText = document.getElementById('diagText');
+
+  if (runDiagnosticsBtn) {
+    runDiagnosticsBtn.addEventListener('click', () => {
+      diagIcon.classList.add('animate-spin');
+      diagText.textContent = 'جارٍ فحص المسارات والربط...';
+      setTimeout(() => {
+        diagIcon.classList.remove('animate-spin');
+        diagText.textContent = 'اكتمل الفحص: 5 خدمات سليمة، تأخر في Aramex';
+        setTimeout(() => {
+          diagText.textContent = 'فحص فوري لكافة المسارات';
+        }, 4000);
+      }, 1400);
+    });
+  }
+
+  // Webhook Drawer preview handler
+  function previewPayload(id, endpoint, eventName, status, retries) {
+    const drawer = document.getElementById('payloadDrawer');
+    document.getElementById('drawerDeliveryId').innerText = id;
+    document.getElementById('drawerEndpoint').innerText = endpoint;
+    document.getElementById('drawerEvent').innerText = eventName;
+    document.getElementById('drawerStatus').innerText = status;
+    document.getElementById('drawerRetries').innerText = retries + ' (قيد المتابعة)';
+    drawer.classList.remove('hidden');
+  }
+
+  function closePayloadDrawer() {
+    const drawer = document.getElementById('payloadDrawer');
+    drawer.classList.add('hidden');
+  }
+
+  function copyPayload() {
+    const code = document.getElementById('rawPayloadJson').innerText;
+    navigator.clipboard.writeText(code).then(() => {
+      const feedback = document.getElementById('copyFeedback');
+      feedback.innerText = 'تم النسخ بنجاح!';
+      setTimeout(() => {
+        feedback.innerText = 'نسخ الكود';
+      }, 2000);
+    });
+  }
+
+  function triggerRetryFromDrawer() {
+    const id = document.getElementById('drawerDeliveryId').innerText;
+    alert('تم إرسال الطلب ' + id + ' إلى طابور المعالجة الفوري بنجاح.');
+    closePayloadDrawer();
+  }
+
+  function retrySingleRow(button) {
+    const originalText = button.innerHTML;
+    button.innerHTML = '<span class="material-symbols-outlined text-[14px] animate-spin">sync</span> جاري الإرسال...';
+    button.disabled = true;
+    setTimeout(() => {
+      button.innerHTML = '<span class="material-symbols-outlined text-[14px] text-secondary">check</span> نجحت المحاولة';
+      button.classList.remove('bg-primary-container', 'text-on-primary-container');
+      button.classList.add('bg-secondary-fixed', 'text-on-secondary-fixed');
+    }, 1200);
+  }
+
+  const retryAllBtn = document.getElementById('retryAllBtn');
+  if (retryAllBtn) {
+    retryAllBtn.addEventListener('click', () => {
+      retryAllBtn.innerHTML = '<span class="material-symbols-outlined text-[16px] animate-spin">sync</span> جارٍ إعادة محاولة الإرسال لجميع الطلبات...';
+      setTimeout(() => {
+        retryAllBtn.innerHTML = '<span class="material-symbols-outlined text-[16px]">done_all</span> تمت جدولة 4 طلبات بنجاح';
+        retryAllBtn.classList.remove('bg-error-container', 'text-on-error-container');
+        retryAllBtn.classList.add('bg-secondary-fixed', 'text-on-secondary-fixed');
+      }, 1500);
+    });
+  }
+</script></main></div></body></html>

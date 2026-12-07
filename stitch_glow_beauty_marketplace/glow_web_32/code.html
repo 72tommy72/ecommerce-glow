@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-tertiary-fixed":"#221b00","surface-container":"#ffe9e3","inverse-on-surface":"#ffede8","surface-variant":"#fbdcd2","secondary":"#016a62","surface-container-low":"#fff1ec","on-error-container":"#93000a","on-secondary-fixed":"#00201d","on-primary":"#ffffff","outline":"#8b7169","background":"#fff8f6","error":"#ba1a1a","on-surface-variant":"#57423b","primary":"#a43c12","secondary-fixed-dim":"#84d5cb","surface-container-lowest":"#ffffff","secondary-container":"#9deee4","on-tertiary":"#ffffff","on-error":"#ffffff","inverse-primary":"#ffb59c","on-tertiary-fixed-variant":"#544600","primary-container":"#ff7f50","tertiary-fixed-dim":"#e9c400","surface-container-high":"#ffe2d9","on-secondary-container":"#0c6f66","tertiary-fixed":"#ffe16e","tertiary-container":"#c1a200","on-secondary":"#ffffff","surface":"#fff8f6","tertiary":"#705d00","surface-dim":"#f2d3ca","surface-tint":"#a43c12","on-primary-fixed":"#380c00","surface-bright":"#fff8f6","on-secondary-fixed-variant":"#00504a","primary-fixed-dim":"#ffb59c","on-surface":"#281812","surface-container-highest":"#fbdcd2","secondary-fixed":"#a0f1e7","primary-fixed":"#ffdbcf","outline-variant":"#dec0b6","error-container":"#ffdad6","on-primary-fixed-variant":"#822800","on-background":"#281812","inverse-surface":"#3f2c26","on-primary-container":"#6c2000","on-tertiary-container":"#463900"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-lg":"1.5rem","margin":"1.5rem","space-md":"1rem","space-xl":"2rem","gutter-mobile":"0.75rem","space-sm":"0.5rem","space-xs":"0.25rem","gutter":"1rem","margin-mobile":"1rem"},fontFamily:{"headline-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"]},fontSize:{"headline-lg":["26px",{lineHeight:"38px",fontWeight:"700"}],"label-sm":["10px",{lineHeight:"14px",letterSpacing:"0.02em",fontWeight:"700"}],"body-lg":["16px",{lineHeight:"26px",fontWeight:"400"}],"headline-md":["20px",{lineHeight:"30px",fontWeight:"700"}],"label-lg":["14px",{lineHeight:"20px",fontWeight:"700"}],"body-md":["14px",{lineHeight:"22px",fontWeight:"400"}],"display-lg":["34px",{lineHeight:"48px",letterSpacing:"-0.02em",fontWeight:"800"}],"label-md":["12px",{lineHeight:"16px",fontWeight:"600"}],"headline-sm":["18px",{lineHeight:"26px",fontWeight:"600"}],"body-sm":["12px",{lineHeight:"18px",fontWeight:"400"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(164,60,18,0.06)]"><div class="h-20 w-full px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-xs"><div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[24px]">light_mode</span></div><span class="font-display-lg text-headline-sm text-primary font-extrabold tracking-tight">GLOW</span></div><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-full"><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="storefront-home" href="#">الرئيسية</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="summer-new" href="#">جديد الصيف</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="categories-brands" href="#">الأقسام والماركات</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="summer-offers" href="#">العروض</a></nav></div><div class="hidden md:flex flex-1 max-w-sm mx-space-md items-center bg-surface-container-low rounded-full px-space-md py-space-xs"><span class="material-symbols-outlined text-outline text-[20px] ml-space-xs">search</span><input class="bg-transparent border-none outline-none font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant w-full text-right" placeholder="ابحثي في جلو عن أزياء ومكياج..." type="text"/></div><div class="flex items-center gap-space-sm"><div class="relative flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer"><span class="material-symbols-outlined text-on-surface-variant text-[22px]">favorite</span><span class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center justify-center font-bold">4</span></div><div class="relative flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer"><span class="material-symbols-outlined text-on-surface-variant text-[22px]">shopping_bag</span><span class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm flex items-center justify-center font-bold">3</span></div><div class="flex items-center gap-space-xs bg-surface-container-low px-space-sm py-space-xs rounded-full cursor-pointer hover:bg-surface-container transition-colors"><div class="text-right hidden sm:block"><span class="block font-label-sm text-label-sm text-on-surface font-bold leading-tight">نور مجدي</span><span class="block font-label-sm text-[9px] text-tertiary font-bold tracking-wider">VIP MEMBER</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><aside class="fixed right-0 top-20 bottom-0 w-72 bg-surface-container-lowest z-40 flex flex-col p-space-md shadow-[ -2px_0_16px_rgba(164,60,18,0.04)] overflow-y-auto"><div class="flex items-center gap-space-sm p-space-sm mb-space-md bg-surface-container-low rounded-xl"><div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-on-primary font-headline-sm text-headline-sm font-bold shadow-sm">ن</div><div class="flex flex-col"><span class="font-label-lg text-label-lg text-on-surface">نور مجدي VIP</span><span class="font-body-sm text-body-sm text-on-surface-variant">nour.magdy@glow.eg</span></div></div><div class="font-label-sm text-label-sm text-outline mb-space-xs px-space-sm uppercase tracking-wider">إدارة الحساب</div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-xl"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="account-profile" href="#"><span class="material-symbols-outlined text-[20px]">account_circle</span><span>حسابي والملف الشخصي</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="my-orders" href="#"><span class="material-symbols-outlined text-[20px]">inventory_2</span><span>طلباتي</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm transition-colors bg-primary-container text-on-primary-container font-bold rounded-xl" data-path="saved-addresses" href="#"><span class="material-symbols-outlined text-[20px]">location_on</span><span>عناويني</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="security-privacy" href="#"><span class="material-symbols-outlined text-[20px]">security</span><span>الأمان والخصوصية</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="preferences-wishlist" href="#"><span class="material-symbols-outlined text-[20px]">favorite_border</span><span>التفضيلات وقائمة الأمنيات</span></a></nav><div class="mt-auto pt-space-md flex flex-col gap-space-xs"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="customer-support" href="#"><span class="material-symbols-outlined text-[20px]">support_agent</span><span>المساعدة والدعم</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl font-label-md text-label-md text-error hover:bg-error-container hover:text-on-error-container transition-colors" data-path="logout" href="#"><span class="material-symbols-outlined text-[20px]">logout</span><span>تسجيل الخروج</span></a></div></aside><div class="mr-72"><main class="relative pt-20 px-space-lg pb-space-xl bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Top Highlight Bar & Editorial Title -->
+<section class="relative w-full mb-space-xl">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md">
+<div>
+<div class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-surface-container-high text-primary font-label-md text-label-md mb-space-sm shadow-sm">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span>وجهات التوصيل الفاخرة</span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary inline-block"></span>
+<span class="text-on-surface-variant">الساحل الشمالي والإسكندرية والقاهرة</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface font-extrabold tracking-tight">
+          عناوين التوصيل والاستلام
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mt-1">
+          أديري وجهاتك الصيفية المفضلة للتوصيل السريع في الساحل والإسكندرية والقاهرة مع خدمة الشحن الفوري الخاص بأعضاء VIP.
+        </p>
+</div>
+<!-- Quick Action / Summary Stats -->
+<div class="flex items-center gap-space-sm">
+<div class="flex items-center gap-space-xs bg-surface-container-lowest px-space-md py-space-sm rounded-2xl shadow-sm">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm text-outline">تغطية الشاطئ</span>
+<span class="block font-label-md text-label-md text-secondary font-bold">فورية (ساعتين - 4 ساعات)</span>
+</div>
+</div>
+<button class="flex items-center gap-space-xs bg-primary-container text-on-primary px-space-lg py-space-sm rounded-full font-label-lg text-label-lg shadow-sm hover:opacity-95 active:scale-95 transition-all" onclick="document.getElementById('add-address-modal').classList.remove('hidden')">
+<span class="material-symbols-outlined text-[20px]">add_location_alt</span>
+<span>إضافة عنوان صيفي</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Editorial Summer Logistics Banner (Mediterranean Coastal Look) -->
+<section class="relative w-full rounded-2xl overflow-hidden mb-space-xl bg-surface-container-low shadow-sm">
+<div class="flex flex-col md:flex-row items-center justify-between p-space-lg gap-space-lg">
+<div class="relative z-10 flex-1">
+<div class="flex items-center gap-space-xs text-primary font-label-sm text-label-sm uppercase tracking-wider mb-space-xs">
+<span class="material-symbols-outlined text-[16px]">wb_sunny</span>
+<span>خدمة النقل الساحلي الحصري | صيف 2025</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs">
+          توصيل مباشر إلى شواطئ مراسي وهاسيندا وسيزار
+        </h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+          فريق مندوبي جلو المجهز بحقائب التبريد الخاصة لمستحضرات العناية والتجميل جاهز لخدمتك على مدار الساعة في جميع قرى الساحل.
+        </p>
+</div>
+<div class="relative w-full md:w-80 h-32 rounded-xl overflow-hidden shadow-sm flex-shrink-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="Sun-drenched North Coast Egyptian Mediterranean coastline with turquoise crystal clear sea water, golden sandy beach, luxury private resort cabanas, warm sunset lighting, soft coral and gold glow, editorial luxury travel photography." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCjO8h3vLPAtnLpQ8fHvbL44v81B6mh9ZUNTW9M8W78PNykhS3C1NkRdhD7y16uOtnm8qPim5J5oCR9sWRVThlb-t6Tqr3RS_GKw3KUoadb9zva_1tOJ0AeqSfV75Jzt-ZNtVUEroHCB9eyVcBt9LfxPj64HcK3qUdkJutIXQvFMHh0nYoxUtPFIUuBzOcGAqTVGSXRWvSG12j68KW0Fpud5ksjl-paXP2WPnYMP4w')">
+<div class="w-full h-full bg-gradient-to-t from-inverse-surface/40 via-transparent to-transparent flex items-end p-space-sm">
+<span class="text-on-primary font-label-sm text-label-sm flex items-center gap-1 backdrop-blur-md bg-surface/30 px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[14px]">beach_access</span>
+              تغطية الكيلو 100 حتى رأس الحكمة
+            </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Address Cards Grid -->
+<section class="w-full mb-space-xl">
+<div class="flex items-center justify-between mb-space-md">
+<h2 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-space-xs">
+<span>العناوين المسجلة</span>
+<span class="font-label-md text-label-md bg-surface-container px-2 py-0.5 rounded-full text-primary">3 عناوين</span>
+</h2>
+<span class="font-body-sm text-body-sm text-outline">يتم ترتيب أولوية التوصيل تلقائياً للعنوان المفضل</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+<!-- Card 1: Default Address (Hacienda Bay) -->
+<article class="relative flex flex-col justify-between bg-surface-container-lowest rounded-2xl p-space-lg shadow-md transition-all duration-300 hover:shadow-lg">
+<!-- Visual Marker of Selected/Default State using Primary Container -->
+<div class="absolute inset-0 rounded-2xl pointer-events-none shadow-[inset_0_0_0_2px_#ff7f50]"></div>
+<div>
+<!-- Header Badges -->
+<div class="flex items-start justify-between gap-space-xs mb-space-md">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>الافتراضي ✓</span>
+</span>
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">flash_on</span>
+<span>توصيل خلال 4 ساعات ⚡</span>
+</span>
+</div>
+<!-- Quick Star Accent -->
+<div class="w-8 h-8 rounded-full bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">cottage</span>
+</div>
+</div>
+<!-- Title & Destination -->
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs flex items-center gap-2">
+<span>فيلا الساحل الصيفية (هاسيندا باي)</span>
+</h3>
+<!-- Details List -->
+<div class="flex flex-col gap-space-xs text-on-surface-variant font-body-sm text-body-sm mb-space-md">
+<div class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-outline text-[18px] mt-0.5">place</span>
+<span class="leading-relaxed">فيلا 42، هاسيندا باي، الكيلو 124 طريق الإسكندرية - مطروح، الساحل الشمالي</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-outline text-[18px]">phone</span>
+<span class="text-right" dir="ltr">01012345678</span>
+</div>
+<div class="flex items-center gap-space-xs text-secondary font-label-sm text-label-sm pt-1">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>بوابة 3 - الكود الصيفي الخاص: HC-4209</span>
+</div>
+</div>
+</div>
+<!-- Footer Actions -->
+<div class="pt-space-md flex items-center justify-between bg-surface-container-low/60 -mx-space-lg -mb-space-lg px-space-lg py-space-sm rounded-b-2xl">
+<span class="font-label-sm text-label-sm text-primary font-bold">العنوان المحدد حالياً</span>
+<div class="flex items-center gap-space-xs">
+<button class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors shadow-sm" onclick="document.getElementById('add-address-modal').classList.remove('hidden')" title="تعديل العنوان">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant hover:text-error transition-colors shadow-sm" title="حذف العنوان">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 2: Alexandria Family Home -->
+<article class="relative flex flex-col justify-between bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-all duration-300">
+<div>
+<!-- Header Badges -->
+<div class="flex items-start justify-between gap-space-xs mb-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">apartment</span>
+<span>منزل سكني</span>
+</span>
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded-full bg-surface-container-low text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+<span>توصيل اليوم التالي</span>
+</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">holiday_village</span>
+</div>
+</div>
+<!-- Title & Destination -->
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">
+            منزل العائلة (الإسكندرية - كفر عبده)
+          </h3>
+<!-- Details List -->
+<div class="flex flex-col gap-space-xs text-on-surface-variant font-body-sm text-body-sm mb-space-md">
+<div class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-outline text-[18px] mt-0.5">place</span>
+<span class="leading-relaxed">14 شارع سوريا، عمارة الأندلس، الطابق الرابع، كفر عبده، الإسكندرية</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-outline text-[18px]">phone</span>
+<span class="text-right" dir="ltr">01012345678</span>
+</div>
+<div class="flex items-center gap-space-xs text-outline font-label-sm text-label-sm pt-1">
+<span class="material-symbols-outlined text-[16px]">notes</span>
+<span>رقم الشقة 12 - المصعد شغال مباشرة</span>
+</div>
+</div>
+</div>
+<!-- Footer Actions -->
+<div class="pt-space-md flex items-center justify-between bg-surface-container-low/30 -mx-space-lg -mb-space-lg px-space-lg py-space-sm rounded-b-2xl">
+<button class="px-space-md py-1 rounded-full bg-surface-container text-on-surface-variant hover:bg-primary hover:text-on-primary font-label-sm text-label-sm transition-colors">
+            تعيين كافتراضي
+          </button>
+<div class="flex items-center gap-space-xs">
+<button class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors shadow-sm" onclick="document.getElementById('add-address-modal').classList.remove('hidden')" title="تعديل العنوان">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant hover:text-error transition-colors shadow-sm" title="حذف العنوان">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 3: Cairo HQ / Work Office -->
+<article class="relative flex flex-col justify-between bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-all duration-300">
+<div>
+<!-- Header Badges -->
+<div class="flex items-start justify-between gap-space-xs mb-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">domain</span>
+<span>العمل والمكتب</span>
+</span>
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded-full bg-surface-container-low text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">alarm</span>
+<span>ساعات العمل 9ص - 5م</span>
+</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">business_center</span>
+</div>
+</div>
+<!-- Title & Destination -->
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">
+            مقر العمل (القاهرة الجديدة)
+          </h3>
+<!-- Details List -->
+<div class="flex flex-col gap-space-xs text-on-surface-variant font-body-sm text-body-sm mb-space-md">
+<div class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-outline text-[18px] mt-0.5">place</span>
+<span class="leading-relaxed">مبنى أركان، القطاع الأول، التجمع الخامس، القاهرة</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-outline text-[18px]">phone</span>
+<span class="text-right" dir="ltr">01012345678</span>
+</div>
+<div class="flex items-center gap-space-xs text-outline font-label-sm text-label-sm pt-1">
+<span class="material-symbols-outlined text-[16px]">badge</span>
+<span>تسليم الاستقبال الدور الثالث - شركة تيك هاب</span>
+</div>
+</div>
+</div>
+<!-- Footer Actions -->
+<div class="pt-space-md flex items-center justify-between bg-surface-container-low/30 -mx-space-lg -mb-space-lg px-space-lg py-space-sm rounded-b-2xl">
+<button class="px-space-md py-1 rounded-full bg-surface-container text-on-surface-variant hover:bg-primary hover:text-on-primary font-label-sm text-label-sm transition-colors">
+            تعيين كافتراضي
+          </button>
+<div class="flex items-center gap-space-xs">
+<button class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors shadow-sm" onclick="document.getElementById('add-address-modal').classList.remove('hidden')" title="تعديل العنوان">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant hover:text-error transition-colors shadow-sm" title="حذف العنوان">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 4: Add New Address Prompt (Resort aesthetic dashed card) -->
+<article class="group cursor-pointer relative min-h-[260px] flex flex-col items-center justify-center bg-surface-container-low rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-all duration-300" onclick="document.getElementById('add-address-modal').classList.remove('hidden')">
+<!-- Ambient decorative background glow on hover -->
+<div class="w-16 h-16 rounded-full bg-primary-container/20 group-hover:bg-primary-container text-primary group-hover:text-on-primary flex items-center justify-center mb-space-md transition-all duration-300 group-hover:scale-110 shadow-sm">
+<span class="material-symbols-outlined text-[32px]">add_location</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold text-center mb-space-xs group-hover:text-primary transition-colors">
+          إضافة عنوان توصيل جديد
+        </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center max-w-xs mb-space-md">
+          أضيفي شاليه الصيف، الشاطئ، أو منزلك القادم للاستفادة من مزايا الشحن الفوري والتوصيل المباشر
+        </p>
+<div class="inline-flex items-center gap-space-xs text-primary font-label-md text-label-md font-bold px-space-md py-1 rounded-full bg-surface-container-lowest shadow-sm group-hover:bg-primary group-hover:text-on-primary transition-all">
+<span>تسجيل وجهة جديدة</span>
+<span class="material-symbols-outlined text-[16px]">arrow_back</span>
+</div>
+</article>
+</div>
+</section>
+<!-- Coastal Delivery Coverage Map & Info Visual Widget -->
+<section class="w-full grid grid-cols-1 lg:grid-cols-12 gap-space-lg mb-space-xl items-stretch">
+<!-- Map Canvas with Static Fallback Location -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">خريطة التوصيل السريع بالساحل والإسكندرية</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">النقاط والمناطق المجهزة للشحن السريع من مستودعات جلو المركزية</p>
+</div>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary bg-secondary-container/40 px-space-sm py-1 rounded-full">
+<span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+          المستودع الساحلي نشط
+        </span>
+</div>
+<!-- Real Map Location Slot -->
+<div class="w-full h-72 rounded-xl bg-cover bg-center overflow-hidden relative shadow-inner" data-location="Hacienda Bay, North Coast, Egypt" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBB8hjbr5uwA2e9v9_vB6REpmWLICQQb-R-hFy2KmPYlDIA_tdD4vQs3S_OKfRmZwHgCET0MnCcK_E4w1zpW4s583b191yeZLOVQzxnx6HhXenkWItot0pFj3ZKi0ncubYJLcKIK2LdKTLyqJNGfbGS2seBr-Fm2g1rE4196GFG0dlncSytPVlwDMJBytk3AEqPGs16G6Ldl2KSAHiUP4AH7bvEH4NWjtlv_JDk004')">
+<!-- Floating Sea Glass Badge over Map -->
+<div class="absolute bottom-4 right-4 bg-surface/90 backdrop-blur-md p-space-md rounded-xl shadow-md max-w-sm">
+<div class="flex items-center gap-space-xs mb-1">
+<span class="w-3 h-3 rounded-full bg-primary-container"></span>
+<span class="font-label-md text-label-md text-on-surface font-bold">نقطة انطلاق الساحل (العلمين الجديدة)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            تغطي شواطئ مارينا، سيدي عبد الرحمن، هاسيندا، مراسي، وسيزار باي بزمن قياسي.
+          </p>
+</div>
+</div>
+</div>
+<!-- VIP Perks Card -->
+<div class="lg:col-span-4 bg-gradient-to-br from-surface-container-high to-surface-container rounded-2xl p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-2xl bg-primary flex items-center justify-center text-on-primary mb-space-md shadow-md">
+<span class="material-symbols-outlined text-[26px]">diamond</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">مزايا عضويتك VIP</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-1 mb-space-sm">
+          شحن مجاني لا محدود لكافة الوجهات
+        </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md leading-relaxed">
+          بصفتك عضوة مميزة في برنامج جلو الذهبي، استمتعي بخدمة التوصيل دون حد أدنى للطلب وتغليف فاخر مقاوم لدرجات الحرارة المرتفعة لمستحضرات التجميل.
+        </p>
+<!-- Guarantee Checklist -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<span>تغليف حراري مبرد لحماية المكياج والعطور</span>
+</div>
+<div class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<span>استلام حتى مظلة البحر في المنتجعات الشريكة</span>
+</div>
+<div class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<span>إمكانية تبديل المقاسات الفوري عند باب الفيلا</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-md">
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-primary font-bold hover:underline" href="#">
+<span>شروط وسياسات الشحن الساحلي</span>
+<span class="material-symbols-outlined text-[16px]">arrow_back</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Interactive Modal / Slide-over Drawer for Address Entry (Hidden by default, opened via clicks) -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center p-space-md bg-inverse-surface/40 backdrop-blur-sm" id="add-address-modal">
+<div class="relative w-full max-w-2xl bg-surface-container-lowest rounded-3xl shadow-2xl overflow-hidden max-h-[942px] flex flex-col animate-in fade-in zoom-in-95 duration-200">
+<!-- Modal Header -->
+<div class="flex items-center justify-between px-space-xl py-space-lg bg-surface-container-low">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[22px]">add_location_alt</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">
+              إضافة عنوان جديد في الساحل أو المحافظات
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              سجلي بيانات عنوانك لتفعيل الشحن فائق السرعة
+            </p>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" onclick="document.getElementById('add-address-modal').classList.add('hidden')">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Form Body (Soft Peach Inputs) -->
+<form class="p-space-xl overflow-y-auto flex flex-col gap-space-md" onsubmit="event.preventDefault(); document.getElementById('add-address-modal').classList.add('hidden');">
+<!-- Region Selector & City / Area -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold text-right">
+              المحافظة أو المنطقة <span class="text-primary">*</span>
+</label>
+<div class="relative">
+<select class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-xl px-space-md py-space-sm outline-none appearance-none cursor-pointer">
+<option value="north_coast">الساحل الشمالي ومطروح</option>
+<option value="alexandria">الإسكندرية</option>
+<option value="cairo">القاهرة الكبرى والجيزة</option>
+<option value="red_sea">البحر الأحمر والجونة</option>
+</select>
+<span class="material-symbols-outlined absolute left-3 top-3 text-outline pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold text-right">
+              المدينة / المنتجع / الحي <span class="text-primary">*</span>
+</label>
+<input class="w-full bg-surface-container-low text-on-surface placeholder:text-outline font-body-md text-body-md rounded-xl px-space-md py-space-sm outline-none" placeholder="مثلاً: هاسيندا باي، مارينا، كفر عبده" required="" type="text"/>
+</div>
+</div>
+<!-- Address Label / Nickname -->
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold text-right">
+            تسمية العنوان (اسم تعريفي) <span class="text-primary">*</span>
+</label>
+<div class="flex items-center gap-space-xs mb-1">
+<button class="px-space-md py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm" type="button">الفيلا الصيفية</button>
+<button class="px-space-md py-1 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-sm text-label-sm" type="button">الشاطئ</button>
+<button class="px-space-md py-1 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-sm text-label-sm" type="button">المنزل</button>
+<button class="px-space-md py-1 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-sm text-label-sm" type="button">العمل</button>
+</div>
+<input class="w-full bg-surface-container-low text-on-surface placeholder:text-outline font-body-md text-body-md rounded-xl px-space-md py-space-sm outline-none" type="text" value="فيلا هاسيندا باي - لاجون"/>
+</div>
+<!-- Street & Building / Villa -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold text-right">
+              اسم الشارع أو الممر الداخلي <span class="text-primary">*</span>
+</label>
+<input class="w-full bg-surface-container-low text-on-surface placeholder:text-outline font-body-md text-body-md rounded-xl px-space-md py-space-sm outline-none" placeholder="مثلاً: طريق الكيلو 124، شارع النخيل" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold text-right">
+              رقم الفيلا / العمارة والشقة <span class="text-primary">*</span>
+</label>
+<input class="w-full bg-surface-container-low text-on-surface placeholder:text-outline font-body-md text-body-md rounded-xl px-space-md py-space-sm outline-none" placeholder="مثلاً: فيلا 42، بلوك B" required="" type="text"/>
+</div>
+</div>
+<!-- Phone Number Field -->
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold text-right">
+            رقم الهاتف للتواصل أثناء التوصيل <span class="text-primary">*</span>
+</label>
+<div class="relative flex items-center bg-surface-container-low rounded-xl px-space-md py-space-sm">
+<span class="font-label-md text-label-md text-on-surface-variant pl-space-sm" dir="ltr">+20</span>
+<input class="w-full bg-transparent text-on-surface placeholder:text-outline font-body-md text-body-md outline-none text-right" placeholder="010XXXXXXXX" required="" type="tel"/>
+<span class="material-symbols-outlined text-outline text-[20px]">call</span>
+</div>
+</div>
+<!-- Additional Instructions for Courier -->
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold text-right">
+            تفاصيل إضافية للمندوب (البوابة، كود الدخول، علامة مميزة)
+          </label>
+<textarea class="w-full bg-surface-container-low text-on-surface placeholder:text-outline font-body-md text-body-md rounded-xl px-space-md py-space-sm outline-none resize-none" placeholder="مثال: يرجى إبراز كود الحجز عند بوابة 2، الفيلا أمام حمام السباحة الرئيسي مباشرة." rows="2"></textarea>
+</div>
+<!-- Toggle Switch: Set as Default -->
+<div class="flex items-center justify-between p-space-md bg-surface-container-low rounded-xl">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">star</span>
+<div>
+<span class="block font-label-md text-label-md text-on-surface font-bold">تعيين كعنوان افتراضي لجميع طلباتي</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">سيتم احتساب وقت ومصاريف الشحن بناءً على هذا العنوان تلقائياً</span>
+</div>
+</div>
+<!-- Mediterranean Coral Toggle -->
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:right-[2px] after:bg-on-primary after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Form Actions -->
+<div class="flex items-center justify-end gap-space-md pt-space-sm">
+<button class="px-space-xl py-space-sm rounded-full font-label-lg text-label-lg text-secondary hover:bg-surface-container transition-colors" onclick="document.getElementById('add-address-modal').classList.add('hidden')" type="button">
+            إلغاء
+          </button>
+<button class="px-space-xl py-space-sm rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-sm hover:opacity-95 active:scale-95 transition-all" type="submit">
+            حفظ العنوان واستخدامه
+          </button>
+</div>
+</form>
+</div>
+</div>
+</div></main><footer class="w-full bg-surface-container-low py-space-lg shadow-[0_-1px_12px_rgba(164,60,18,0.04)]"><div class="w-full px-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-6 h-6 rounded-full bg-primary-container flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[14px]">light_mode</span></div><span class="font-body-sm text-body-sm text-on-surface-variant">© 2025 جلو مصر. تسوق آمن بتشفير SSL 256-bit</span></div><div class="flex items-center gap-space-md"><span class="material-symbols-outlined text-outline text-[18px]">verified</span><span class="material-symbols-outlined text-outline text-[18px]">credit_card</span><span class="material-symbols-outlined text-outline text-[18px]">local_shipping</span></div></div></footer></div></body></html>

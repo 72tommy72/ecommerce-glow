@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_blank" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-surface": "#281812", "primary-fixed-dim": "#ffb59c", "primary-fixed": "#ffdbcf", "surface": "#fff8f6", "surface-container-lowest": "#ffffff", "inverse-on-surface": "#ffede8", "tertiary-container": "#c1a200", "on-primary-fixed-variant": "#822800", "on-primary": "#ffffff", "error-container": "#ffdad6", "tertiary": "#705d00", "tertiary-fixed": "#ffe16e", "surface-container-highest": "#fbdcd2", "outline": "#8b7169", "inverse-primary": "#ffb59c", "outline-variant": "#dec0b6", "surface-dim": "#f2d3ca", "on-secondary-fixed-variant": "#00504a", "secondary-fixed-dim": "#84d5cb", "surface-container": "#ffe9e3", "background": "#fff8f6", "on-tertiary-fixed-variant": "#544600", "on-background": "#281812", "surface-container-low": "#fff1ec", "on-primary-fixed": "#380c00", "secondary-fixed": "a0f1e7", "on-error": "#ffffff", "inverse-surface": "#3f2c26", "error": "#ba1a1a", "on-surface-variant": "#57423b", "primary": "#a43c12", "on-error-container": "#93000a", "on-tertiary-container": "#463900", "on-secondary": "#ffffff", "on-primary-container": "#6c2000", "tertiary-fixed-dim": "#e9c400", "on-tertiary-fixed": "#221b00", "surface-tint": "#a43c12", "on-secondary-container": "#0c6f66", "on-secondary-fixed": "#00201d", "on-tertiary": "#ffffff", "primary-container": "#ff7f50", "surface-variant": "#fbdcd2", "surface-bright": "#fff8f6", "secondary-container": "#9deee4", "surface-container-high": "#ffe2d9", "secondary": "#016a62" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "margin-mobile": "1rem", "space-lg": "1.5rem", "margin": "1.5rem", "space-xs": "0.25rem", "gutter-mobile": "0.75rem", "gutter": "1rem", "space-sm": "0.5rem", "space-xl": "2rem" }, "fontFamily": { "body-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"] }, "fontSize": { "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "headline-lg": ["26px", { "lineHeight": "38px", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "30px", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "700" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "700" }], "display-lg": ["34px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800" }] } } } }</script></head><body class="bg-surface font-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(164,60,18,0.05)]"><div class="h-20 max-w-7xl mx-auto px-margin flex items-center justify-between"><a class="flex items-center gap-space-xs text-primary" data-path="storefront" href="#"><span class="material-symbols-outlined text-primary-container text-[28px]">flare</span><span class="font-display-lg text-headline-lg tracking-tight text-on-surface">GLOW</span></a><nav class="hidden md:flex items-center gap-space-sm font-label-md text-body-sm" data-active-classes="text-primary font-bold"><a class="text-on-surface hover:text-primary transition-colors flex items-center gap-1.5" data-path="checkout-cart" href="#"><span class="w-5 h-5 rounded-full bg-primary text-on-primary flex items-center justify-center text-[10px] font-bold">1</span>سلة المشتريات</a><span class="material-symbols-outlined text-outline-variant text-[16px]">chevron_left</span><a class="text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-1.5" data-path="checkout-address" href="#"><span class="w-5 h-5 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center text-[10px]">2</span>العنوان والتوصيل</a><span class="material-symbols-outlined text-outline-variant text-[16px]">chevron_left</span><a class="text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-1.5" data-path="checkout-payment" href="#"><span class="w-5 h-5 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center text-[10px]">3</span>الدفع الآمن</a><span class="material-symbols-outlined text-outline-variant text-[16px]">chevron_left</span><a aria-current="page" class="transition-colors flex items-center gap-1.5 text-primary font-bold" data-path="checkout-confirmation" href="#"><span class="w-5 h-5 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center text-[10px]">4</span>التأكيد</a></nav><div class="flex items-center gap-space-xs text-secondary font-label-sm text-label-sm bg-secondary-container/30 px-space-md py-1.5 rounded-full"><span class="material-symbols-outlined text-[18px]">lock</span><span>إتمام شراء آمن وSSL مشفر</span></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-140px)]"><div class="flex flex-col w-full">
+<div class="w-full max-w-7xl mx-auto px-margin py-space-xl">
+<!-- Top Interactive Bar / State Selector -->
+<div class="flex flex-col md:flex-row items-center justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col">
+<div class="flex items-center gap-2 mb-1">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container animate-ping"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">نظام الدفع الذكي الموحد</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">حالات إتمام الطلب والسداد المالي</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">استعرض وتفاعل مع شاشات الدفع الأربعة المعتمدة لمنصة Glow الساحلية</p>
+</div>
+<!-- Pill Tab Switcher -->
+<div class="p-1.5 bg-surface-container-high rounded-full flex items-center gap-1 shadow-sm">
+<button class="tab-btn px-4 py-2 rounded-full font-label-md text-label-md transition-all duration-300 flex items-center gap-1.5 bg-surface-container-lowest text-secondary shadow-sm" id="tab-btn-success" onclick="switchTab('success')" type="button">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>1. نجاح السداد</span>
+</button>
+<button class="tab-btn px-4 py-2 rounded-full font-label-md text-label-md transition-all duration-300 flex items-center gap-1.5 text-on-surface-variant hover:text-on-surface" id="tab-btn-pending" onclick="switchTab('pending')" type="button">
+<span class="material-symbols-outlined text-[18px]">hourglass_top</span>
+<span>2. في انتظار فوري</span>
+</button>
+<button class="tab-btn px-4 py-2 rounded-full font-label-md text-label-md transition-all duration-300 flex items-center gap-1.5 text-on-surface-variant hover:text-on-surface" id="tab-btn-failed" onclick="switchTab('failed')" type="button">
+<span class="material-symbols-outlined text-[18px]">error</span>
+<span>3. تعثر الدفع</span>
+</button>
+<button class="tab-btn px-4 py-2 rounded-full font-label-md text-label-md transition-all duration-300 flex items-center gap-1.5 text-on-surface-variant hover:text-on-surface" id="tab-btn-expired" onclick="switchTab('expired')" type="button">
+<span class="material-symbols-outlined text-[18px]">history_toggle_off</span>
+<span>4. انتهاء المهلة</span>
+</button>
+</div>
+</div>
+<!-- TAB 1: SUCCESS STATE -->
+<div class="tab-content transition-all duration-500" id="view-success">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Main Confirmation Panel -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-space-xl shadow-md relative overflow-hidden">
+<div class="absolute -top-16 -left-16 w-48 h-48 rounded-full bg-secondary-container/20 blur-2xl pointer-events-none"></div>
+<div class="absolute -bottom-16 -right-16 w-48 h-48 rounded-full bg-primary-fixed/20 blur-2xl pointer-events-none"></div>
+<!-- Hero Status Visual -->
+<div class="flex flex-col items-center text-center mb-space-lg relative z-10">
+<div class="relative mb-4">
+<div class="w-20 h-20 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[44px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<span class="absolute -top-1 -right-1 flex h-6 w-6">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-fixed-dim opacity-75"></span>
+<span class="relative inline-flex rounded-full h-6 w-6 bg-secondary text-on-secondary items-center justify-center text-[10px]">✓</span>
+</span>
+</div>
+<div class="inline-flex items-center gap-1.5 bg-secondary-container/40 text-on-secondary-container px-3 py-1 rounded-full font-label-sm text-label-sm mb-3">
+<span class="material-symbols-outlined text-[14px]">format_image_left</span>
+<span>تمت معالجة الدفعة رقم #882910 بنجاح فوري</span>
+</div>
+<h2 class="font-display-lg text-headline-lg text-on-surface max-w-md">تم تأكيد طلبك وسداد 2,396 ج.م بنجاح!</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-lg">
+              شكراً لاختيارك Glow. جهزنا كل منتجاتك بكل شغف وتم توجيه الشحنة إلى فريق التوصيل السريع بالساحل الشمالي.
+            </p>
+</div>
+<!-- Quick Delivery Barometer Banner -->
+<div class="bg-surface-container-low rounded-xl p-space-md mb-space-lg flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined text-[22px]">local_shipping</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">موعد الاستلام المتوقع: اليوم، بين 3:00 - 5:00 عصراً</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">هاسيندا باي (Hacienda Bay) - فيلا 42، ك 124 الساحل الشمالي</p>
+</div>
+</div>
+<span class="bg-secondary text-on-secondary px-3 py-1 rounded-full font-label-sm text-label-sm">شحن VIP سريع</span>
+</div>
+<!-- Actions -->
+<div class="flex flex-col sm:flex-row items-center gap-3 pt-2">
+<button class="w-full sm:flex-1 py-3 px-6 rounded-full bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg transition-all flex items-center justify-center gap-2 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">near_me</span>
+<span>تتبع مسار الشحنة المباشر</span>
+</button>
+<button class="w-full sm:w-auto py-3 px-6 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-lg text-label-lg transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">download</span>
+<span>تحميل الفاتورة الضريبية PDF</span>
+</button>
+</div>
+</div>
+<!-- Receipt Card & Purchased Items Breakdown -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm relative">
+<div class="flex items-center justify-between mb-space-md pb-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">تفاصيل الإيصال المالي</span>
+<p class="font-headline-sm text-headline-sm text-on-surface">#GLW-92841-EG</p>
+</div>
+<span class="bg-secondary-container/50 text-on-secondary-container font-label-sm text-label-sm px-2.5 py-1 rounded-full flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> مدفوع إلكترونياً
+              </span>
+</div>
+<div class="space-y-3 font-body-sm text-body-sm">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>طريقة السداد</span>
+<span class="font-label-md text-label-md text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">credit_card</span>
+                  CIB Visa •••• 4289
+                </span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>رمز التفويض المصرفي</span>
+<span class="font-label-md text-label-md font-mono text-on-surface">AUTH-882910</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>تاريخ ووقت المعاملة</span>
+<span class="text-on-surface">26 يوليو 2025 - 11:42 ص</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>المبلغ الأصلي قبل الخصم</span>
+<span class="line-through text-outline">2,820 ج.م</span>
+</div>
+<div class="flex justify-between items-center text-secondary">
+<span>كود الخصم المطبق (SUMMER20)</span>
+<span>-424 ج.م</span>
+</div>
+<div class="flex justify-between items-center text-on-surface font-headline-sm text-headline-sm pt-3 mt-2 bg-surface-container-low p-3 rounded-lg">
+<span>المبلغ المدفوع بالكامل</span>
+<span class="text-primary font-bold">2,396 ج.م</span>
+</div>
+</div>
+<!-- Items peek list -->
+<div class="mt-space-md pt-space-sm space-y-2.5">
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-2">المنتجات المشمولة في هذا الطلب (2 قطعة)</p>
+<div class="flex items-center gap-3 bg-surface-container-low/60 p-2 rounded-lg">
+<img class="w-12 h-12 rounded-lg object-cover" data-alt="Luxury Mediterranean sunscreen lotion with coral pump bottle sitting beside sea glass and warm golden sand reflection" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkzY9iRbAiv97A2vzhQ6OCu0vpTT8PIS8VPPLogVs6ch9mfDZrgdE0XmKArcUJ8QtGyHFUBGdfZfIQIxUch4zOBG9ZiB7bYJIhpk0l3MfijC4caWcN5Nwib-5mHDeUJGbpsodb5X-_Q4_M8wIMVdDFeDLEPJYb450MRcH_poLPXk8ZLhP-LibDFRGIDXvv1cVednTVeH6FTmjfuDvUJG5ePJ358vxEKu3BJ_nrA3Q"/>
+<div class="flex-1 min-w-0">
+<p class="font-label-md text-label-md text-on-surface truncate">واقي شمس سائل Glow Solstice SPF 50+</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">الكمية: 1 • الحجم: 100 مل</p>
+</div>
+<span class="font-label-md text-label-md text-on-surface">850 ج.م</span>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-low/60 p-2 rounded-lg">
+<img class="w-12 h-12 rounded-lg object-cover" data-alt="High-end terracotta linen beach kimono folded elegantly under bright Mediterranean sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD841uRAcWUnZd3MhYpbgtg9l7UaKZlu6vPpK3IVFJkZ0G4x6QicLJnntcWwUrIMnnHCrrt_XNfrssWZ3Ruih8KfbG8uSj5XNzM8_7B-TZwLfCLMyFrJpF4BoaEbOtyKFOHv1KQaV6Cgeg2fybUeUZIVD4OOxEhqlF9RRq_C5Zg6yse0Qi_pkig_TeLql2N1Ljm8caR63jcjmAeqsoENPfDpYEuWEU8aNXUPRs_Q9s"/>
+<div class="flex-1 min-w-0">
+<p class="font-label-md text-label-md text-on-surface truncate">كيمونو شاطئ كتان طبيعي ترابي</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">الكمية: 1 • المقاس: M/L</p>
+</div>
+<span class="font-label-md text-label-md text-on-surface">1,546 ج.م</span>
+</div>
+</div>
+</div>
+<!-- Merchant Confidence Badge -->
+<div class="bg-surface-container-high/50 rounded-xl p-space-md flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[24px]">verified_user</span>
+<div class="text-body-sm font-body-sm text-on-surface">
+<span class="font-bold">ضمان Glow الذهبي:</span> استرجاع مجاني خلال 14 يوماً مع مندوب الاستلام في أي مكان بالساحل أو القاهرة.
+            </div>
+</div>
+</div>
+</div>
+</div>
+<!-- TAB 2: PENDING FAWRY STATE -->
+<div class="tab-content hidden transition-all duration-500" id="view-pending">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Main Fawry Instruction Card -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded-xl p-space-xl shadow-md relative">
+<div class="flex items-start justify-between flex-wrap gap-space-md mb-space-lg">
+<div class="flex items-center gap-4">
+<div class="relative">
+<div class="w-16 h-16 rounded-full bg-tertiary-fixed/30 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[36px] animate-pulse">hourglass_bottom</span>
+</div>
+<span class="absolute -bottom-1 -left-1 w-5 h-5 rounded-full bg-tertiary-fixed-dim text-on-tertiary-fixed flex items-center justify-center font-bold text-[10px]">!</span>
+</div>
+<div>
+<span class="bg-tertiary-fixed/40 text-on-tertiary-fixed-variant px-3 py-1 rounded-full font-label-sm text-label-sm">الطلب محجوز ومؤكد مبدئياً</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">بانتظار سداد كود فوري (Fawry Pay)</h2>
+</div>
+</div>
+<!-- Dynamic Countdown Pill -->
+<div class="bg-surface-container px-4 py-2.5 rounded-xl flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">timer</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">المهلة المتبقية للسداد:</p>
+<p class="font-label-lg text-label-lg text-primary font-bold font-mono">47 ساعة و 58 دقيقة</p>
+</div>
+</div>
+</div>
+<!-- Big Reference Box -->
+<div class="bg-surface-container-low rounded-xl p-space-lg mb-space-lg">
+<div class="text-center max-w-md mx-auto">
+<p class="font-body-md text-body-md text-on-surface-variant mb-1">توجه لأي منفذ فوري، ماكينة POS، أو عبر تطبيق فوري باي واستخدم هذا الكود:</p>
+<div class="my-space-md bg-surface-container-lowest py-space-md px-space-lg rounded-xl shadow-sm flex items-center justify-between gap-4">
+<div class="flex flex-col text-right">
+<span class="font-label-sm text-label-sm text-outline">كود دفع فوري المرجعي</span>
+<span class="font-display-lg text-display-lg font-mono text-primary font-bold tracking-wider" id="fawry-code">735 410 982</span>
+</div>
+<button class="px-4 py-2.5 bg-primary-fixed text-on-primary-fixed-variant hover:bg-primary-container hover:text-on-primary rounded-full font-label-md text-label-md flex items-center gap-1.5 transition-all" onclick="copyFawryCode()" type="button">
+<span class="material-symbols-outlined text-[18px]" id="copy-icon">content_copy</span>
+<span id="copy-text">نسخ الكود</span>
+</button>
+</div>
+<div class="flex items-center justify-center gap-6 text-body-sm font-body-sm text-on-surface-variant">
+<span>المبلغ المطلوب سداده: <strong class="text-on-surface font-bold">2,396 ج.م</strong></span>
+<span>•</span>
+<span>رسوم الخدمة: <strong class="text-secondary font-bold">0.00 ج.م (تتحملها جلو)</strong></span>
+</div>
+</div>
+</div>
+<!-- Notification & Reminder Checkbox Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm mb-space-lg flex items-start gap-3">
+<input checked="" class="mt-1 w-5 h-5 rounded accent-primary-container cursor-pointer" id="reminder-sms" type="checkbox"/>
+<label class="cursor-pointer select-none" for="reminder-sms">
+<span class="font-label-lg text-label-lg text-on-surface block">تفعيل التذكير الذكي عبر SMS والواتساب (موصى به)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mt-0.5">سنرسل لك تنبيهاً مباشراً قبل انتهاء مهلة الكود بـ 6 ساعات لحماية حجز قطعك ومنع إلغاء الطلب تلقائياً.</span>
+</label>
+</div>
+<!-- Fawry Payment Steps -->
+<div class="mb-space-lg">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-3">خطوات الدفع عبر فوري:</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm">
+<div class="bg-surface-container-low p-3 rounded-xl flex items-start gap-2">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary font-bold text-xs flex items-center justify-center shrink-0">1</span>
+<p class="font-body-sm text-body-sm text-on-surface">اختر مدفوعات فوري ثم ادخل كود الخدمة <strong>788</strong> (Glow Pay).</p>
+</div>
+<div class="bg-surface-container-low p-3 rounded-xl flex items-start gap-2">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary font-bold text-xs flex items-center justify-center shrink-0">2</span>
+<p class="font-body-sm text-body-sm text-on-surface">أدخل الكود المرجعي <strong>735 410 982</strong> وتأكد من ظهور اسمك.</p>
+</div>
+<div class="bg-surface-container-low p-3 rounded-xl flex items-start gap-2">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary font-bold text-xs flex items-center justify-center shrink-0">3</span>
+<p class="font-body-sm text-body-sm text-on-surface">سدد المبلغ نقداً واحتفظ بالإيصال الورقي لتأكيد الاستلام الفوري.</p>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col sm:flex-row items-center gap-3 pt-2">
+<button class="w-full sm:flex-1 py-3 px-6 rounded-full bg-secondary hover:bg-on-secondary-container text-on-secondary font-label-lg text-label-lg transition-all flex items-center justify-center gap-2 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">storefront</span>
+<span>عرض أقرب 5 فروع فوري وموزعين معتمدين</span>
+</button>
+<button class="w-full sm:w-auto py-3 px-6 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-lg text-label-lg transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">swap_horiz</span>
+<span>إلغاء وتغيير وسيلة الدفع (بطاقة / إنستاباي)</span>
+</button>
+</div>
+</div>
+<!-- Sidebar Summary & Branch Locator Card -->
+<div class="lg:col-span-4 flex flex-col gap-space-md">
+<!-- Mini Interactive Store Locator Mock -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-lg text-label-lg text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">pin_drop</span>
+                أقرب المنافذ لمنطقة سكنك
+              </span>
+<span class="text-label-sm font-label-sm text-primary">الساحل الشمالي</span>
+</div>
+<div class="w-full h-36 bg-cover bg-center rounded-lg mb-3 shadow-inner relative flex items-end p-2" data-location="Marina El Alamein, Egypt" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCfa-6ozhQNDsuuUIRSClhWhuhUcsd4FU7Kq4ec2Y-a-GWVq-xsBYV4lKJQu4Ih1a_MgX2hBT3VSTKumXyQ3akM9ua9A_ok6x-HY9Ed0vjSv6wD3yS2tM7v05iIaEgBPVZBUb6crXoZvVcSidJxXFFLC8mEMbFpPJSsWa-C-UPE_pXGUmL1O6e1-y1eD31e2HVLRukB3RfdNhoN2evdkOGqpZDeOMoLzLMz5CrYXvs');">
+<div class="bg-surface-container-lowest/90 backdrop-blur-sm p-2 rounded-lg text-xs w-full flex justify-between items-center">
+<span>سوبر ماركت سعودي - بورتو جولف</span>
+<span class="text-secondary font-bold">1.2 كم</span>
+</div>
+</div>
+<ul class="space-y-2 text-body-sm font-body-sm text-on-surface">
+<li class="p-2 rounded-lg bg-surface-container-low flex justify-between items-center">
+<div>
+<p class="font-label-md text-label-md">صيدليات العزبي - هاسيندا وايت</p>
+<p class="text-body-sm text-on-surface-variant">مفتوح الآن حتى 2:00 صباحاً</p>
+</div>
+<span class="text-primary font-bold">850 م</span>
+</li>
+<li class="p-2 rounded-lg bg-surface-container-low flex justify-between items-center">
+<div>
+<p class="font-label-md text-label-md">أون ران كشك فوري - ك 126</p>
+<p class="text-body-sm text-on-surface-variant">متاح 24 ساعة</p>
+</div>
+<span class="text-primary font-bold">2.4 كم</span>
+</li>
+</ul>
+</div>
+<!-- Safety guarantee -->
+<div class="bg-tertiary-fixed/20 p-space-md rounded-xl text-body-sm font-body-sm text-on-surface">
+<div class="flex items-center gap-2 text-tertiary mb-1 font-bold">
+<span class="material-symbols-outlined text-[18px]">lock_clock</span>
+              حماية المخزون مؤمنة بالكامل
+            </div>
+            تبقى القطع في سلتك محجوزة حصرياً باسمك طوال فترة سريان الكود ولن يتم عرضها لأي متسوق آخر حتى انتهاء المؤقت.
+          </div>
+</div>
+</div>
+</div>
+<!-- TAB 3: FAILED STATE -->
+<div class="tab-content hidden transition-all duration-500" id="view-failed">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Error Core Panel -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded-xl p-space-xl shadow-md relative">
+<div class="flex items-start gap-4 mb-space-lg">
+<div class="w-16 h-16 rounded-full bg-error-container text-on-error-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[36px]" style="font-variation-settings: 'FILL' 1;">error</span>
+</div>
+<div>
+<span class="bg-error-container text-on-error-container px-3 py-0.5 rounded-full font-label-sm text-label-sm">رمز الخطأ المصرفي: REF-DEC402</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1.5">تعذر إتمام عملية الدفع الإلكتروني</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">لم يتم خصم أي مبالغ مالية من حسابك أو بطاقتك الائتمانية.</p>
+</div>
+</div>
+<!-- Human explanation box -->
+<div class="bg-error-container/30 rounded-xl p-space-md mb-space-lg">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-error text-[20px] mt-0.5">info</span>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">السبب الموضح من البنك المصدر للبطاقة:</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-relaxed">
+                  رفض البنك المصدر للبطاقة المنتهية برقم •••• 4289 هذه المعاملة (السبب المرجح: عدم توفر رصيد كافٍ لتغطية العملية، أو تجاوز حد الشراء اليومي أونلاين المحدد من تطبيق البنك).
+                </p>
+</div>
+</div>
+</div>
+<!-- 30-Minute Grace Reservation -->
+<div class="bg-surface-container-low rounded-xl p-space-md mb-space-lg flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[24px]">timelapse</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface">طلبك لا يزال محفوظاً لمدة 30 دقيقة قادمة</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">لن تفقد مشترياتك في السلة؛ اختر وسيلة بديلة لإنهاء الطلب دون إعادة اختيار القطع.</p>
+</div>
+</div>
+<span class="font-mono font-bold text-primary text-label-lg bg-surface-container px-3 py-1.5 rounded-lg">28:44 متبقية</span>
+</div>
+<!-- Alternate Payment Methods Fast Grid -->
+<div class="mb-space-lg">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-3">طرق سداد بديلة متاحة للتنفيذ الفوري:</h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+<div class="p-3 bg-surface-container-low hover:bg-surface-container rounded-xl cursor-pointer transition-all flex flex-col justify-between">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-lg text-label-lg text-on-surface">InstaPay مصر</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">bolt</span>
+</div>
+<p class="text-body-sm text-on-surface-variant">تحويل لحظي مباشر عبر الحساب أو رقم الهاتف</p>
+</div>
+<div class="p-3 bg-surface-container-low hover:bg-surface-container rounded-xl cursor-pointer transition-all flex flex-col justify-between">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-lg text-label-lg text-on-surface">بطاقة أخرى</span>
+<span class="material-symbols-outlined text-primary text-[20px]">credit_card</span>
+</div>
+<p class="text-body-sm text-on-surface-variant">فيزا، ماستركارد، أو ميزة مصرفية أخرى</p>
+</div>
+<div class="p-3 bg-surface-container-low hover:bg-surface-container rounded-xl cursor-pointer transition-all flex flex-col justify-between">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-lg text-label-lg text-on-surface">الدفع عند الاستلام</span>
+<span class="material-symbols-outlined text-tertiary text-[20px]">payments</span>
+</div>
+<p class="text-body-sm text-on-surface-variant">سدد كاش أو عبر الـ POS لمندوب التوصيل بالساحل</p>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col sm:flex-row items-center gap-3 pt-2">
+<button class="w-full sm:flex-1 py-3 px-6 rounded-full bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg transition-all flex items-center justify-center gap-2 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">refresh</span>
+<span>إعادة المحاولة بنفس البطاقة</span>
+</button>
+<button class="w-full sm:w-auto py-3 px-6 rounded-full bg-secondary hover:bg-on-secondary-container text-on-secondary font-label-lg text-label-lg transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">account_balance_wallet</span>
+<span>اختيار وسيلة دفع أخرى (InstaPay أو كاش)</span>
+</button>
+</div>
+<!-- Instant Help Link -->
+<div class="mt-space-lg text-center">
+<a class="inline-flex items-center gap-2 text-primary font-label-md text-label-md hover:underline" href="#">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+<span>تواجهين صعوبة؟ تحدثي مع خدمة عملاء جلو الآن لحل المشكلة فوراً على واتساب</span>
+</a>
+</div>
+</div>
+<!-- Helpful Diagnostics Column -->
+<div class="lg:col-span-4 flex flex-col gap-space-md">
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<h4 class="font-label-lg text-label-lg text-on-surface mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">help_center</span>
+              حلول سريعة شائعة:
+            </h4>
+<div class="space-y-3 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex gap-2">
+<span class="text-primary font-bold">1.</span>
+<span>تأكدي من تفعيل خيار <strong>الشراء عبر الإنترنت (E-Commerce)</strong> من إعدادات البطاقة بتطبيق البنك.</span>
+</div>
+<div class="flex gap-2">
+<span class="text-primary font-bold">2.</span>
+<span>راجعي رسائل SMS للتأكد من وصول كود التحقق الأمني (OTP) وإدخاله قبل انتهاء مؤقت الصفحة.</span>
+</div>
+<div class="flex gap-2">
+<span class="text-primary font-bold">3.</span>
+<span>يمكنك استخدام <strong>InstaPay</strong> كبديل فوري دون أي قيود على سقف البطاقات الائتمانية.</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-md text-center">
+<p class="font-label-md text-label-md text-on-surface">رقم مرجع المحاولة الفاشلة</p>
+<p class="font-mono text-body-md text-outline font-bold mt-1">TXN-FAIL-883901-EG</p>
+<p class="text-body-sm text-on-surface-variant mt-2">احتفظي بهذا الرمز إذا أردتِ الاستفسار من البنك المصدر لبطاقتك.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- TAB 4: EXPIRED CODE STATE -->
+<div class="tab-content hidden transition-all duration-500" id="view-expired">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Expired Notice Banner Card -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded-xl p-space-xl shadow-md relative">
+<div class="flex items-start gap-4 mb-space-lg">
+<div class="w-16 h-16 rounded-full bg-surface-container-high text-outline flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[36px]">history_toggle_off</span>
+</div>
+<div>
+<span class="bg-surface-container-high text-on-surface-variant px-3 py-0.5 rounded-full font-label-sm text-label-sm">حالة الطلب: كود غير صالح</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1.5">انتهت مهلة سداد كود فوري لهذا الطلب</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">مرت أكثر من 48 ساعة دون إتمام الدفع لدى أي من منافذ الخدمة.</p>
+</div>
+</div>
+<!-- Inventory Release Explanation Box -->
+<div class="bg-surface-container-low rounded-xl p-space-md mb-space-lg">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-outline text-[22px] mt-0.5">inventory_2</span>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">تم تحرير القطع المحجوزة وإعادتها للمخزن</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-relaxed">
+                  نظراً للطلب المرتفع على مجموعات الساحل الصيفية، يتم إلغاء الحجز المؤقت تلقائياً بعد مرور 48 ساعة لإتاحة الفرصة للمتسوقين الآخرين. لا تقلقي، منتجاتك لا تزال متوفرة بالمخزن حتى هذه اللحظة!
+                </p>
+</div>
+</div>
+</div>
+<!-- Expired Code Details Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm mb-space-lg flex flex-col sm:flex-row items-center justify-between gap-4">
+<div>
+<span class="font-label-sm text-label-sm text-outline">الكود السابق الذي انتهت صلاحيته</span>
+<p class="font-mono text-headline-sm text-outline-variant line-through font-bold">735 410 982</p>
+<p class="font-body-sm text-body-sm text-outline">انتهى يوم أمس 25 يوليو - 11:59 م</p>
+</div>
+<div class="text-left sm:text-right">
+<span class="font-label-sm text-label-sm text-outline">قيمة الطلب غير المسدد</span>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold">2,396 ج.م</p>
+</div>
+</div>
+<!-- Primary Recovery Action -->
+<div class="bg-surface-container rounded-xl p-space-md mb-space-lg flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">cached</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">تريدين إتمام الشراء الآن؟</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">نقوم فوراً بإعادة حجز نفس المنتجات وتوليد كود دفع فوري جديد صالح لمدة 48 ساعة إضافية.</p>
+</div>
+</div>
+<button class="w-full sm:w-auto py-3 px-6 rounded-full bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg transition-all flex items-center justify-center gap-2 shadow-sm whitespace-nowrap">
+<span class="material-symbols-outlined text-[20px]">add_circle</span>
+<span>إصدار كود دفع جديد واستعادة الطلب فوراً</span>
+</button>
+</div>
+<!-- Secondary Actions -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2">
+<button class="w-full sm:w-auto py-2.5 px-6 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">shopping_cart</span>
+<span>العودة وتعديل محتويات السلة</span>
+</button>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors flex items-center gap-1" href="#">
+<span>تصفح أحدث وصولات Glow لهذا الأسبوع</span>
+<span class="material-symbols-outlined text-[16px]">chevron_left</span>
+</a>
+</div>
+</div>
+<!-- Cart Snapshot Recovery Preview -->
+<div class="lg:col-span-4 flex flex-col gap-space-md">
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<h4 class="font-label-lg text-label-lg text-on-surface mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">inventory</span>
+              محتويات طلبك الجاهزة للاستعادة:
+            </h4>
+<div class="space-y-3">
+<div class="flex items-center gap-3 bg-surface-container-low p-2 rounded-lg">
+<img class="w-12 h-12 rounded-lg object-cover" data-alt="Mediterranean luxury sunscreen bottle in sunlit coastal bathroom setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYvYopNJn13hTRxX4QN9VAWmHQfRX5fYs1H--1wIUkctxrBm1iY0wrx8HM2vzKwK9u11Yb9uDvfx6Nz6uTGVg5L6PF3jxTQviRns4UhRXVUCMymsDza4MEQw0DdVLwSsW2ehEDFZ4I80jNKDTjUrm296TaevWGOgCDWZbysgRMBf_e--dR9MsNcT0LU0bwFjHNgh5bFWtHncsqlC8bW-S4f-zI9ULlJcOULVEqup4"/>
+<div class="flex-1 min-w-0">
+<p class="font-label-md text-label-md text-on-surface truncate">واقي شمس سائل Glow Solstice SPF 50+</p>
+<p class="font-body-sm text-body-sm text-secondary">متوفر بالمخزن (3 قطع فقط)</p>
+</div>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-low p-2 rounded-lg">
+<img class="w-12 h-12 rounded-lg object-cover" data-alt="Terracotta linen resort kimono styled on a wooden beach lounger" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKtHMgRbWy_ufHIASQnjbiPhqy5H58hc9XayAZdTbSNY4o1hIZeV4jnPoedbRGWcxTF0tC0BrwpwYhuiqtFo288xCR0oCWftJKXEnecVRGQPZmCG0775COyVUaAetk7Hdn9LS7cKAOO95Tnrbp6E6UApkq7p-OzFu3goUhaPB4J8EjVkwmnueO4ouUY5EpccBCcc94wlm7JxL3fjZ5yEg9Upn4F79d-Ea51PkPD6Q"/>
+<div class="flex-1 min-w-0">
+<p class="font-label-md text-label-md text-on-surface truncate">كيمونو شاطئ كتان طبيعي ترابي</p>
+<p class="font-body-sm text-body-sm text-secondary">متوفر بالمخزن</p>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 bg-surface-container-high/40 p-3 rounded-lg text-center">
+<span class="font-label-sm text-label-sm text-outline">إجمالي القيمة السابقة</span>
+<p class="font-headline-sm text-headline-sm text-primary font-bold">2,396 ج.م</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">الأسعار وكوبون الخصم محفوظان عند الاستعادة</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Global Help / Assistance Banner -->
+<div class="mt-space-xl bg-surface-container-low rounded-xl p-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container/60 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[28px]">headset_mic</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">فريق خدمة عملاء Glow بالساحل والقاهرة متاح على مدار الساعة</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">هل واجهتِ أي استفسار بشأن الفواتير، الاسترجاع، أو مواعيد تسليم الشحنات؟</p>
+</div>
+</div>
+<div class="flex items-center gap-3 w-full md:w-auto">
+<a class="px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-surface-container-high transition-colors flex items-center gap-1.5" href="tel:19842">
+<span class="material-symbols-outlined text-[18px]">call</span>
+<span>الخط الساخن: 19842</span>
+</a>
+<a class="px-5 py-2.5 rounded-full bg-secondary text-on-secondary font-label-md text-label-md shadow-sm hover:bg-on-secondary-container transition-colors flex items-center gap-1.5" href="#">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>محادثة واتساب سريعة</span>
+</a>
+</div>
+</div>
+</div>
+<script>
+    function switchTab(tabId) {
+      // Hide all contents
+      const contents = document.querySelectorAll('.tab-content');
+      contents.forEach(content => content.classList.add('hidden'));
+
+      // Remove active state from all buttons
+      const buttons = document.querySelectorAll('.tab-btn');
+      buttons.forEach(btn => {
+        btn.classList.remove('bg-surface-container-lowest', 'text-secondary', 'text-primary', 'shadow-sm');
+        btn.classList.add('text-on-surface-variant');
+      });
+
+      // Show targeted tab
+      const targetContent = document.getElementById('view-' + tabId);
+      if (targetContent) {
+        targetContent.classList.remove('hidden');
+      }
+
+      // Highlight active button
+      const activeBtn = document.getElementById('tab-btn-' + tabId);
+      if (activeBtn) {
+        activeBtn.classList.remove('text-on-surface-variant');
+        activeBtn.classList.add('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+      }
+    }
+
+    function copyFawryCode() {
+      const code = "735410982";
+      navigator.clipboard.writeText(code).then(() => {
+        const copyText = document.getElementById('copy-text');
+        const copyIcon = document.getElementById('copy-icon');
+        if (copyText && copyIcon) {
+          copyText.innerText = "تم النسخ بنجاح!";
+          copyIcon.innerText = "check";
+          setTimeout(() => {
+            copyText.innerText = "نسخ الكود";
+            copyIcon.innerText = "content_copy";
+          }, 2500);
+        }
+      });
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-low py-space-lg shadow-[0_-1px_8px_rgba(164,60,18,0.02)]"><div class="max-w-7xl mx-auto px-margin flex flex-col md:flex-row items-center justify-between gap-space-sm text-body-sm font-body-sm text-on-surface-variant"><div class="flex items-center gap-space-sm"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-secondary text-[16px]">verified</span>شهادة PCI-DSS الدولية</span><span>•</span><span>اتصال SSL 256-Bit</span></div><p>© 2025 Glow E-Commerce. جميع الحقوق محفوظة.</p></div></footer></body></html>

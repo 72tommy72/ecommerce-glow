@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><title>Glow Seller App</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#fff8f6;direction:rtl;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-secondary-fixed": "#00201d", "tertiary-fixed": "#ffe16e", "background": "#fff8f6", "on-error-container": "#93000a", "surface-container-low": "#fff1ec", "error": "#ba1a1a", "on-primary-fixed-variant": "#822800", "surface-dim": "#f2d3ca", "inverse-primary": "#ffb59c", "surface-variant": "#fbdcd2", "tertiary-fixed-dim": "#e9c400", "primary-fixed-dim": "#ffb59c", "on-primary": "#ffffff", "surface-container": "#ffe9e3", "surface-tint": "#a43c12", "tertiary-container": "#c1a200", "on-secondary-fixed-variant": "#00504a", "outline": "#8b7169", "inverse-surface": "#3f2c26", "on-surface": "#281812", "surface-container-highest": "#fbdcd2", "on-surface-variant": "#57423b", "on-tertiary-fixed": "#221b00", "secondary-container": "#9deee4", "inverse-on-surface": "#ffede8", "error-container": "#ffdad6", "on-primary-container": "#6c2000", "secondary-fixed": "#a0f1e7", "surface-container-lowest": "#ffffff", "surface-bright": "#fff8f6", "surface-container-high": "#ffe2d9", "on-secondary-container": "#0c6f66", "on-error": "#ffffff", "outline-variant": "#dec0b6", "on-tertiary-container": "#463900", "primary-container": "#ff7f50", "on-primary-fixed": "#380c00", "secondary-fixed-dim": "#84d5cb", "surface": "#fff8f6", "primary": "#a43c12", "tertiary": "#705d00", "on-secondary": "#ffffff", "on-tertiary": "#ffffff", "primary-fixed": "#ffdbcf", "on-tertiary-fixed-variant": "#544600", "on-background": "#281812", "secondary": "#016a62" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "gutter": "1rem", "margin-mobile": "1rem", "space-xl": "2rem", "space-lg": "1.5rem", "margin": "1.5rem", "space-md": "1rem", "gutter-mobile": "0.75rem", "space-sm": "0.5rem", "space-xs": "0.25rem" }, fontFamily: { "label-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"] }, fontSize: { "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "display-lg": ["34px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "30px", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-lg": ["26px", { "lineHeight": "38px", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_4px_20px_-2px_rgba(164,60,18,0.06)]"><div class="h-16 px-margin-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container"><span class="material-symbols-outlined text-[20px]">storefront</span></div><div class="flex flex-col text-right"><div class="flex items-center gap-1"><span class="font-label-sm text-label-sm text-secondary font-bold">متجر جلو</span><span class="w-1.5 h-1.5 rounded-full bg-secondary inline-block"></span></div><h1 class="font-headline-sm text-headline-sm text-on-surface leading-tight">Seller More Menu</h1></div></div><div class="flex items-center gap-space-xs"><button aria-label="التنبيهات" class="relative w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-primary-container ring-2 ring-surface"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 w-full pt-16 pb-24 bg-surface"><div class="flex flex-col w-full px-margin-mobile pb-space-xl gap-space-md">
+<!-- Action Bar: Top Quick Action -->
+<div class="flex items-center justify-between pt-space-sm">
+<div class="flex items-center gap-space-xs text-on-surface">
+<span class="material-symbols-outlined text-primary text-[22px]">confirmation_number</span>
+<span class="font-headline-sm text-headline-sm">حملات التخفيض</span>
+</div>
+<button aria-expanded="false" aria-haspopup="dialog" class="flex items-center gap-1.5 px-4 py-2 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-[0_4px_16px_-2px_rgba(164,60,18,0.25)] active:scale-95 transition-transform" id="openCreateSheetBtn">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>إنشاء كوبون جديد</span>
+</button>
+</div>
+<!-- Performance Header Banner -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low shadow-[0_4px_16px_-2px_rgba(164,60,18,0.06)] p-space-md">
+<!-- Ambient Mediterranean Sun-Glow Effect -->
+<div class="absolute -top-10 -left-10 w-36 h-36 rounded-full bg-primary-container/20 blur-2xl pointer-events-none"></div>
+<div class="absolute -bottom-8 -right-8 w-28 h-28 rounded-full bg-secondary-container/30 blur-xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container animate-pulse"></span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">أداء كوبونات متجرك في صيف 2025</h2>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm">موسمي ☀️</span>
+</div>
+<!-- Stats Triple Grid -->
+<div class="grid grid-cols-3 gap-space-xs pt-1">
+<div class="flex flex-col p-2.5 rounded-lg bg-surface-container-lowest shadow-[0_2px_8px_-1px_rgba(164,60,18,0.04)]">
+<span class="font-label-sm text-label-sm text-on-surface-variant">مبيعات محفزة</span>
+<span class="font-headline-sm text-headline-sm text-primary mt-1 font-bold">84,200</span>
+<span class="font-body-sm text-body-sm text-outline">ج.م</span>
+</div>
+<div class="flex flex-col p-2.5 rounded-lg bg-surface-container-lowest shadow-[0_2px_8px_-1px_rgba(164,60,18,0.04)]">
+<span class="font-label-sm text-label-sm text-on-surface-variant">مرات الاستخدام</span>
+<span class="font-headline-sm text-headline-sm text-secondary mt-1 font-bold">184</span>
+<span class="font-body-sm text-body-sm text-outline">طلب مكتمل</span>
+</div>
+<div class="flex flex-col p-2.5 rounded-lg bg-surface-container-lowest shadow-[0_2px_8px_-1px_rgba(164,60,18,0.04)]">
+<span class="font-label-sm text-label-sm text-on-surface-variant">متوسط التوفير</span>
+<span class="font-headline-sm text-headline-sm text-tertiary mt-1 font-bold">65</span>
+<span class="font-body-sm text-body-sm text-outline">ج.م / عميلة</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Filter Horizontal Tabs -->
+<div class="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none" role="tablist">
+<button class="filter-tab active px-4 py-2 rounded-full font-label-md text-label-md whitespace-nowrap bg-primary-container text-on-primary transition-all shadow-sm" data-tab="active">
+      النشطة (3)
+    </button>
+<button class="filter-tab px-4 py-2 rounded-full font-label-md text-label-md whitespace-nowrap bg-surface-container text-on-surface-variant hover:text-on-surface transition-all" data-tab="scheduled">
+      المجدولة (1)
+    </button>
+<button class="filter-tab px-4 py-2 rounded-full font-label-md text-label-md whitespace-nowrap bg-surface-container text-on-surface-variant hover:text-on-surface transition-all" data-tab="exhausted">
+      استنفدت الحد (1)
+    </button>
+<button class="filter-tab px-4 py-2 rounded-full font-label-md text-label-md whitespace-nowrap bg-surface-container text-on-surface-variant hover:text-on-surface transition-all" data-tab="expired">
+      المنتهية (2)
+    </button>
+</div>
+<!-- Coupon List Cards -->
+<div class="flex flex-col gap-space-sm" id="couponsList">
+<!-- Card 1: Active 20% Off -->
+<article class="relative flex flex-col rounded-xl bg-surface-container-lowest p-space-md shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] transition-all">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center gap-2">
+<!-- Ticket Code Box -->
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low active:bg-surface-container transition-colors group" onclick="copyCode('DAR20', this)">
+<span class="font-headline-sm text-headline-sm tracking-wider font-extrabold text-on-surface uppercase">DAR20</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant group-hover:text-primary transition-colors">content_copy</span>
+</button>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+              نشط فعال ✅
+            </span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface mt-1 truncate">خصم 20% على فساتين الكتان</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">تشكيلة الكتان الصيفية فقط • ينتهي 31 أغسطس 2025</p>
+</div>
+<button aria-label="خيارات إضافية" class="w-9 h-9 rounded-full flex items-center justify-center bg-surface-container-low text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+<!-- Usage Progress Bar -->
+<div class="mt-space-sm pt-2 flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">الاستهلاك: 84 من أصل 100 طلب</span>
+<span class="font-bold text-primary">84%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full rounded-full bg-primary-container transition-all" style="width: 84%"></div>
+</div>
+</div>
+<!-- Quick Action Buttons -->
+<div class="flex items-center justify-end gap-space-xs mt-space-md pt-space-xs">
+<button class="px-3 py-1.5 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">pause_circle</span>
+<span>إيقاف مؤقت</span>
+</button>
+<button class="px-3 py-1.5 rounded-full font-label-md text-label-md text-primary bg-primary-fixed/40 hover:bg-primary-fixed transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+<span>تعديل الشروط</span>
+</button>
+</div>
+</article>
+<!-- Card 2: Active Free Coastal Shipping -->
+<article class="relative flex flex-col rounded-xl bg-surface-container-lowest p-space-md shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] transition-all">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center gap-2">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low active:bg-surface-container transition-colors group" onclick="copyCode('SAHELFREE', this)">
+<span class="font-headline-sm text-headline-sm tracking-wider font-extrabold text-on-surface uppercase">SAHELFREE</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant group-hover:text-primary transition-colors">content_copy</span>
+</button>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+              نشط فعال ✅
+            </span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface mt-1 truncate">شحن ساحلي مجاني لقرى الساحل الشمالي</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">للطلبات فوق 1,000 ج.م • متاح طوال الصيف</p>
+</div>
+<button aria-label="خيارات إضافية" class="w-9 h-9 rounded-full flex items-center justify-center bg-surface-container-low text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+<!-- Usage Progress -->
+<div class="mt-space-sm pt-2 flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">الاستهلاك: 42 من أصل 50 شحنة</span>
+<span class="font-bold text-secondary">84%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full rounded-full bg-secondary transition-all" style="width: 84%"></div>
+</div>
+</div>
+<!-- Quick Action Buttons -->
+<div class="flex items-center justify-end gap-space-xs mt-space-md pt-space-xs">
+<button class="px-3 py-1.5 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">pause_circle</span>
+<span>إيقاف مؤقت</span>
+</button>
+<button class="px-3 py-1.5 rounded-full font-label-md text-label-md text-primary bg-primary-fixed/40 hover:bg-primary-fixed transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+<span>تعديل</span>
+</button>
+</div>
+</article>
+<!-- Card 3: Limit Reached Warning -->
+<article class="relative flex flex-col rounded-xl bg-surface-container-lowest p-space-md shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] transition-all">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center gap-2">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low active:bg-surface-container transition-colors group" onclick="copyCode('SUMMER50', this)">
+<span class="font-headline-sm text-headline-sm tracking-wider font-extrabold text-on-surface uppercase">SUMMER50</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant group-hover:text-primary transition-colors">content_copy</span>
+</button>
+<span class="px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">
+              استنفد الحد المسموح ⚠️
+            </span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface mt-1 truncate">خصم ثابت 50 ج.م على السلة</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">بدون حد أدنى للطلب • تم إيقافه تلقائياً</p>
+</div>
+<button aria-label="خيارات إضافية" class="w-9 h-9 rounded-full flex items-center justify-center bg-surface-container-low text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+<!-- Maxed-out Progress -->
+<div class="mt-space-sm pt-2 flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-tertiary font-bold">مكتمل بالكامل: 100/100 طلب</span>
+<span class="font-bold text-tertiary">100%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full rounded-full bg-tertiary-container transition-all" style="width: 100%"></div>
+</div>
+</div>
+<!-- Remedial CTA -->
+<div class="flex items-center justify-between gap-space-xs mt-space-md pt-space-xs">
+<span class="font-body-sm text-body-sm text-outline">العميلات يطلبن تمديده</span>
+<button class="px-4 py-1.5 rounded-full font-label-md text-label-md text-on-tertiary bg-tertiary active:scale-95 transition-all shadow-sm flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">trending_up</span>
+<span>زيادة الحصة (+50 طلب)</span>
+</button>
+</div>
+</article>
+<!-- Card 4: Expired -->
+<article class="relative flex flex-col rounded-xl bg-surface-container-low/60 p-space-md shadow-none opacity-85 transition-all">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex flex-col gap-1 min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm tracking-wider font-extrabold text-on-surface-variant line-through uppercase px-2 py-0.5 rounded bg-surface-container">EID2025</span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-variant text-on-surface-variant font-label-sm text-label-sm">
+              منتهي الصلاحية ⏳
+            </span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface-variant mt-1 truncate">عيدية متجر جلو 15%</h3>
+<p class="font-body-sm text-body-sm text-outline">انتهى في 15 يوليو 2025 • حقق 78 استخداماً</p>
+</div>
+<button class="px-3 py-1.5 rounded-full font-label-md text-label-md text-primary bg-primary-fixed/40 hover:bg-primary-fixed transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">refresh</span>
+<span>إعادة تفعيل</span>
+</button>
+</div>
+</article>
+</div>
+<!-- Bottom Sheet Backdrop & Form Modal -->
+<div aria-labelledby="sheetTitle" aria-modal="true" class="fixed inset-0 z-50 bg-inverse-surface/40 backdrop-blur-sm hidden items-end justify-center transition-opacity" id="createSheetBackdrop" role="dialog">
+<div class="w-full max-w-lg bg-surface-container-lowest rounded-t-3xl shadow-[0_-8px_32px_-4px_rgba(42,23,4,0.18)] max-h-[795px] flex flex-col overflow-hidden animate-in slide-in-from-bottom duration-200" id="createSheetContent">
+<!-- Sheet Handle & Header -->
+<div class="flex flex-col px-margin-mobile pt-3 pb-2 bg-surface-container-lowest sticky top-0 z-20">
+<div class="w-12 h-1.5 rounded-full bg-outline-variant mx-auto mb-3"></div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">loyalty</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface" id="sheetTitle">إنشاء كود خصم جديد لمتجرك</h2>
+</div>
+<button aria-label="إغلاق النافذة" class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface" id="closeCreateSheetBtn">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+</div>
+<!-- Sheet Form Fields (Scrollable) -->
+<form class="flex-1 overflow-y-auto px-margin-mobile py-space-sm flex flex-col gap-space-md" id="couponForm" onsubmit="event.preventDefault();">
+<!-- Coupon Code Generator -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface" for="couponCodeInput">كود الخصم (Promo Code)</label>
+<div class="flex items-center gap-2">
+<input class="flex-1 px-4 py-3 rounded-xl bg-surface-container-low font-headline-sm text-headline-sm tracking-wider text-on-surface uppercase focus:outline-none focus:ring-0 focus:bg-surface-container transition-all" dir="ltr" id="couponCodeInput" placeholder="مثال: GLOWSUMMER" required="" type="text" value="KANAAN10"/>
+<button class="px-3.5 py-3 rounded-xl bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md flex items-center gap-1 active:scale-95 transition-transform" onclick="generateCode()" type="button">
+<span class="material-symbols-outlined text-[18px]">casino</span>
+<span>توليد تلقائي</span>
+</button>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">استخدم أحرفاً إنجليزية واضحة يسهل تذكرها ومشاركتها</span>
+</div>
+<!-- Discount Type Selector -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface">نوع الخصم</label>
+<div class="grid grid-cols-3 gap-2">
+<label class="discount-type-label flex flex-col items-center justify-center p-3 rounded-xl bg-primary-fixed/30 cursor-pointer text-center transition-all select-none">
+<input checked="" class="hidden" name="discountType" type="radio" value="percent"/>
+<span class="material-symbols-outlined text-primary text-[22px] mb-1">percent</span>
+<span class="font-label-md text-label-md text-on-surface">نسبة مئوية (%)</span>
+</label>
+<label class="discount-type-label flex flex-col items-center justify-center p-3 rounded-xl bg-surface-container-low cursor-pointer text-center transition-all select-none">
+<input class="hidden" name="discountType" type="radio" value="fixed"/>
+<span class="material-symbols-outlined text-on-surface-variant text-[22px] mb-1">payments</span>
+<span class="font-label-md text-label-md text-on-surface-variant">مبلغ ثابت (ج.م)</span>
+</label>
+<label class="discount-type-label flex flex-col items-center justify-center p-3 rounded-xl bg-surface-container-low cursor-pointer text-center transition-all select-none">
+<input class="hidden" name="discountType" type="radio" value="shipping"/>
+<span class="material-symbols-outlined text-on-surface-variant text-[22px] mb-1">local_shipping</span>
+<span class="font-label-md text-label-md text-on-surface-variant">شحن مجاني</span>
+</label>
+</div>
+</div>
+<!-- Discount Value & Maximum Cap -->
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface">قيمة الخصم</label>
+<div class="relative flex items-center">
+<input class="w-full px-4 py-3 rounded-xl bg-surface-container-low font-headline-sm text-headline-sm text-on-surface focus:outline-none focus:bg-surface-container" type="number" value="15"/>
+<span class="absolute left-3 font-label-md text-label-md text-outline">%</span>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface">الحد الأقصى للخصم</label>
+<div class="relative flex items-center">
+<input class="w-full px-4 py-3 rounded-xl bg-surface-container-low font-headline-sm text-headline-sm text-on-surface focus:outline-none focus:bg-surface-container" placeholder="مثال: 200" type="number"/>
+<span class="absolute left-3 font-label-md text-label-md text-outline">ج.م</span>
+</div>
+</div>
+</div>
+<!-- Min Cart Value -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface">الحد الأدنى لقيمة السلة</label>
+<div class="relative flex items-center">
+<input class="w-full px-4 py-3 rounded-xl bg-surface-container-low font-headline-sm text-headline-sm text-on-surface focus:outline-none focus:bg-surface-container" type="number" value="500"/>
+<span class="absolute left-3 font-label-md text-label-md text-outline">ج.م</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">يُشترط أن تصل مشتريات العميلة لهذا المبلغ لتفعيل الكوبون</span>
+</div>
+<!-- Per Customer Limit Switch -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[22px]">person_check</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">استخدام مرة واحدة لكل عميلة</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">منع تكرار استخدام الكوبون لنفس الحساب</span>
+</div>
+</div>
+<input checked="" class="w-5 h-5 accent-primary-container rounded cursor-pointer" type="checkbox"/>
+</div>
+<!-- Total Usage Limit / Budget -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface">الحد الأقصى لإجمالي الاستخدامات</label>
+<div class="relative flex items-center">
+<input class="w-full px-4 py-3 rounded-xl bg-surface-container-low font-headline-sm text-headline-sm text-on-surface focus:outline-none focus:bg-surface-container" type="number" value="100"/>
+<span class="absolute left-3 font-label-md text-label-md text-outline">طلب</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">سيتوقف الكوبون تلقائياً بعد استنفاد هذا العدد لحماية أرباحك</span>
+</div>
+<!-- Date Range Selection -->
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface">تاريخ البدء</label>
+<input class="w-full px-3 py-2.5 rounded-xl bg-surface-container-low font-label-md text-label-md text-on-surface focus:outline-none focus:bg-surface-container" type="date" value="2025-07-28"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface">تاريخ الانتهاء</label>
+<input class="w-full px-3 py-2.5 rounded-xl bg-surface-container-low font-label-md text-label-md text-on-surface focus:outline-none focus:bg-surface-container" type="date" value="2025-08-31"/>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-2 pt-2 pb-safe">
+<button class="w-full py-3.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-[0_8px_24px_-4px_rgba(164,60,18,0.3)] active:scale-95 transition-all text-center" onclick="publishCoupon()" type="submit">
+            حفظ وتفعيل الكوبون فوراً ✨
+          </button>
+<button class="w-full py-3 rounded-full bg-surface-container text-on-surface font-label-md text-label-md active:scale-95 transition-all text-center" onclick="saveDraft()" type="button">
+            حفظ كمسودة
+          </button>
+</div>
+</form>
+</div>
+</div>
+<!-- Micro-Toast Notification -->
+<div class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-inverse-surface text-inverse-on-surface shadow-xl flex items-center gap-2 transition-all opacity-0 pointer-events-none translate-y-3" id="toastNotification">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px]" id="toastIcon">check_circle</span>
+<span class="font-label-md text-label-md" id="toastMsg">تم النسخ بنجاح</span>
+</div>
+</div>
+<script>
+  // Open / Close Bottom Sheet
+  const sheetBackdrop = document.getElementById('createSheetBackdrop');
+  const openBtn = document.getElementById('openCreateSheetBtn');
+  const closeBtn = document.getElementById('closeCreateSheetBtn');
+
+  function openSheet() {
+    sheetBackdrop.classList.remove('hidden');
+    sheetBackdrop.classList.add('flex');
+    openBtn.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeSheet() {
+    sheetBackdrop.classList.add('hidden');
+    sheetBackdrop.classList.remove('flex');
+    openBtn.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }
+
+  openBtn.addEventListener('click', openSheet);
+  closeBtn.addEventListener('click', closeSheet);
+  sheetBackdrop.addEventListener('click', (e) => {
+    if (e.target === sheetBackdrop) closeSheet();
+  });
+
+  // Code Copier Microinteraction
+  function copyCode(code, element) {
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(code);
+    }
+    showToast('تم نسخ الكود ' + code + ' إلى الحافظة');
+  }
+
+  // Toast System
+  function showToast(message) {
+    const toast = document.getElementById('toastNotification');
+    const toastMsg = document.getElementById('toastMsg');
+    toastMsg.textContent = message;
+    toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-3');
+    toast.classList.add('opacity-100', 'translate-y-0');
+
+    setTimeout(() => {
+      toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-3');
+      toast.classList.remove('opacity-100', 'translate-y-0');
+    }, 2400);
+  }
+
+  // Random Egyptian Coastal Merchant Code Generator
+  const prefixes = ['SUMMER', 'SAHEL', 'GLOW', 'ALEX', 'DAR', 'NORTH', 'BEACH'];
+  function generateCode() {
+    const prefix = prefixes[Math.floor(Math.random() * prefixes.length)];
+    const num = Math.floor(Math.random() * 8 + 1) * 5;
+    const input = document.getElementById('couponCodeInput');
+    input.value = prefix + num;
+    showToast('تم توليد الكود: ' + input.value);
+  }
+
+  // Radio button pill visual state
+  const typeLabels = document.querySelectorAll('.discount-type-label');
+  typeLabels.forEach(label => {
+    label.addEventListener('click', () => {
+      typeLabels.forEach(l => {
+        l.classList.remove('bg-primary-fixed/30');
+        l.classList.add('bg-surface-container-low');
+        const icon = l.querySelector('.material-symbols-outlined');
+        const text = l.querySelector('span:last-child');
+        icon.classList.remove('text-primary');
+        icon.classList.add('text-on-surface-variant');
+        text.classList.remove('text-on-surface');
+        text.classList.add('text-on-surface-variant');
+      });
+      label.classList.add('bg-primary-fixed/30');
+      label.classList.remove('bg-surface-container-low');
+      const activeIcon = label.querySelector('.material-symbols-outlined');
+      const activeText = label.querySelector('span:last-child');
+      activeIcon.classList.add('text-primary');
+      activeIcon.classList.remove('text-on-surface-variant');
+      activeText.classList.add('text-on-surface');
+      activeText.classList.remove('text-on-surface-variant');
+    });
+  });
+
+  // Filter Tabs Switching
+  const filterTabs = document.querySelectorAll('.filter-tab');
+  filterTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      filterTabs.forEach(t => {
+        t.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm');
+        t.classList.add('bg-surface-container', 'text-on-surface-variant');
+      });
+      tab.classList.remove('bg-surface-container', 'text-on-surface-variant');
+      tab.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm');
+    });
+  });
+
+  function publishCoupon() {
+    closeSheet();
+    showToast('تم إطلاق وتفعيل الكوبون بنجاح!');
+  }
+
+  function saveDraft() {
+    closeSheet();
+    showToast('تم حفظ الكوبون كمسودة للمراجعة');
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-4px_24px_-4px_rgba(164,60,18,0.08)]" data-active-classes="text-primary-container font-semibold"><div class="h-16 px-space-xs flex items-center justify-around"><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="seller-dashboard" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-label-sm">الرئيسية</span></a><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="products-catalog" href="#"><span class="material-symbols-outlined text-[24px]">inventory_2</span><span class="font-label-sm text-label-sm">المنتجات</span></a><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="orders-management" href="#"><span class="material-symbols-outlined text-[24px]">shopping_bag</span><span class="font-label-sm text-label-sm">الطلبات</span></a><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="earnings-wallet" href="#"><span class="material-symbols-outlined text-[24px]">account_balance_wallet</span><span class="font-label-sm text-label-sm">الأرباح</span></a><a aria-current="page" class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 transition-colors text-primary-container font-semibold" data-path="seller-more-menu" href="#"><span class="material-symbols-outlined text-[24px]">more_horiz</span><span class="font-label-sm text-label-sm">المزيد</span></a></div></nav></body></html>

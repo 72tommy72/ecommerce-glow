@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_blank" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-container": "#0c6f66", "background": "#fff8f6", "surface-tint": "#a43c12", "inverse-on-surface": "#ffede8", "surface-variant": "#fbdcd2", "primary-container": "#ff7f50", "on-tertiary-container": "#463900", "secondary-fixed-dim": "#84d5cb", "on-secondary-fixed": "#00201d", "error-container": "#ffdad6", "on-primary-fixed": "#380c00", "tertiary": "#705d00", "on-secondary-fixed-variant": "#00504a", "surface-container-low": "#fff1ec", "surface-container-highest": "#fbdcd2", "on-secondary": "#ffffff", "on-surface-variant": "#57423b", "tertiary-fixed-dim": "#e9c400", "outline": "#8b7169", "on-tertiary": "#ffffff", "primary-fixed": "#ffdbcf", "on-primary-container": "#6c2000", "tertiary-fixed": "#ffe16e", "surface": "#fff8f6", "surface-dim": "#f2d3ca", "surface-container-lowest": "#ffffff", "inverse-surface": "#3f2c26", "primary": "#a43c12", "on-primary-fixed-variant": "#822800", "outline-variant": "#dec0b6", "on-surface": "#281812", "on-background": "#281812", "surface-container": "#ffe9e3", "surface-container-high": "#ffe2d9", "secondary": "#016a62", "surface-bright": "#fff8f6", "on-error-container": "#93000a", "on-tertiary-fixed": "#221b00", "tertiary-container": "#c1a200", "inverse-primary": "#ffb59c", "secondary-container": "#9deee4", "on-error": "#ffffff", "primary-fixed-dim": "#ffb59c", "on-tertiary-fixed-variant": "#544600", "on-primary": "#ffffff", "error": "#ba1a1a", "secondary-fixed": "#a0f1e7" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin-mobile": "1rem", "space-lg": "1.5rem", "space-sm": "0.5rem", "margin": "1.5rem", "space-xl": "2rem", "gutter": "1rem", "gutter-mobile": "0.75rem", "space-md": "1rem", "space-xs": "0.25rem" }, "fontFamily": { "body-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"] }, "fontSize": { "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "700" }], "display-lg": ["34px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "700" }], "headline-lg": ["26px", { "lineHeight": "38px", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "30px", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }] } } } }</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased pt-safe pb-safe flex flex-col min-h-screen"><main class="flex flex-col relative w-full flex-grow bg-surface"><div class="flex flex-col w-full pb-8 space-y-8 px-4">
+<!-- Interactive View Switcher Tabs -->
+<section class="flex flex-col w-full pt-2">
+<div class="bg-surface-container-low p-1.5 rounded-full flex items-center justify-between shadow-sm">
+<button class="flex-1 py-2 px-3 rounded-full text-center font-label-md text-label-md transition-all duration-300 bg-primary-container text-on-primary-container shadow-sm flex items-center justify-center gap-1.5" id="tab-update-btn" onclick="switchUXState('update')">
+<span class="material-symbols-outlined text-[18px]">system_update</span>
+<span>التحديث الإجباري</span>
+</button>
+<button class="flex-1 py-2 px-3 rounded-full text-center font-label-md text-label-md transition-all duration-300 text-on-surface-variant hover:text-on-surface flex items-center justify-center gap-1.5" id="tab-rating-btn" onclick="switchUXState('rating')">
+<span class="material-symbols-outlined text-[18px]">hotel_class</span>
+<span>تقييم التطبيق</span>
+</button>
+<button class="flex-1 py-2 px-3 rounded-full text-center font-label-md text-label-md transition-all duration-300 text-on-surface-variant hover:text-on-surface flex items-center justify-center gap-1.5" id="tab-empty-btn" onclick="switchUXState('empty')">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span>الحالة الفارغة</span>
+</button>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 1. FEATURE A: Full-Screen Force Update State -->
+<!-- ========================================== -->
+<section class="flex flex-col w-full space-y-6" id="state-update">
+<!-- Visual Glow Sun Rays Icon Container -->
+<div class="flex flex-col items-center text-center pt-3 relative">
+<div class="relative flex items-center justify-center">
+<!-- Sun Ray Pulsing Halo -->
+<div class="absolute -inset-4 bg-tertiary-fixed/30 rounded-full blur-xl animate-pulse"></div>
+<div class="absolute -inset-8 bg-primary-container/20 rounded-full blur-2xl"></div>
+<!-- App Icon Base -->
+<div class="relative w-24 h-24 rounded-3xl bg-gradient-to-tr from-primary to-primary-container flex items-center justify-center shadow-lg transform transition-transform hover:scale-105 duration-300">
+<svg class="w-14 h-14 text-white" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 4L28.2 16.8L41 18.2L31 26.5L34.1 39.2L24 32.5L13.9 39.2L17 26.5L7 18.2L19.8 16.8L24 4Z" fill="currentColor" fill-opacity="0.95"></path>
+<circle cx="37" cy="11" fill="#FFE16E" r="3"></circle>
+<circle cx="11" cy="35" fill="#FFE16E" r="2"></circle>
+</svg>
+<div class="absolute -bottom-2 -left-2 bg-secondary-fixed text-on-secondary-fixed px-2.5 py-0.5 rounded-full font-label-sm text-label-sm shadow-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-ping"></span>
+<span>v3.4.0</span>
+</div>
+</div>
+</div>
+<!-- Release Heading -->
+<div class="mt-6 space-y-1.5">
+<div class="inline-flex items-center gap-1 px-3 py-1 bg-surface-container rounded-full text-primary font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">celebration</span>
+<span>فيه تحديث جديد ومهم لتطبيق Glow 🚀</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface font-extrabold tracking-tight pt-1">
+          إصدار صيف 2025 الجديد متوفر الآن
+        </h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-xs mx-auto">
+          جهّزنا لكِ تجربة تسوق ساحلية لا مثيل لها لتستمتعي بإطلالاتكِ الصيفية بأسرع وقت!
+        </p>
+</div>
+</div>
+<!-- Release Notes Feature Bento Cards -->
+<div class="flex flex-col space-y-3">
+<div class="flex items-center justify-between px-1">
+<span class="font-label-lg text-label-lg text-on-surface">ما الجديد في هذا التحديث؟</span>
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">bolt</span>
+          ميزات حصرية
+        </span>
+</div>
+<!-- Note 1: Glow Express -->
+<div class="bg-surface-container-lowest p-4 rounded-2xl shadow-sm flex items-start gap-3.5 transition-transform hover:-translate-y-0.5">
+<div class="w-11 h-11 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">local_shipping</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">تتبع شحن الساحل المبرد</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-relaxed">
+            تتبع مباشر وفوري لسيارات Glow Express المبردة لضمان وصول مستحضراتكِ وفساتينكِ بجودة مثالية.
+          </p>
+</div>
+</div>
+<!-- Note 2: Gift Cards & Wallet -->
+<div class="bg-surface-container-lowest p-4 rounded-2xl shadow-sm flex items-start gap-3.5 transition-transform hover:-translate-y-0.5">
+<div class="w-11 h-11 rounded-xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">featured_seasonal_and_gifts</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">كروت الهدايا والمحفظة الرقمية</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-relaxed">
+            إهداء صديقاتكِ كروت هدايا شاطئية أنيقة والشراء بضغطة زر واحدة عبر رصيد المحفظة.
+          </p>
+</div>
+</div>
+<!-- Note 3: Speed & Silk Browsing -->
+<div class="bg-surface-container-lowest p-4 rounded-2xl shadow-sm flex items-start gap-3.5 transition-transform hover:-translate-y-0.5">
+<div class="w-11 h-11 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">speed</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">سرعة تصفح فائقة وخفيفة</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-relaxed">
+            تحسينات بنسبة 60% في سرعة استعراض الفساتين ومنتجات العناية بالبشرة تحت أشعة الشمس.
+          </p>
+</div>
+</div>
+</div>
+<!-- Actions & Metadata -->
+<div class="flex flex-col items-center space-y-3 pt-2">
+<button class="w-full py-4 px-6 bg-primary-container text-white rounded-full font-label-lg text-label-lg shadow-md flex items-center justify-center gap-2 hover:bg-primary transition-colors active:scale-98">
+<span class="material-symbols-outlined text-[22px]">download</span>
+<span>تحديث التطبيق الآن من App Store / Google Play</span>
+</button>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-outline">wifi</span>
+<span>الحجم: 38 ميجابايت • يتطلب اتصال Wi-Fi أو بيانات خلوية</span>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 2. FEATURE B: Friendly Rating Prompt State -->
+<!-- ========================================== -->
+<section class="hidden flex-col w-full space-y-4" id="state-rating">
+<!-- Visual Preview Mock Screen behind Bottom Sheet -->
+<div class="bg-surface-container-lowest rounded-3xl p-4 shadow-sm relative overflow-hidden flex flex-col space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-primary font-headline-sm">
+            G
+          </div>
+<span class="font-headline-sm text-headline-sm text-on-surface">استعراض فساتين الساحل</span>
+</div>
+<span class="material-symbols-outlined text-outline">filter_list</span>
+</div>
+<!-- Preview Image Placeholder -->
+<div class="relative w-full h-44 rounded-2xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A warm sun-drenched Mediterranean fashion editorial featuring high-end resort wear, flowing linen fabrics, glowing golden sunlight, North Coast Egypt beach background, coral and turquoise accents, fine summer chic aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAapjsxm-qGWE8gknpmMvb77JhRguribP7-FgVYo8cWxJ2BwCdDnn8TKroVPTkyD5R05ILmX866A5kRlsdsFWivKuomLYQnC-3bWmw_Fj6QEjJT8sAvJ0z5wdx9KHH2w6DKU4I1A1h1bIMehTV4C40JAqnOCx0vioSm9WzU8Zi7OgcoswVp7db7OSW5XNnSQSR56qU16sL121mPcfX_feezLIJ9ewget0rFc71u1E"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent flex items-end p-3">
+<span class="text-white font-label-md text-label-md bg-white/20 backdrop-blur-md px-3 py-1 rounded-full">تشكيلة البحر المتوسط ☀️</span>
+</div>
+</div>
+<!-- Frosted Ambient Dark Scrim to elevate the rating sheet -->
+<div class="absolute inset-0 bg-on-surface/30 backdrop-blur-[2px] transition-opacity"></div>
+<!-- Bottom Sheet Card Simulation -->
+<div class="relative bg-surface-container-lowest rounded-3xl p-6 shadow-xl flex flex-col items-center text-center space-y-5 animate-in slide-in-from-bottom duration-300">
+<!-- Handlebar bar -->
+<div class="w-12 h-1.5 rounded-full bg-outline-variant mb-1"></div>
+<!-- Fun Friendly Header Badge -->
+<div class="w-16 h-16 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed shadow-inner">
+<span class="material-symbols-outlined text-[36px] text-primary" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div class="space-y-1">
+<h2 class="font-headline-md text-headline-md text-on-surface">
+            رأيكِ يصنع سحر جلو!
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mx-auto">
+            كيف كانت تجربتكِ اليوم في اختيار إطلالتكِ المفضلة؟
+          </p>
+</div>
+<!-- 5 Clickable Interactive Stars -->
+<div class="flex items-center justify-center gap-2 py-1" id="star-rating-group">
+<button class="star-btn transition-transform active:scale-125 focus:outline-none p-1" onclick="setRating(1)" type="button">
+<span class="material-symbols-outlined text-[36px] text-tertiary-fixed-dim hover:text-primary transition-colors" style="font-variation-settings: 'FILL' 1;">star</span>
+</button>
+<button class="star-btn transition-transform active:scale-125 focus:outline-none p-1" onclick="setRating(2)" type="button">
+<span class="material-symbols-outlined text-[36px] text-tertiary-fixed-dim hover:text-primary transition-colors" style="font-variation-settings: 'FILL' 1;">star</span>
+</button>
+<button class="star-btn transition-transform active:scale-125 focus:outline-none p-1" onclick="setRating(3)" type="button">
+<span class="material-symbols-outlined text-[36px] text-tertiary-fixed-dim hover:text-primary transition-colors" style="font-variation-settings: 'FILL' 1;">star</span>
+</button>
+<button class="star-btn transition-transform active:scale-125 focus:outline-none p-1" onclick="setRating(4)" type="button">
+<span class="material-symbols-outlined text-[36px] text-tertiary-fixed-dim hover:text-primary transition-colors" style="font-variation-settings: 'FILL' 1;">star</span>
+</button>
+<button class="star-btn transition-transform active:scale-125 focus:outline-none p-1" onclick="setRating(5)" type="button">
+<span class="material-symbols-outlined text-[36px] text-primary transition-colors" style="font-variation-settings: 'FILL' 1;">star</span>
+</button>
+</div>
+<!-- Dynamic Sentiment Caption -->
+<div class="px-4 py-1.5 bg-surface-container rounded-full">
+<span class="font-label-lg text-label-lg text-primary" id="sentiment-text">
+            ممتاز وفاق توقعاتي 🌟
+          </span>
+</div>
+<!-- Action Buttons -->
+<div class="w-full flex flex-col space-y-2 pt-2">
+<button class="w-full py-3.5 px-4 bg-primary-container text-white rounded-full font-label-lg text-label-lg shadow-md flex items-center justify-center gap-2 hover:bg-primary transition-colors active:scale-98">
+<span class="material-symbols-outlined text-[20px]">thumb_up</span>
+<span>قيّم التطبيق على المتجر</span>
+</button>
+<button class="w-full py-3 px-4 bg-transparent text-secondary rounded-full font-label-lg text-label-lg hover:bg-secondary-container/20 transition-colors" onclick="switchUXState('update')">
+<span>ربما لاحقاً</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================== -->
+<!-- 3. FEATURE C: Reusable Empty-State Component Showcase -->
+<!-- ========================================== -->
+<section class="hidden flex-col w-full space-y-6" id="state-empty">
+<!-- Component Banner Label -->
+<div class="flex items-center justify-between px-2">
+<span class="font-label-sm text-label-sm bg-surface-container px-2.5 py-1 rounded-full text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">widgets</span>
+        قالب الحالة الفارغة المعتمد (Empty State Pattern)
+      </span>
+<span class="font-label-sm text-label-sm text-primary">سلة التسوق</span>
+</div>
+<!-- Main Empty State Hero Card -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 sm:p-8 shadow-sm flex flex-col items-center text-center relative overflow-hidden">
+<!-- Decorative Mediterranean Breeze SVG Art Slot -->
+<div class="relative w-48 h-48 mb-4 flex items-center justify-center">
+<!-- Soft Circular Ripple Rings -->
+<div class="absolute inset-0 rounded-full bg-surface-container-high/60 animate-ping opacity-25"></div>
+<div class="absolute inset-4 rounded-full bg-surface-container-low"></div>
+<div class="absolute inset-8 rounded-full bg-secondary-container/40"></div>
+<!-- Custom Shopping Empty State SVG Art -->
+<svg class="relative w-28 h-28 text-secondary drop-shadow-md" fill="none" viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<!-- Shopping Bag Body -->
+<path d="M25 35C25 31.6863 27.6863 29 31 29H69C72.3137 29 75 31.6863 75 35V80C75 83.3137 72.3137 86 69 86H31C27.6863 86 25 83.3137 25 80V35Z" fill="#FFF1E7" stroke="currentColor" stroke-linejoin="round" stroke-width="3"></path>
+<!-- Bag Handles -->
+<path d="M38 35V24C38 17.3726 43.3726 12 50 12C56.6274 12 62 17.3726 62 24V35" stroke="#FF7F50" stroke-linecap="round" stroke-width="3.5"></path>
+<!-- Little Floating Sun Ray / Sparkles -->
+<path d="M78 20L82 24M82 20L78 24" stroke="#C1A200" stroke-linecap="round" stroke-width="2.5"></path>
+<path d="M18 42L22 46M22 42L18 46" stroke="#016A62" stroke-linecap="round" stroke-width="2.5"></path>
+<!-- Floating Pearl / Shell Accent -->
+<circle cx="50" cy="58" fill="#FF7F50" fill-opacity="0.15" r="9"></circle>
+<circle cx="50" cy="58" fill="#FF7F50" r="4.5"></circle>
+</svg>
+<!-- Playful Badge Floater -->
+<div class="absolute top-4 right-4 bg-tertiary-fixed text-on-tertiary-fixed text-[11px] font-label-sm px-2 py-0.5 rounded-full shadow-sm">
+          مشتاقة لجمالكِ!
+        </div>
+</div>
+<!-- Text Stack -->
+<div class="space-y-2 max-w-xs">
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-extrabold">
+          سلتك لسه فاضية يا جميلة 🛍️
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          اكتشفي تشكيلة فساتين الكتان ومستحضرات التسمير الصيفية واملئيها بأناقة لا تنتهي!
+        </p>
+</div>
+<!-- Action Button -->
+<div class="w-full max-w-xs pt-6">
+<button class="w-full py-4 px-6 bg-primary-container text-white rounded-full font-label-lg text-label-lg shadow-md flex items-center justify-center gap-2 hover:bg-primary transition-all active:scale-98">
+<span class="material-symbols-outlined text-[20px]">explore</span>
+<span>ابدأي التسوق الآن</span>
+</button>
+</div>
+</div>
+<!-- Quick Recommendations Slider (Moments of Delight below Empty State) -->
+<div class="flex flex-col space-y-3">
+<div class="flex items-center justify-between px-1">
+<h3 class="font-label-lg text-label-lg text-on-surface">إطلالات صيفية قد تروق لكِ ✨</h3>
+<span class="font-label-sm text-label-sm text-secondary">عرض الكل</span>
+</div>
+<!-- Horizontal Peeking Cards Grid (RTL) -->
+<div class="flex overflow-x-auto gap-3 pb-2 no-scrollbar">
+<!-- Item 1 -->
+<div class="w-40 shrink-0 bg-surface-container-lowest rounded-2xl p-2.5 shadow-sm flex flex-col space-y-2">
+<div class="relative w-full h-32 rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Lightweight white and coral Mediterranean linen beach dress hanging casually on a wooden terrace by Alexandria sea, warm sunny lighting, elegant luxury resort fashion" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj_FqFxx6Cx5dLrco31QAg79wetStyZZfNByl2cYvK3hDO5QHkckFERsGjc-KOYO3reynkkKS8pX7SGSbOBj9RMtAEvcCVzegxY1d-OZFQfrX18rN_tXrtpXdkF4o4EVZBC6_9yHoqoiH56UR0WB89tIywXjhBVKEGlJIOQgKahOMcQ_F15RYiGsbjuoeGIYykAEHR8CnbfCAhpIhBJGumYduU7ei65nYXrG1leKE"/>
+<button class="absolute top-1.5 left-1.5 w-7 h-7 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</button>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface truncate">فستان كتان نسيم البحر</span>
+<span class="font-body-sm text-body-sm text-primary font-bold mt-0.5">1,450 ج.م</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="w-40 shrink-0 bg-surface-container-lowest rounded-2xl p-2.5 shadow-sm flex flex-col space-y-2">
+<div class="relative w-full h-32 rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Luxury organic shimmer sun tanning oil bottle resting on golden beach sand next to a turquoise sea wave with sunlight glistening on the bottle, Mediterranean glow brand aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBotiqb5uRNynHjHV_NRulrG6vL3RfrG8ic_fdj1GiA3efEAg66hQ7z4A6nM26dv4GRg6J3998G9bxE1mZx6yOWS3MiO5hvgtWFnGzNKQTQhyCxQ3fjymM-8F_kKnnf3YDlX4_KiJ-ZcYFCQtzp_rNt7cj3liNW31yGZNb7VX51G_eDU2fBVWZd01z96d0fnwc2PYCqaGPtdze7Ng3AR27lFWjnqT2Liep9rCzFlXM"/>
+<button class="absolute top-1.5 left-1.5 w-7 h-7 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-on-surface-variant shadow-sm">
+<span class="material-symbols-outlined text-[16px]">favorite_border</span>
+</button>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface truncate">زيت تسمير جلو الذهبي</span>
+<span class="font-body-sm text-body-sm text-primary font-bold mt-0.5">680 ج.م</span>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="w-40 shrink-0 bg-surface-container-lowest rounded-2xl p-2.5 shadow-sm flex flex-col space-y-2">
+<div class="relative w-full h-32 rounded-xl overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Handcrafted straw sunhat with terracotta ribbon and Mediterranean sunglasses on a teak beach table with azure waters in background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdEPDkvmJAU6q2no5f84BxYWaMbIpa2ZaJMojjM-pM-_Y_ugWS37VOYOTlDu2S2HzR-vdDv0Cd3insh0GGO4yev7QGcCuN7SQcd9ws3WgXKjr9tIBu7go4YzN6eAQHIU0HDgHuphm7fPiQKn1Qs4BNpY_MoPK2f8NY4H3TJoikuNyOyx6k4Nw57nqwVeD70qsp2z_B_pKEL5VlAmprTzWVfqvoTP-Z1EOKE0lzroA"/>
+<button class="absolute top-1.5 left-1.5 w-7 h-7 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-on-surface-variant shadow-sm">
+<span class="material-symbols-outlined text-[16px]">favorite_border</span>
+</button>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface truncate">قبعة شمس خوص ريفيرا</span>
+<span class="font-body-sm text-body-sm text-primary font-bold mt-0.5">520 ج.م</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+  function switchUXState(state) {
+    const states = ['update', 'rating', 'empty'];
+    states.forEach(s => {
+      const el = document.getElementById('state-' + s);
+      const btn = document.getElementById('tab-' + s + '-btn');
+      if (s === state) {
+        el.classList.remove('hidden');
+        el.classList.add('flex');
+        btn.classList.add('bg-primary-container', 'text-on-primary-container', 'shadow-sm');
+        btn.classList.remove('text-on-surface-variant');
+      } else {
+        el.classList.add('hidden');
+        el.classList.remove('flex');
+        btn.classList.remove('bg-primary-container', 'text-on-primary-container', 'shadow-sm');
+        btn.classList.add('text-on-surface-variant');
+      }
+    });
+  }
+
+  function setRating(rating) {
+    const stars = document.querySelectorAll('#star-rating-group .star-btn span');
+    const sentiment = document.getElementById('sentiment-text');
+    
+    const sentiments = {
+      1: 'نعتذر بشدة! سنعمل على التحسين 🤍',
+      2: 'سنبذل جهدنا لنكون أفضل 🌸',
+      3: 'تجربة جيدة ونعدكِ بالمزيد ✨',
+      4: 'سعيدة أن التطبيق نال إعجابكِ! 💖',
+      5: 'ممتاز وفاق توقعاتي 🌟'
+    };
+
+    stars.forEach((star, index) => {
+      if (index < rating) {
+        star.classList.remove('text-outline-variant', 'text-tertiary-fixed-dim');
+        star.classList.add('text-primary');
+        star.style.fontVariationSettings = "'FILL' 1";
+      } else {
+        star.classList.remove('text-primary');
+        star.classList.add('text-outline-variant');
+        star.style.fontVariationSettings = "'FILL' 0";
+      }
+    });
+
+    if (sentiment && sentiments[rating]) {
+      sentiment.textContent = sentiments[rating];
+    }
+  }
+</script></main></body></html>

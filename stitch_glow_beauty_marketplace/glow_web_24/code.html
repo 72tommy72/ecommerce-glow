@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"on-tertiary":"#ffffff","tertiary":"#705d00","on-tertiary-container":"#463900","surface-container-low":"#fff1ec","tertiary-container":"#c1a200","surface-container":"#ffe9e3","on-tertiary-fixed-variant":"#544600","primary":"#a43c12","on-error":"#ffffff","outline-variant":"#dec0b6","secondary-fixed-dim":"#84d5cb","on-primary-container":"#6c2000","background":"#fff8f6","on-tertiary-fixed":"#221b00","inverse-surface":"#3f2c26","surface-bright":"#fff8f6","surface":"#fff8f6","on-primary":"#ffffff","on-secondary-fixed":"#00201d","on-surface":"#281812","surface-container-lowest":"#ffffff","surface-dim":"#f2d3ca","inverse-on-surface":"#ffede8","secondary":"#016a62","surface-container-highest":"#fbdcd2","surface-variant":"#fbdcd2","on-primary-fixed":"#380c00","on-surface-variant":"#57423b","surface-container-high":"#ffe2d9","tertiary-fixed":"#ffe16e","secondary-container":"#9deee4","on-secondary":"#ffffff","on-secondary-container":"#0c6f66","inverse-primary":"#ffb59c","on-secondary-fixed-variant":"#00504a","primary-fixed":"#ffdbcf","on-primary-fixed-variant":"#822800","tertiary-fixed-dim":"#e9c400","primary-fixed-dim":"#ffb59c","on-error-container":"#93000a","on-background":"#281812","primary-container":"#ff7f50","secondary-fixed":"#a0f1e7","error-container":"#ffdad6","outline":"#8b7169","error":"#ba1a1a","surface-tint":"#a43c12"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-md":"1rem","gutter-mobile":"0.75rem","space-lg":"1.5rem","space-sm":"0.5rem","space-xl":"2rem","space-xs":"0.25rem","margin-mobile":"1rem","gutter":"1rem","margin":"1.5rem"},"fontFamily":{"body-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"]},"fontSize":{"body-lg":["16px",{"lineHeight":"26px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","fontWeight":"600"}],"display-lg":["34px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"800"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"headline-md":["20px",{"lineHeight":"30px","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"22px","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"26px","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"700"}],"headline-lg":["26px",{"lineHeight":"38px","fontWeight":"700"}]}}}};</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 right-0 left-0 h-16 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(164,60,18,0.06)] z-50"><div class="h-16 w-full px-gutter flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-xs" href="#"><span class="material-symbols-outlined text-primary text-[28px]">wb_sunny</span><span class="font-headline-md text-headline-md tracking-tight font-extrabold text-primary">GLOW</span></a><div class="relative hidden md:flex items-center w-80"><span class="material-symbols-outlined absolute right-3 text-on-surface-variant text-[20px] pointer-events-none">search</span><input class="w-full pr-10 pl-4 py-2 bg-surface-container-low rounded-full font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" placeholder="ابحثِ عن المنتجات والماركات..." type="text"/></div></div><div class="flex items-center gap-space-md"><button class="flex items-center gap-space-xs px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors font-label-md text-label-md" type="button"><span class="material-symbols-outlined text-[18px]">language</span><span>EN</span></button><button aria-label="التنبيهات" class="relative p-2 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 left-1.5 w-2 h-2 rounded-full bg-primary-container ring-2 ring-surface"></span></button><button aria-label="سلة التسوق" class="relative p-2 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="absolute -top-0.5 -left-0.5 w-4 h-4 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm flex items-center justify-center">3</span></button><div class="flex items-center gap-space-xs pr-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><aside class="fixed right-0 top-16 bottom-0 w-72 bg-surface-container-low z-40 flex flex-col justify-between py-space-lg px-space-md overflow-y-auto"><div class="flex flex-col gap-space-md"><div class="flex items-center gap-space-md p-space-sm rounded-xl bg-surface-container"><div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary font-headline-sm text-headline-sm">س</div><div class="flex flex-col"><span class="font-label-lg text-label-lg text-on-surface">سارة أحمد</span><span class="font-label-sm text-label-sm text-secondary font-semibold">عضو متميز (Solstice VIP)</span></div></div><div class="flex flex-col gap-space-xs"><span class="px-space-sm font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase">المزايا والمكافآت</span><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-bold shadow-[0_4px_16px_-2px_rgba(164,60,18,0.15)]"><a class="flex items-center gap-space-md px-space-md py-2.5 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="wallet" href="#"><span class="material-symbols-outlined text-[20px]">account_balance_wallet</span><span>المحفظة</span></a><a aria-current="page" class="flex items-center gap-space-md px-space-md py-2.5 rounded-xl transition-all bg-primary-container text-on-primary-container font-bold shadow-[0_4px_16px_-2px_rgba(164,60,18,0.15)]" data-path="loyalty-points" href="#"><span class="material-symbols-outlined text-[20px]">stars</span><span>نقاط الولاء</span></a><a class="flex items-center gap-space-md px-space-md py-2.5 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="referral" href="#"><span class="material-symbols-outlined text-[20px]">group_add</span><span>برنامج الإحالة</span></a><a class="flex items-center gap-space-md px-space-md py-2.5 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="gift-cards" href="#"><span class="material-symbols-outlined text-[20px]">featured_seasonal_and_gifts</span><span>كروت الهدايا</span></a></nav></div><div class="flex flex-col gap-space-xs pt-space-xs"><span class="px-space-sm font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase">إدارة الحساب</span><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-bold shadow-[0_4px_16px_-2px_rgba(164,60,18,0.15)]"><a class="flex items-center gap-space-md px-space-md py-2.5 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="profile" href="#"><span class="material-symbols-outlined text-[20px]">person</span><span>الملف الشخصي</span></a><a class="flex items-center gap-space-md px-space-md py-2.5 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="orders" href="#"><span class="material-symbols-outlined text-[20px]">package_2</span><span>الطلبات</span></a><a class="flex items-center gap-space-md px-space-md py-2.5 rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="payment-methods" href="#"><span class="material-symbols-outlined text-[20px]">credit_card</span><span>طرق الدفع</span></a></nav></div></div><div class="pt-space-md"><a class="flex items-center gap-space-md px-space-md py-2.5 rounded-xl font-label-lg text-label-lg text-error hover:bg-error-container hover:text-on-error-container transition-all" href="#"><span class="material-symbols-outlined text-[20px]">logout</span><span>تسجيل الخروج</span></a></div></aside><div class="pr-72"><main class="relative w-full pt-16 px-gutter bg-background min-h-screen"><div class="flex flex-col w-full pb-16">
+<!-- Top Ambient Glow Accents (Contained) -->
+<div class="relative w-full overflow-hidden">
+<div class="absolute -top-20 right-1/4 w-96 h-96 bg-primary-container/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-10 left-10 w-80 h-80 bg-secondary/10 rounded-full blur-3xl pointer-events-none"></div>
+</div>
+<!-- Breadcrumbs & Dynamic Page Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 relative z-10">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 font-label-md text-label-md text-on-surface-variant">
+<span>لوحة التحكم</span>
+<span class="material-symbols-outlined text-[14px]">arrow_back_ios</span>
+<span>المزايا والمكافآت</span>
+<span class="material-symbols-outlined text-[14px]">arrow_back_ios</span>
+<span class="text-primary font-bold">نقاط الولاء وفئات العضوية</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight font-extrabold flex items-center gap-3">
+        نادي جلو الحصري
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm tracking-normal shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary" style="font-variation-settings: 'FILL' 1;">arrow_back_ios_new</span>
+          موسم الساحل 2025
+        </span>
+</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+        جمّعي نقاط جلو مع كل إطلالة وتسوق، ورقّي فئتك للاستمتاع بشحن ساحلي فوري، هدايا موسمية صيفية، وتخفيضات نقدية مباشرة.
+      </p>
+</div>
+<!-- Quick Conversion Rule Callout -->
+<div class="flex items-center gap-3 bg-surface-container-low px-4 py-3 rounded-2xl shadow-sm self-start md:self-auto">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-bold">
+<span class="material-symbols-outlined text-[20px]">currency_exchange</span>
+</div>
+<div class="flex flex-col text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant">معادلة الاستبدال الثابتة</span>
+<span class="font-label-lg text-label-lg text-secondary font-bold">500 نقطة = 50 ج.م خصم مباشر</span>
+</div>
+</div>
+</div>
+<!-- SECTION 1: Master Tier & Points Balance Hero Card -->
+<section class="relative w-full rounded-3xl bg-surface-container-lowest p-6 md:p-8 shadow-sm overflow-hidden mb-10">
+<!-- Subtle Sun-Ray Watermark Graphic -->
+<div class="absolute -left-16 -bottom-16 w-80 h-80 opacity-40 pointer-events-none">
+<svg class="w-full h-full text-primary-fixed" viewbox="0 0 200 200">
+<circle cx="100" cy="100" fill="currentColor" fill-opacity="0.25" r="70"></circle>
+<path d="M100 0 L100 30 M100 170 L100 200 M0 100 L30 100 M170 100 L200 100 M29 29 L51 51 M149 149 L171 171 M29 171 L51 149 M149 51 L171 29" stroke="currentColor" stroke-linecap="round" stroke-width="6"></path>
+</svg>
+</div>
+<!-- Top Row: Balance, Tier Badge, Expiry Alert -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start relative z-10">
+<!-- Left (Right in RTL): Balance Stats -->
+<div class="lg:col-span-7 flex flex-col gap-4">
+<div class="flex flex-wrap items-center gap-3">
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary-container/20 text-on-primary-container font-label-md text-label-md font-bold">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container animate-ping"></span>
+            فئتك الحالية: فئة المتألقة (Glow Tier)
+          </div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container/50 text-secondary font-label-sm text-label-sm font-bold">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+            عضوية فعّالة
+          </div>
+</div>
+<div class="flex flex-col md:flex-row md:items-baseline gap-3 md:gap-6 mt-1">
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-[44px] md:text-[56px] leading-none text-primary font-black tracking-tight">3,450</span>
+<span class="font-headline-md text-headline-md text-primary font-bold">نقطة جلو</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 rounded-xl bg-surface-container text-on-surface">
+<span class="material-symbols-outlined text-[20px] text-secondary">payments</span>
+<span class="font-body-md text-body-md">تعادل: <strong class="font-headline-sm text-headline-sm text-on-surface">345.00 ج.م</strong> رصيد خصم متاح</span>
+</div>
+</div>
+<!-- Expiry Alert Pill -->
+<div class="flex items-center gap-3 bg-tertiary-fixed/40 text-on-tertiary-fixed p-3.5 rounded-2xl shadow-[0_2px_12px_rgba(112,93,0,0.06)] mt-1">
+<span class="material-symbols-outlined text-tertiary text-[24px] shrink-0" style="font-variation-settings: 'FILL' 1;">warning</span>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between w-full gap-2 font-body-sm text-body-sm">
+<span><strong>تنبيه: 450 نقطة</strong> تنتهي في <strong>31 أغسطس 2025</strong> — استبدليها بكوبونات أو هدايا قبل نهاية موسم الساحل!</span>
+<button class="underline font-bold text-on-tertiary-fixed hover:text-tertiary whitespace-nowrap text-left sm:text-right" onclick="scrollToCatalogue()">استبدلي الآن ←</button>
+</div>
+</div>
+</div>
+<!-- Right (Left in RTL): Tier Progress Showcase Widget -->
+<div class="lg:col-span-5 bg-surface-container-low p-5 rounded-2xl flex flex-col gap-3 relative">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">طريقك نحو فئة «وهج Radiant VIP»</span>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-primary text-on-primary font-bold">متبقي 1,550 نقطة</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          حققي 5,000 نقطة لفتح مزايا الشحن المجاني الدائم للساحل الشمالي وهدايا الصيف الحصرية.
+        </p>
+<!-- Dynamic Micro Progress Meter -->
+<div class="w-full bg-surface-container-highest h-3 rounded-full overflow-hidden relative">
+<div class="h-full bg-gradient-to-l from-primary-container via-primary to-secondary rounded-full transition-all duration-1000 ease-out" style="width: 69%;"></div>
+</div>
+<div class="flex justify-between items-center font-label-sm text-label-sm text-on-surface-variant font-bold">
+<span>1,000 نقطة (البداية)</span>
+<span class="text-primary font-extrabold">3,450 نقطة حالياً (69%)</span>
+<span>5,000 نقطة (الهدف)</span>
+</div>
+</div>
+</div>
+<!-- Stepper / Visual Progression Map -->
+<div class="mt-8 pt-8 relative z-10">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<!-- Level 1: Sunshine -->
+<div class="flex flex-col p-4 rounded-2xl bg-surface-container-low transition-all">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-secondary text-on-secondary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check</span> مكتمل
+            </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">0 - 1,000 نقطة</span>
+</div>
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-tertiary-container text-[24px]">wb_twilight</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">المستوى 1: إشراقة Sunshine</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            نقطة واحدة لكل 10 ج.م، هدية ترحيبية رقمية، وتنبيهات الخصم المبكر.
+          </p>
+</div>
+<!-- Level 2: Glow (Active) -->
+<div class="flex flex-col p-4 rounded-2xl bg-surface-container relative shadow-md">
+<div class="absolute -top-3 right-4 px-3 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm font-extrabold shadow-sm">
+            فئتك الحالية
+          </div>
+<div class="flex items-center justify-between mb-2 mt-1">
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-primary text-on-primary font-bold">
+              نشط الآن
+            </span>
+<span class="font-label-sm text-label-sm text-primary font-bold">1,000 - 5,000 نقطة</span>
+</div>
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary-container text-[24px]" style="font-variation-settings: 'FILL' 1;">wb_sunny</span>
+<h2 class="font-headline-sm text-headline-sm text-primary font-bold">المستوى 2: متألقة Glow</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+<strong>1.5x نقاط مضاعفة</strong>، كوبون شحن ساحلي مجاني، هدية صيفية، وتوصيل ذو أولوية.
+          </p>
+</div>
+<!-- Level 3: Radiant (Locked) -->
+<div class="flex flex-col p-4 rounded-2xl bg-surface-container-low opacity-90 transition-all">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-surface-variant text-on-surface-variant font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">lock</span> القادم
+            </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">5,000+ نقطة</span>
+</div>
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-secondary text-[24px]">diamond</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">المستوى 3: وهج Radiant</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<strong>2x كاش باك نقاط</strong>، شحن فوري مجاني دائم للساحل ومصر، دعوات عروض أزياء خاصة.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: Tier Benefits Comparison Table -->
+<section class="flex flex-col w-full mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-2">
+<div>
+<span class="font-label-sm text-label-sm text-secondary font-bold tracking-wider uppercase">جدول المقارنة الحصري</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-extrabold">مزايا فئات العضوية</h2>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">يتم تجديد الفئة تلقائياً لمدة 12 شهراً بناءً على نشاطك</span>
+</div>
+<div class="w-full overflow-x-auto rounded-3xl bg-surface-container-lowest shadow-sm">
+<table class="w-full text-right border-collapse min-w-[700px]">
+<thead>
+<tr class="bg-surface-container-low text-on-surface">
+<th class="py-4 px-6 font-headline-sm text-headline-sm font-bold w-2/5">الميزة الحصرية</th>
+<th class="py-4 px-4 font-headline-sm text-headline-sm text-center w-1/5">
+<div class="flex flex-col items-center">
+<span>إشراقة Sunshine</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-normal">المستوى الأساسي</span>
+</div>
+</th>
+<th class="py-4 px-4 font-headline-sm text-headline-sm text-center w-1/5 bg-primary/5">
+<div class="flex flex-col items-center">
+<span class="text-primary font-extrabold flex items-center gap-1">
+                  متألقة Glow
+                  <span class="material-symbols-outlined text-[16px] text-primary-container" style="font-variation-settings: 'FILL' 1;">stars</span>
+</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">فئتك الحالية</span>
+</div>
+</th>
+<th class="py-4 px-4 font-headline-sm text-headline-sm text-center w-1/5">
+<div class="flex flex-col items-center">
+<span class="text-secondary font-extrabold">وهج Radiant</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">VIP المميز</span>
+</div>
+</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container font-body-md text-body-md text-on-surface">
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-4 px-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[22px]">savings</span>
+<div>
+<p class="font-bold text-on-surface">معدل كاش باك النقاط</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">مضاعفة النقاط المكتسبة عند كل طلب</p>
+</div>
+</td>
+<td class="py-4 px-4 text-center font-bold">1x (نقطة / 10 ج.م)</td>
+<td class="py-4 px-4 text-center font-bold text-primary bg-primary/5">1.5x (1.5 نقطة / 10 ج.م)</td>
+<td class="py-4 px-4 text-center font-bold text-secondary">2x (نقطتان / 10 ج.م)</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-4 px-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px]">local_shipping</span>
+<div>
+<p class="font-bold text-on-surface">شحن مجاني لقرى الساحل الشمالي</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">تغطية خاصة لجميع بوابات ومشاريع الساحل</p>
+</div>
+</td>
+<td class="py-4 px-4 text-center text-on-surface-variant">—</td>
+<td class="py-4 px-4 text-center font-bold text-primary bg-primary/5">كوبونان شهرياً</td>
+<td class="py-4 px-4 text-center font-bold text-secondary">شحن مجاني لا محدود</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-4 px-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary text-[22px]">cake</span>
+<div>
+<p class="font-bold text-on-surface">هدايا عيد الميلاد والموسم الصيفي</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">مفاجآت مختارة من أرقى الماركات التجميلية</p>
+</div>
+</td>
+<td class="py-4 px-4 text-center font-bold">كوبون خصم 10%</td>
+<td class="py-4 px-4 text-center font-bold text-primary bg-primary/5">حقيبة مستحضرات صيفية</td>
+<td class="py-4 px-4 text-center font-bold text-secondary">صندوق فاخر مخصص + 500 ج.م</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-4 px-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-[22px]">bolt</span>
+<div>
+<p class="font-bold text-on-surface">أولوية الشحن والتوصيل السريع (ساعتان)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">للمناطق المشمولة في القاهرة والإسكندرية</p>
+</div>
+</td>
+<td class="py-4 px-4 text-center text-on-surface-variant">—</td>
+<td class="py-4 px-4 text-center font-bold text-on-surface bg-primary/5">أولوية تجهيز الطلب</td>
+<td class="py-4 px-4 text-center font-bold text-secondary">توصيل فوري مجاني خلال ساعتين</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-4 px-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px]">support_agent</span>
+<div>
+<p class="font-bold text-on-surface">مستشارة تسوق شخصية وخدمة عملاء VIP</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">مساعدة على واتساب على مدار الساعة</p>
+</div>
+</td>
+<td class="py-4 px-4 text-center text-on-surface-variant">دعم قياسي</td>
+<td class="py-4 px-4 text-center font-bold text-on-surface bg-primary/5">أولوية عبر الدردشة</td>
+<td class="py-4 px-4 text-center font-bold text-secondary">مستشارة مظهر ومكياج مخصصة</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- SECTION 3: How to Earn Points Interactive Cards -->
+<section class="flex flex-col w-full mb-12">
+<div class="flex flex-col gap-1 mb-6">
+<span class="font-label-sm text-label-sm text-primary font-bold tracking-wider uppercase">طرق سريعة لمضاعفة الرصيد</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-extrabold">كيف تجمعين نقاطاً أكثر؟</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-sm flex flex-col justify-between hover:shadow-md transition-all group">
+<div class="flex flex-col gap-4">
+<div class="w-14 h-14 rounded-2xl bg-primary/10 text-primary flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[30px]">shopping_bag</span>
+</div>
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-bold">+1.5 نقطة / 10 ج.م</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">تسوقي واكسبي دائماً</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+              تضاف النقاط تلقائياً لمحفظتك بمجرد استلام طلبات الأزياء ومستحضرات التجميل المفضلة لديك.
+            </p>
+</div>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold">معدل الفئة الحالية</span>
+<a class="font-label-md text-label-md text-primary font-bold flex items-center gap-1 hover:gap-2 transition-all" href="#">
+            ابدأي التسوق <span class="material-symbols-outlined text-[16px]">arrow_back</span>
+</a>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-sm flex flex-col justify-between hover:shadow-md transition-all group">
+<div class="flex flex-col gap-4">
+<div class="w-14 h-14 rounded-2xl bg-secondary-container/50 text-secondary flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[30px]">add_a_photo</span>
+</div>
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-bold">+100 نقطة لكل تقييم</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">شاركي تقييمك مع صورة</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+              ألهمي عاشقات الأناقة بمظهرك! اكتبي رأيك وأرفقي صورة واقعية للمنتج عند وصوله لكسب 100 نقطة فورية.
+            </p>
+</div>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary font-bold">لديكِ 3 طلبات بانتظار التقييم</span>
+<button class="font-label-md text-label-md text-secondary font-bold flex items-center gap-1 hover:gap-2 transition-all">
+            قيّمي الآن <span class="material-symbols-outlined text-[16px]">arrow_back</span>
+</button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-sm flex flex-col justify-between hover:shadow-md transition-all group">
+<div class="flex flex-col gap-4">
+<div class="w-14 h-14 rounded-2xl bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[30px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-tertiary-fixed-dim text-on-tertiary-fixed font-bold">+500 نقطة هدية</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">ادعي صديقاتك المقربات</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+              شاركي كود الإحالة الخاص بكِ. عندما تكمل صديقتك أول طلب، ستحصل على خصم 100 ج.م وتحصلين أنتِ على 500 نقطة.
+            </p>
+</div>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-mono text-on-surface-variant font-bold bg-surface-container px-2 py-1 rounded-lg">GLOW-SARAH25</span>
+<button class="font-label-md text-label-md text-primary font-bold flex items-center gap-1 hover:opacity-80 transition-all" id="copyBtn" onclick="copyCode()">
+            نسخ الكود <span class="material-symbols-outlined text-[16px]">content_copy</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: Rewards Catalogue Grid -->
+<section class="flex flex-col w-full mb-12" id="catalogue-section">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-2">
+<div>
+<span class="font-label-sm text-label-sm text-secondary font-bold tracking-wider uppercase">استبدال النقاط الفوري</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-extrabold">كتالوج المكافآت وكوبونات الخصم</h2>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-body-sm text-body-sm text-on-surface-variant">الرصيد المتاح للاستبدال:</span>
+<span class="font-label-lg text-label-lg text-primary font-bold">3,450 نقطة</span>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Reward 1: 50 EGP -->
+<div class="bg-surface-container-lowest rounded-3xl p-5 shadow-sm flex flex-col justify-between hover:shadow-md transition-all">
+<div class="flex flex-col gap-3">
+<div class="h-36 rounded-2xl bg-gradient-to-tr from-surface-container to-surface-container-low flex flex-col items-center justify-center relative overflow-hidden text-center p-3">
+<span class="material-symbols-outlined text-primary-container text-[40px] mb-1">confirmation_number</span>
+<span class="font-display-lg text-[28px] text-primary font-extrabold leading-none">50 ج.م</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">قسيمة شراء مباشرة</span>
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold">فوري</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">قسيمة تسوق بقيمة 50 ج.م</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">تطبق على أي طلب بدون حد أدنى للمشتريات صالحة لمدة 60 يوماً.</p>
+</div>
+</div>
+<div class="mt-5 pt-4 border-t border-surface-container flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">التكلفة</span>
+<span class="font-headline-sm text-headline-sm text-primary font-black">500 نقطة</span>
+</div>
+<button class="px-5 py-2.5 rounded-full bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary transition-all font-label-lg text-label-lg shadow-sm" onclick="openModal('قسيمة شراء بقيمة 50 ج.م', 500, '50 ج.م', 'GLOW-50-SUMMER')">
+            استبدال
+          </button>
+</div>
+</div>
+<!-- Reward 2: 150 EGP (Featured) -->
+<div class="bg-surface-container-lowest rounded-3xl p-5 shadow-md flex flex-col justify-between relative ring-2 ring-primary-container/30 hover:shadow-lg transition-all">
+<span class="absolute -top-3 right-6 px-3 py-0.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold shadow-sm">
+          الأكثر طلباً ⭐
+        </span>
+<div class="flex flex-col gap-3">
+<div class="h-36 rounded-2xl bg-gradient-to-tr from-primary-fixed/60 to-primary-container/20 flex flex-col items-center justify-center relative overflow-hidden text-center p-3">
+<span class="material-symbols-outlined text-primary text-[40px] mb-1">redeem</span>
+<span class="font-display-lg text-[28px] text-primary font-extrabold leading-none">150 ج.م</span>
+<span class="font-label-sm text-label-sm text-on-surface mt-1">خصم فوري على السلة</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">قسيمة شراء بقيمة 150 ج.م</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">استمتعي بتوفير استثنائي على ملابس البحر ومستحضرات الوقاية من الشمس.</p>
+</div>
+</div>
+<div class="mt-5 pt-4 border-t border-surface-container flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">التكلفة</span>
+<span class="font-headline-sm text-headline-sm text-primary font-black">1,500 نقطة</span>
+</div>
+<button class="px-5 py-2.5 rounded-full bg-primary text-on-primary hover:bg-on-primary-fixed transition-all font-label-lg text-label-lg shadow-sm" onclick="openModal('قسيمة شراء بقيمة 150 ج.م', 1500, '150 ج.م', 'GLOW-150-VIP')">
+            استبدال
+          </button>
+</div>
+</div>
+<!-- Reward 3: Sahel Free Shipping -->
+<div class="bg-surface-container-lowest rounded-3xl p-5 shadow-sm flex flex-col justify-between hover:shadow-md transition-all">
+<div class="flex flex-col gap-3">
+<div class="h-36 rounded-2xl bg-secondary-container/30 flex flex-col items-center justify-center relative overflow-hidden text-center p-3">
+<span class="material-symbols-outlined text-secondary text-[40px] mb-1">sailing</span>
+<span class="font-headline-md text-headline-md text-secondary font-extrabold leading-tight">شحن ساحلي مجاني</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">توصيل سريع حتى باب الشاليه</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">شحن ساحلي فوري مجاناً</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">ساري لجميع قري الساحل الشمالي والعلمين ورأس الحكمة على أي قيمة طلب.</p>
+</div>
+</div>
+<div class="mt-5 pt-4 border-t border-surface-container flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">التكلفة</span>
+<span class="font-headline-sm text-headline-sm text-secondary font-black">800 نقطة</span>
+</div>
+<button class="px-5 py-2.5 rounded-full bg-secondary-container text-on-secondary-container hover:bg-secondary hover:text-on-secondary transition-all font-label-lg text-label-lg shadow-sm" onclick="openModal('شحن ساحلي مجاني فوري', 800, 'شحن مجاني', 'SAHEL-FREE-SHIP')">
+            استبدال
+          </button>
+</div>
+</div>
+<!-- Reward 4: Sahel Beach Tote Bag (Physical Gift) -->
+<div class="bg-surface-container-lowest rounded-3xl p-5 shadow-sm flex flex-col justify-between hover:shadow-md transition-all">
+<div class="flex flex-col gap-3">
+<div class="h-36 rounded-2xl relative overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Luxurious organic linen summer tote bag with woven handles on a sunny Mediterranean beach background with gentle turquoise sea waves and warm golden sand, editorial lifestyle product photography, natural warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnGy1qdTFTp58-MYPV7hZLfC30R4vmmzmcbiNFG3jThQFdbtJfiBLgQF7fPTtFOAnwWhyqleFnTTqjpPEWV-pgmyOdS_qQFLeA5Jhpvuv8QqTQKZsbOY4olVfSRpp0boaqdlSzVR9nIx-icfp7heGs9eNmkCKPw_VeotO7H4-1lZARflQgoMvw0RAgaqiEDqvSxinPrjaRFh4UU1j5EadcB-XSbtiE0pg4CmWXDRg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 to-transparent"></div>
+<span class="absolute bottom-2 right-2 text-on-primary font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">featured_seasonal_and_gifts</span> هدية عينية
+            </span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">حقيبة شاطئ كتان صيفية</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">إصدار حصري فاخر من الكتان الطبيعي من تصميم GLOW، تشحن مع طلبك التالي.</p>
+</div>
+</div>
+<div class="mt-5 pt-4 border-t border-surface-container flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">التكلفة</span>
+<span class="font-headline-sm text-headline-sm text-primary font-black">2,500 نقطة</span>
+</div>
+<button class="px-5 py-2.5 rounded-full bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary transition-all font-label-lg text-label-lg shadow-sm" onclick="openModal('حقيبة شاطئ كتان صيفية حصرية', 2500, 'حقيبة مجانية', 'GIFT-TOTE-25')">
+            استبدال
+          </button>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: Points History Log Table -->
+<section class="flex flex-col w-full">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-2">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold tracking-wider uppercase">سجل الحركات الأخير</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-extrabold">سجل نشاط النقاط</h2>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md font-bold">الكل</button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-md text-label-md">المكتسبة (+)</button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-md text-label-md">المستبدلة (-)</button>
+</div>
+</div>
+<div class="w-full overflow-x-auto rounded-3xl bg-surface-container-lowest shadow-sm">
+<table class="w-full text-right border-collapse min-w-[760px]">
+<thead>
+<tr class="bg-surface-container-low text-on-surface font-headline-sm text-headline-sm">
+<th class="py-4 px-6 font-bold">التاريخ</th>
+<th class="py-4 px-4 font-bold">نوع العملية والتفاصيل</th>
+<th class="py-4 px-4 font-bold text-center">النقاط</th>
+<th class="py-4 px-4 font-bold">تاريخ الانتهاء</th>
+<th class="py-4 px-6 font-bold text-left">الحالة</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container font-body-md text-body-md text-on-surface">
+<!-- Row 1: Earned Shopping -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-4 px-6 whitespace-nowrap">
+<span class="font-bold">14 يوليو 2025</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">04:30 م</span>
+</td>
+<td class="py-4 px-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-secondary-container/50 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">shopping_cart</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">مشتريات — فستان كروشيه بوهيمي ونظارة شمس</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">طلب رقم #GLW-89312 • 2,000 ج.م (فئة Glow x1.5)</p>
+</div>
+</div>
+</td>
+<td class="py-4 px-4 text-center whitespace-nowrap">
+<span class="font-headline-sm text-headline-sm font-extrabold text-secondary">+300 نقطة</span>
+</td>
+<td class="py-4 px-4 whitespace-nowrap text-on-surface-variant font-body-sm text-body-sm">
+              14 يوليو 2026
+            </td>
+<td class="py-4 px-6 text-left whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> مكتملة
+              </span>
+</td>
+</tr>
+<!-- Row 2: Photo Review -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-4 px-6 whitespace-nowrap">
+<span class="font-bold">10 يوليو 2025</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">08:15 م</span>
+</td>
+<td class="py-4 px-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">rate_review</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">تقييم موثق مع صورة لمجموعة العناية بالبشرة الصيفية</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">تم النشر والمصادقة بواسطة فريق الجودة</p>
+</div>
+</div>
+</td>
+<td class="py-4 px-4 text-center whitespace-nowrap">
+<span class="font-headline-sm text-headline-sm font-extrabold text-secondary">+100 نقطة</span>
+</td>
+<td class="py-4 px-4 whitespace-nowrap text-on-surface-variant font-body-sm text-body-sm">
+              10 يوليو 2026
+            </td>
+<td class="py-4 px-6 text-left whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> مضافة
+              </span>
+</td>
+</tr>
+<!-- Row 3: Redeemed -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-4 px-6 whitespace-nowrap">
+<span class="font-bold">02 يوليو 2025</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">01:10 م</span>
+</td>
+<td class="py-4 px-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-error-container text-on-error-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">redeem</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">استبدال قسيمة شراء بقيمة 150 ج.م</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">كوبون كود: #GLW-150-JUL72 (تم استخدامه في طلب الساحل)</p>
+</div>
+</div>
+</td>
+<td class="py-4 px-4 text-center whitespace-nowrap">
+<span class="font-headline-sm text-headline-sm font-extrabold text-primary">-1,500 نقطة</span>
+</td>
+<td class="py-4 px-4 whitespace-nowrap text-on-surface-variant font-body-sm text-body-sm">
+              —
+            </td>
+<td class="py-4 px-6 text-left whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm font-bold">
+                مستبدل
+              </span>
+</td>
+</tr>
+<!-- Row 4: Referral Bonus -->
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-4 px-6 whitespace-nowrap">
+<span class="font-bold">25 يونيو 2025</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">11:00 ص</span>
+</td>
+<td class="py-4 px-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">group_add</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">مكافأة إحالة صديقة (نوران كمال)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">أتمت أول طلب بقيمة 1,400 ج.م</p>
+</div>
+</div>
+</td>
+<td class="py-4 px-4 text-center whitespace-nowrap">
+<span class="font-headline-sm text-headline-sm font-extrabold text-secondary">+500 نقطة</span>
+</td>
+<td class="py-4 px-4 whitespace-nowrap text-on-surface-variant font-body-sm text-body-sm">
+              25 يونيو 2026
+            </td>
+<td class="py-4 px-6 text-left whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> مكتملة
+              </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- MODAL: Redeem Confirmation (Interactive Preview) -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-inverse-surface/40 backdrop-blur-sm hidden transition-opacity" id="redeemModal">
+<div class="bg-surface-container-lowest max-w-lg w-full rounded-3xl p-6 md:p-8 shadow-2xl relative text-right flex flex-col gap-6 animate-scale-up">
+<!-- Close Button -->
+<button class="absolute top-5 left-5 w-9 h-9 rounded-full bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-on-surface-variant transition-colors" onclick="closeModal()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+<!-- Modal Header -->
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-2xl bg-primary-container/20 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">redeem</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">تأكيد العملية</span>
+<h3 class="font-headline-md text-headline-md text-on-surface font-extrabold" id="modalTitle">تأكيد استبدال النقاط</h3>
+</div>
+</div>
+<!-- Confirmation Details Box -->
+<div class="bg-surface-container-low p-5 rounded-2xl flex flex-col gap-3">
+<div class="flex justify-between items-center">
+<span class="font-body-md text-body-md text-on-surface-variant">المكافأة المختارة:</span>
+<span class="font-label-lg text-label-lg text-on-surface font-bold" id="modalRewardName">قسيمة شراء بقيمة 150 ج.م</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-body-md text-body-md text-on-surface-variant">النقاط المخصومة:</span>
+<span class="font-headline-sm text-headline-sm text-primary font-black" id="modalPointsCost">-1,500 نقطة</span>
+</div>
+<div class="flex justify-between items-center border-t border-surface-container pt-3">
+<span class="font-body-sm text-body-sm text-on-surface-variant">رصيدك المتبقي بعد الاستبدال:</span>
+<span class="font-label-lg text-label-lg text-secondary font-bold" id="modalRemainingPoints">1,950 نقطة</span>
+</div>
+</div>
+<!-- Coupon Code Preview Area -->
+<div class="p-4 rounded-2xl bg-tertiary-fixed/30 flex flex-col gap-2 items-center text-center" id="couponResultBox">
+<span class="font-label-sm text-label-sm text-on-tertiary-fixed font-bold">كود القسيمة المولّد فورياً</span>
+<span class="font-headline-md text-headline-md font-mono text-on-surface font-extrabold tracking-widest" id="generatedCode">GLOW-150-VIP</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">تم حفظ الكود أيضاً في محفظتك وسيتم تطبيقه تلقائياً عند الدفع</span>
+</div>
+<!-- Modal Actions -->
+<div class="flex items-center gap-3 pt-2">
+<button class="flex-1 py-3.5 px-6 rounded-full bg-primary text-on-primary font-label-lg text-label-lg font-bold shadow-md hover:bg-on-primary-fixed transition-all flex items-center justify-center gap-2" id="confirmBtn" onclick="confirmRedeem()">
+<span>تأكيد الخصم والاستبدال</span>
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+</button>
+<button class="py-3.5 px-6 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg font-bold transition-all" onclick="closeModal()">
+          إلغاء
+        </button>
+</div>
+</div>
+</div>
+<!-- Inline Script for Interactive Micro-Interactions -->
+<script>
+    let currentBalance = 3450;
+
+    function scrollToCatalogue() {
+      const el = document.getElementById('catalogue-section');
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    function copyCode() {
+      navigator.clipboard.writeText('GLOW-SARAH25').then(() => {
+        const btn = document.getElementById('copyBtn');
+        const origHTML = btn.innerHTML;
+        btn.innerHTML = 'تم النسخ! <span class="material-symbols-outlined text-[16px]">done</span>';
+        btn.classList.add('text-secondary');
+        setTimeout(() => {
+          btn.innerHTML = origHTML;
+          btn.classList.remove('text-secondary');
+        }, 2000);
+      });
+    }
+
+    function openModal(rewardName, points, value, sampleCode) {
+      document.getElementById('modalTitle').innerText = 'تأكيد استبدال ' + points + ' نقطة؟';
+      document.getElementById('modalRewardName').innerText = rewardName;
+      document.getElementById('modalPointsCost').innerText = '-' + points + ' نقطة';
+      document.getElementById('modalRemainingPoints').innerText = (currentBalance - points) + ' نقطة';
+      document.getElementById('generatedCode').innerText = sampleCode;
+
+      const modal = document.getElementById('redeemModal');
+      modal.classList.remove('hidden');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('redeemModal');
+      modal.classList.add('hidden');
+    }
+
+    function confirmRedeem() {
+      const confirmBtn = document.getElementById('confirmBtn');
+      confirmBtn.innerHTML = 'تم الاستبدال بنجاح! <span class="material-symbols-outlined text-[18px]">verified</span>';
+      confirmBtn.classList.remove('bg-primary');
+      confirmBtn.classList.add('bg-secondary');
+      setTimeout(() => {
+        closeModal();
+        confirmBtn.innerHTML = '<span>تأكيد الخصم والاستبدال</span><span class="material-symbols-outlined text-[18px]">check_circle</span>';
+        confirmBtn.classList.add('bg-primary');
+        confirmBtn.classList.remove('bg-secondary');
+      }, 1400);
+    }
+  </script>
+</div></main></div></body></html>

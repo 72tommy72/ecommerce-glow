@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary-fixed": "#ffe16e", "surface-tint": "#a43c12", "surface-dim": "#f2d3ca", "secondary-fixed-dim": "#84d5cb", "primary-container": "#ff7f50", "secondary-container": "#9deee4", "on-secondary": "#ffffff", "primary": "#a43c12", "on-secondary-container": "#0c6f66", "surface-container-high": "#ffe2d9", "inverse-primary": "#ffb59c", "on-surface-variant": "#57423b", "surface-container-highest": "#fbdcd2", "on-surface": "#281812", "on-primary-container": "#6c2000", "error-container": "#ffdad6", "outline-variant": "#dec0b6", "primary-fixed-dim": "#ffb59c", "on-error-container": "#93000a", "outline": "#8b7169", "on-secondary-fixed": "#00201d", "surface-bright": "#fff8f6", "inverse-surface": "#3f2c26", "on-tertiary-fixed-variant": "#544600", "inverse-on-surface": "#ffede8", "secondary-fixed": "#a0f1e7", "surface-container-lowest": "#ffffff", "surface-container-low": "#fff1ec", "on-tertiary-fixed": "#221b00", "surface-container": "#ffe9e3", "tertiary": "#705d00", "on-tertiary-container": "#463900", "on-primary-fixed": "#380c00", "error": "#ba1a1a", "on-primary": "#ffffff", "surface-variant": "#fbdcd2", "on-error": "#ffffff", "on-tertiary": "#ffffff", "on-background": "#281812", "surface": "#fff8f6", "background": "#fff8f6", "secondary": "#016a62", "on-primary-fixed-variant": "#822800", "tertiary-container": "#c1a200", "primary-fixed": "#ffdbcf", "tertiary-fixed-dim": "#e9c400", "on-secondary-fixed-variant": "#00504a" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "gutter-mobile": "0.75rem", "space-sm": "0.5rem", "space-xl": "2rem", "space-md": "1rem", "space-lg": "1.5rem", "gutter": "1rem", "margin": "1.5rem", "margin-mobile": "1rem" }, "fontFamily": { "headline-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"] }, "fontSize": { "headline-md": ["20px", { "lineHeight": "30px", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "700" }], "headline-lg": ["26px", { "lineHeight": "38px", "fontWeight": "700" }], "display-lg": ["34px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }] } } } }</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed right-0 top-0 h-full w-72 bg-surface-container-low shadow-[0_8px_24px_-4px_rgba(164,60,18,0.08)] z-50 flex flex-col justify-between overflow-y-auto"><div class="flex flex-col p-space-md"><div class="flex items-center gap-space-sm px-space-sm py-space-md mb-space-md"><div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center shadow-[0_4px_16px_-2px_rgba(164,60,18,0.35)]"><span class="material-symbols-outlined text-on-primary text-[22px]">spa</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-wide">ADMIN GLOW</span><span class="font-label-sm text-label-sm text-on-surface-variant">إدارة المنصة الموحدة</span></div></div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-headline-sm rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.15)]"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="control-center" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span class="font-body-md text-body-md">لوحة التحكم المركزية</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="orders-operations" href="#"><span class="material-symbols-outlined text-[20px]">local_shipping</span><span class="font-body-md text-body-md">الطلبات والعمليات</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="returns-exchanges" href="#"><span class="material-symbols-outlined text-[20px]">assignment_return</span><span class="font-body-md text-body-md">المرتجعات والاستبدال</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="products-catalog" href="#"><span class="material-symbols-outlined text-[20px]">dry_cleaning</span><span class="font-body-md text-body-md">المنتجات والكتالوج</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="vendors-stores" href="#"><span class="material-symbols-outlined text-[20px]">storefront</span><span class="font-body-md text-body-md">البائعين والمتاجر</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="customers-shoppers" href="#"><span class="material-symbols-outlined text-[20px]">groups</span><span class="font-body-md text-body-md">العميلات والمتسوقين</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="payments-finance" href="#"><span class="material-symbols-outlined text-[20px]">account_balance_wallet</span><span class="font-body-md text-body-md">المدفوعات والمالية</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm transition-all bg-primary-container text-on-primary-container font-headline-sm rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.15)]" data-path="content-marketing" href="#"><span class="material-symbols-outlined text-[20px]">campaign</span><span class="font-body-md text-body-md">المحتوى والتسويق</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="roles-permissions" href="#"><span class="material-symbols-outlined text-[20px]">admin_panel_settings</span><span class="font-body-md text-body-md">الصلاحيات والمشرفين</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="system-settings" href="#"><span class="material-symbols-outlined text-[20px]">tune</span><span class="font-body-md text-body-md">الإعدادات المتقدمة</span></a></nav></div><div class="p-space-md m-space-sm rounded-xl bg-surface-container flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-on-surface-variant">حالة النظام: مستقرة</span></div><span class="material-symbols-outlined text-[16px] text-secondary">shield</span></div></aside><div class="pr-72 min-h-screen"><header class="fixed top-0 left-0 right-72 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(164,60,18,0.04)] z-40 flex items-center justify-between px-space-xl"><div class="flex items-center gap-space-md w-96"><div class="relative w-full flex items-center"><span class="material-symbols-outlined absolute right-3 text-on-surface-variant text-[20px]">search</span><input class="w-full bg-surface-container-low text-on-surface placeholder:text-on-surface-variant font-body-sm text-body-sm rounded-full py-space-xs pr-10 pl-12 focus:outline-none focus:ring-1 focus:ring-primary" placeholder="بحث شامل في النظام..." type="text"/><kbd class="absolute left-3 px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface-variant shadow-sm">⌘K</kbd></div><span class="px-space-sm py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm whitespace-nowrap">صيف 2025</span></div><div class="flex items-center gap-space-md"><button class="flex items-center gap-space-xs bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-lg text-label-lg px-space-md py-space-xs rounded-full shadow-[0_4px_16px_-2px_rgba(164,60,18,0.12)] transition-all" type="button"><span class="material-symbols-outlined text-[18px]">add</span><span>إجراء جديد</span></button><div class="relative flex items-center justify-center"><button class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-on-surface-variant text-[20px]">notifications</span></button><span class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-error text-on-error font-label-sm text-label-sm flex items-center justify-center font-bold">3</span></div><div class="flex items-center gap-space-sm pr-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="flex flex-col text-right"><span class="font-label-lg text-label-lg text-on-surface leading-tight">م. أحمد كمال</span><span class="font-label-sm text-label-sm text-primary">مدير العمليات والنظام SUPER</span></div></div></div></header><main class="w-full pt-16 px-space-xl pb-space-xl bg-surface"><div class="flex flex-col w-full">
+<!-- Subtle Mediterranean Decorative Glow Canvas (Contained) -->
+<div class="relative w-full overflow-hidden mb-space-md">
+<div class="absolute -top-12 -left-12 w-96 h-96 bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-0 right-1/4 w-80 h-80 bg-secondary/5 rounded-full blur-2xl pointer-events-none"></div>
+<!-- Top Action Breadcrumb & Global Context -->
+<div class="flex items-center justify-between pb-space-sm pt-space-xs">
+<nav class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md">
+<a class="hover:text-primary transition-colors" href="#">الإدارة المركزية</a>
+<span class="material-symbols-outlined text-[14px]">chevron_left</span>
+<a class="hover:text-primary transition-colors" href="#">المحتوى والتسويق</a>
+<span class="material-symbols-outlined text-[14px]">chevron_left</span>
+<span class="text-primary font-bold">محرر الصفحات الثابتة والسياسات</span>
+</nav>
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+          الخادم الموثق: CDN الساحل الشمالي متصل
+        </span>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm bg-surface-container-low px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-[14px] text-tertiary">lock</span>
+          تشفير قانوني 256-bit
+        </div>
+</div>
+</div>
+<!-- Header Section with Distinct Mediterranean Visual Hierarchy -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md bg-surface-container-lowest p-space-lg rounded-2xl shadow-[0_4px_20px_-3px_rgba(164,60,18,0.06)] mt-space-xs">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-space-sm">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">إدارة الصفحات الثابتة والسياسات العامة</h1>
+<span class="inline-flex items-center px-space-sm py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">
+            5 صفحات نشطة
+          </span>
+<span class="inline-flex items-center px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+            مسودة واحدة قيد الاعتماد
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          تحرير الوثائق التأسيسية، الشروط التجارية، وسياسات حماية المستهلك المعتمدة لجمهورية مصر العربية وموسم الساحل 2025.
+        </p>
+</div>
+<!-- Action Buttons Bar -->
+<div class="flex items-center gap-space-sm flex-wrap">
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg transition-all shadow-sm" id="toggle-history-btn" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">history</span>
+<span>سجل النسخ المؤرشفة</span>
+<span class="w-5 h-5 flex items-center justify-center rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold mr-1">3</span>
+</button>
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-high hover:bg-surface-container text-on-surface-variant font-label-lg text-label-lg transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span>حفظ كمسودة</span>
+</button>
+<button class="inline-flex items-center gap-space-xs px-space-lg py-space-xs rounded-full bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg shadow-[0_4px_16px_-2px_rgba(164,60,18,0.3)] transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">publish</span>
+<span>نشر الصفحة المحدثة</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Main Grid Workspace: Left Directory (1/3) & Right Rich Editor (2/3) -->
+<div class="grid grid-cols-12 gap-space-md items-start">
+<!-- LEFT PANEL: Pages Directory & Structure (Col 4) -->
+<div class="col-span-12 lg:col-span-4 flex flex-col gap-space-md">
+<!-- Directory Card -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_4px_18px_-2px_rgba(164,60,18,0.05)] flex flex-col gap-space-md">
+<!-- Header & Action -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">folder_copy</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">فهرس الوثائق</span>
+</div>
+<button class="inline-flex items-center gap-1 text-primary hover:text-on-primary-container font-label-sm text-label-sm bg-primary-fixed/60 hover:bg-primary-fixed px-space-sm py-1 rounded-full transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span>صفحة جديدة</span>
+</button>
+</div>
+<!-- Filter & Search Input -->
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute right-3 top-2.5 text-on-surface-variant text-[18px]">search</span>
+<input class="w-full bg-surface-container-low text-on-surface placeholder:text-on-surface-variant font-body-sm text-body-sm rounded-xl py-2 pr-9 pl-4 focus:outline-none focus:ring-1 focus:ring-primary shadow-inner" placeholder="بحث بالاسم أو المسار..." type="text"/>
+</div>
+<!-- Page Items List -->
+<div class="flex flex-col gap-space-xs">
+<!-- Item 1 (Selected) -->
+<div class="group relative flex flex-col p-space-sm rounded-xl bg-surface-container-low border-r-4 border-r-primary-container shadow-sm transition-all cursor-pointer">
+<div class="flex items-start justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-primary text-[20px]">verified_user</span>
+<span class="font-label-lg text-label-lg text-on-surface truncate">سياسة الاسترجاع وفحص الجودة</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm whitespace-nowrap font-bold">منشور</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm mt-1 pr-7">
+<span class="truncate">/pages/returns-policy</span>
+<span class="text-label-sm text-primary font-bold">محدد حالياً</span>
+</div>
+<div class="flex items-center gap-2 mt-2 pt-2 border-t-0 text-on-surface-variant font-label-sm text-label-sm pr-7">
+<span>آخر تحديث: أمس • أحمد كمال</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group flex flex-col p-space-sm rounded-xl hover:bg-surface-container-low transition-all cursor-pointer">
+<div class="flex items-start justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">local_shipping</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold truncate">سياسة الشحن والتوصيل الساحلي</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm whitespace-nowrap">منشور</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm mt-1 pr-7">
+<span class="truncate">/pages/shipping-terms</span>
+<span>منذ 3 أيام</span>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="group flex flex-col p-space-sm rounded-xl hover:bg-surface-container-low transition-all cursor-pointer">
+<div class="flex items-start justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">cookie</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold truncate">إشعار وتفضيلات الخصوصية والكوكيز</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm whitespace-nowrap">منشور</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm mt-1 pr-7">
+<span class="truncate">/pages/privacy-policy</span>
+<span>منذ شهر</span>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="group flex flex-col p-space-sm rounded-xl hover:bg-surface-container-low transition-all cursor-pointer">
+<div class="flex items-start justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">gavel</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold truncate">الشروط والأحكام العامة للمنصة</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm whitespace-nowrap">منشور</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm mt-1 pr-7">
+<span class="truncate">/pages/terms-and-conditions</span>
+<span>منذ شهرين</span>
+</div>
+</div>
+<!-- Item 5 -->
+<div class="group flex flex-col p-space-sm rounded-xl hover:bg-surface-container-low transition-all cursor-pointer">
+<div class="flex items-start justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-tertiary text-[20px]">auto_stories</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold truncate">قصة Glow وعالمنا</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap font-bold">مسودة للمراجعة</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm mt-1 pr-7">
+<span class="truncate">/pages/about-glow</span>
+<span>اليوم 11:20 ص</span>
+</div>
+</div>
+</div>
+<button class="w-full py-2.5 px-4 rounded-xl bg-surface-container-low hover:bg-primary/10 text-primary font-label-lg text-label-lg flex items-center justify-center gap-2 transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">add_circle</span>
+<span>إنشاء صفحة ثابتة جديدة</span>
+</button>
+</div>
+<!-- Selected Page Metadata & Publishing Settings Widget -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_4px_18px_-2px_rgba(164,60,18,0.05)] flex flex-col gap-space-sm">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">بيانات النشر والمسار</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">link</span>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface">المسار الدائم (Slug)</label>
+<div class="flex items-center bg-surface-container-low rounded-xl px-3 py-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="font-bold text-on-surface ltr" dir="ltr">/pages/returns-policy</span>
+<span class="material-symbols-outlined text-[16px] mr-auto cursor-pointer text-primary hover:opacity-80">content_copy</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-xs pt-1">
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface">نوع القالب</label>
+<div class="bg-surface-container-low rounded-xl px-3 py-2 font-body-sm text-body-sm text-on-surface flex items-center justify-between">
+<span>معيار قانوني</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface">المسؤول القانوني</label>
+<div class="bg-surface-container-low rounded-xl px-3 py-2 font-body-sm text-body-sm text-on-surface flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="truncate">م. أحمد كمال</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs mt-space-xs bg-surface-container-low p-space-sm rounded-xl">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">فهرسة محركات البحث (Indexing)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">السماح لـ Google وBing بالفهرسة</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface rtl:peer-checked:after:-translate-x-full peer-checked:after:bg-on-primary after:content-[''] after:absolute after:top-[2px] after:right-[2px] after:bg-on-surface after:border-surface after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+<!-- Quick Editorial Media Placement Preview Card -->
+<div class="relative bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_18px_-2px_rgba(164,60,18,0.05)] p-space-md">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-lg text-label-lg text-on-surface">الهوية البصرية للسياسات</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">صيف الساحل 25</span>
+</div>
+<div class="relative w-full h-32 rounded-xl overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="High-end editorial fashion photo taken at a luxury North Coast Mediterranean resort with sunlit minimalist architecture, warm coral shadows, turquoise infinity pool background, elegant Egyptian linen apparel, capturing pure sunlight and refined elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOMOoWgmhVx1A5NEgIYOMk3i44VF3RaKBQ_3bgzUzQyPvBE7oyJxOtFpvl7dUfzyQs8qyhFuFFmwYHod-ldnVUDDBtKQpcxDtG0Ob3VgVekZgsFTVj3TN8I5dL95MXQvK6_y1C73HR4sfPvc0sH4QNbzmaiLzYzeeWIPgHoMq6fvGHSmpFlkHFx4UEOLE4d3BH9asQ6tB7Kfk9nc8R6enI6JvUa3RLAPkKC77LGkQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/70 via-transparent to-transparent flex items-end p-space-sm">
+<span class="text-on-primary font-label-sm text-label-sm">شعار منصة Glow المعتمد - ترويسة الوثائق</span>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT / MAIN PANEL: Rich Text Editor & Multi-language Workspace (Col 8) -->
+<div class="col-span-12 lg:col-span-8 flex flex-col gap-space-md">
+<!-- Editor Card Container -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-[0_4px_24px_-4px_rgba(164,60,18,0.06)] flex flex-col overflow-hidden">
+<!-- Tab Bar: Multi-language & Live Mode -->
+<div class="flex items-center justify-between px-space-lg pt-space-md pb-space-sm bg-surface-container-low/40">
+<div class="flex items-center gap-space-xs">
+<button class="px-space-md py-1.5 rounded-full bg-primary-container text-on-primary-container font-label-lg text-label-lg shadow-sm flex items-center gap-1.5" type="button">
+<span>العربية (الافتراضية)</span>
+<span class="material-symbols-outlined text-[16px]">check</span>
+</button>
+<button class="px-space-md py-1.5 rounded-full hover:bg-surface-container text-on-surface-variant font-label-lg text-label-lg transition-colors flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[16px]">translate</span>
+<span>English (Translation)</span>
+<span class="w-2 h-2 rounded-full bg-tertiary" title="يحتاج مراجعة ترجمة"></span>
+</button>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">cloud_done</span>
+<span>تم الحفظ تلقائياً: منذ دقيقتين</span>
+</div>
+</div>
+<!-- Rich Text Formatting Toolbar -->
+<div class="flex flex-wrap items-center gap-1 px-space-md py-2.5 bg-surface-container-low shadow-[0_1px_4px_rgba(164,60,18,0.03)]">
+<!-- Text Styles -->
+<div class="flex items-center bg-surface-container-lowest rounded-lg p-0.5 shadow-sm">
+<button class="w-8 h-8 rounded flex items-center justify-center text-on-surface hover:bg-surface-container font-bold text-[14px]" title="غامق (Bold)" type="button">
+<span class="font-headline-sm">B</span>
+</button>
+<button class="w-8 h-8 rounded flex items-center justify-center text-on-surface hover:bg-surface-container italic text-[14px]" title="مائل (Italic)" type="button">
+<span class="font-headline-sm">I</span>
+</button>
+<button class="w-8 h-8 rounded flex items-center justify-center text-on-surface hover:bg-surface-container underline text-[14px]" title="تسطير (Underline)" type="button">
+<span class="font-headline-sm">U</span>
+</button>
+<button class="w-8 h-8 rounded flex items-center justify-center text-on-surface hover:bg-surface-container line-through text-[14px]" title="يتوسطه خط (Strikethrough)" type="button">
+<span class="font-headline-sm">S</span>
+</button>
+</div>
+<div class="h-5 w-px bg-outline-variant/40 mx-1"></div>
+<!-- Headings -->
+<div class="flex items-center bg-surface-container-lowest rounded-lg p-0.5 shadow-sm">
+<button class="px-2 h-8 rounded flex items-center justify-center text-on-surface hover:bg-surface-container font-label-md text-label-md" type="button">
+              H1
+            </button>
+<button class="px-2 h-8 rounded flex items-center justify-center bg-primary-fixed text-on-primary-fixed font-label-md text-label-md" type="button">
+              H2
+            </button>
+<button class="px-2 h-8 rounded flex items-center justify-center text-on-surface hover:bg-surface-container font-label-md text-label-md" type="button">
+              H3
+            </button>
+</div>
+<div class="h-5 w-px bg-outline-variant/40 mx-1"></div>
+<!-- Lists & Quotes -->
+<div class="flex items-center bg-surface-container-lowest rounded-lg p-0.5 shadow-sm">
+<button class="w-8 h-8 rounded flex items-center justify-center text-on-surface hover:bg-surface-container" title="قائمة نقطية" type="button">
+<span class="material-symbols-outlined text-[18px]">format_list_bulleted</span>
+</button>
+<button class="w-8 h-8 rounded flex items-center justify-center text-on-surface hover:bg-surface-container" title="قائمة مرقمة" type="button">
+<span class="material-symbols-outlined text-[18px]">format_list_numbered_rtl</span>
+</button>
+<button class="w-8 h-8 rounded flex items-center justify-center text-on-surface hover:bg-surface-container" title="اقتباس قانوني" type="button">
+<span class="material-symbols-outlined text-[18px]">format_quote</span>
+</button>
+</div>
+<div class="h-5 w-px bg-outline-variant/40 mx-1"></div>
+<!-- Solstice Specific Modules (Callout Box, Tables, Links) -->
+<div class="flex items-center bg-surface-container-lowest rounded-lg p-0.5 shadow-sm">
+<button class="flex items-center gap-1 px-2.5 h-8 rounded text-secondary hover:bg-secondary-container transition-colors font-label-sm text-label-sm" title="صندوق تنبيه رسمي (Callout Alert)" type="button">
+<span class="material-symbols-outlined text-[18px]">announcement</span>
+<span>تنبيه نظامي</span>
+</button>
+<button class="w-8 h-8 rounded flex items-center justify-center text-on-surface hover:bg-surface-container" title="إدراج رابط" type="button">
+<span class="material-symbols-outlined text-[18px]">add_link</span>
+</button>
+<button class="w-8 h-8 rounded flex items-center justify-center text-on-surface hover:bg-surface-container" title="إدراج جدول" type="button">
+<span class="material-symbols-outlined text-[18px]">table_chart</span>
+</button>
+<button class="w-8 h-8 rounded flex items-center justify-center text-primary hover:bg-primary-fixed" title="إدراج وسم ختم قانوني" type="button">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</button>
+</div>
+<div class="mr-auto flex items-center gap-1">
+<button class="w-8 h-8 rounded flex items-center justify-center text-on-surface-variant hover:bg-surface-container" title="تراجع" type="button">
+<span class="material-symbols-outlined text-[18px]">undo</span>
+</button>
+<button class="w-8 h-8 rounded flex items-center justify-center text-on-surface-variant hover:bg-surface-container" title="إعادة" type="button">
+<span class="material-symbols-outlined text-[18px]">redo</span>
+</button>
+<button class="w-8 h-8 rounded flex items-center justify-center text-on-surface-variant hover:bg-surface-container" title="ملء الشاشة" type="button">
+<span class="material-symbols-outlined text-[18px]">fullscreen</span>
+</button>
+</div>
+</div>
+<!-- Editable Content Canvas Area -->
+<div class="p-space-xl flex flex-col gap-space-lg min-h-[520px] bg-surface-container-lowest">
+<!-- Document Title Input -->
+<div class="flex flex-col gap-1 pb-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant">عنوان السياسة الرئيسي (H1)</span>
+<input class="font-headline-lg text-headline-lg text-on-surface bg-transparent focus:outline-none border-b-2 border-transparent focus:border-primary transition-all py-1" type="text" value="سياسة الاسترجاع والاستبدال الموحدة لموسم صيف 2025"/>
+</div>
+<!-- Rich Text Canvas Sections -->
+<div class="flex flex-col gap-space-md text-on-surface leading-relaxed">
+<!-- Section 1 -->
+<div class="flex flex-col gap-2">
+<h2 class="font-headline-md text-headline-md text-primary flex items-center gap-2">
+<span>1. نافذة الاسترجاع المعتمدة (14 يوماً)</span>
+<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span>
+</h2>
+<p class="font-body-lg text-body-lg text-on-surface leading-loose">
+                وفقاً لأحكام قانون حماية المستهلك المصري رقم 181 لسنة 2018، يحق لعملاء وعميلات منصة Glow استرجاع أو استبدال المنتجات غير المستثناة خلال مدة <strong>14 يوماً</strong> من تاريخ الاستلام، شريطة أن تكون السلعة بحالتها الأصلية غير المستعملة، مع كافة الملصقات وبطاقتي الأمان غير منزوعتين، وداخل التغليف الفاخر الأصلي.
+              </p>
+</div>
+<!-- Callout Box Component: Legal Warning / CPA Compliance -->
+<div class="flex items-start gap-space-md p-space-md rounded-2xl bg-secondary-container/40 shadow-sm relative overflow-hidden">
+<div class="w-10 h-10 rounded-xl bg-secondary flex items-center justify-center flex-shrink-0 text-on-secondary shadow-md">
+<span class="material-symbols-outlined text-[24px]">policy</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-secondary-container">تنويه نظامي وإلزام حماية المستهلك (CPA Egypt)</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest text-secondary font-label-sm text-label-sm font-bold">معتمد رسمياً</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+                  تخضع جميع عمليات البيع للضمانات القانونية المنصوص عليها بلائحة جهاز حماية المستهلك. يُرجى الاحتفاظ بالرقم المرجعي للفاتورة الإلكترونية الصادرة عند إتمام الطلب لتسهيل تسليم المرتجع لمندوب الشحن السريع في منطقة الساحل الشمالي أو فروع الإسكندرية والقاهرة الكبرى.
+                </p>
+</div>
+</div>
+<!-- Section 2 -->
+<div class="flex flex-col gap-2 pt-space-xs">
+<h2 class="font-headline-md text-headline-md text-primary">
+                2. استثناءات فساتين السهرة ومستحضرات التجميل
+              </h2>
+<p class="font-body-lg text-body-lg text-on-surface leading-loose">
+                لأسباب تتعلق بالصحة والسلامة العامة وطبيعة المنتجات الحصرية:
+              </p>
+<ul class="list-disc list-inside space-y-2 pr-space-sm font-body-md text-body-md text-on-surface">
+<li><span class="font-semibold text-primary">مستحضرات العناية والتجميل والعطور:</span> لا تقبل الاسترجاع بمجرد فتح الغلاف الشفاف أو كسر ختم المصنع المصاحب للعبوة.</li>
+<li><span class="font-semibold text-primary">أزياء وفساتين الكبسولة الساحلية الخاصة:</span> نافذة الاسترجاع محددة بـ <strong>48 ساعة فقط</strong> من تاريخ الاستلام لضمان فحص الأقمشة الصيفية الحساسة.</li>
+<li><span class="font-semibold text-primary">ملابس البحر والمجوهرات المخصصة:</span> غير قابلة للاسترجاع إلا في حال ثبوت عيب مصنعي موثق لحظة الاستلام أمام مندوب التوصيل.</li>
+</ul>
+</div>
+<!-- Visual Content Embedded Sample Card -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md py-space-xs">
+<div class="flex flex-col gap-2 bg-surface-container-low p-space-md rounded-2xl">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">warehouse</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">3. فحص الجودة بمستودع الساحل</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  تخضع المنتجات المعادة لفحص دقيق تحت إشراف فريق مراقبة الجودة خلال 48 ساعة من وصولها إلى مستودع العلمين المركزي. في حال القبول، يتم تحويل المبلغ فوراً إلى بطاقة الدفع الأصلية أو المحفظة الإلكترونية.
+                </p>
+<div class="mt-2 flex items-center justify-between text-label-sm text-secondary font-bold">
+<span>مدة الفحص القياسية: 24 - 48 ساعة</span>
+<span class="material-symbols-outlined text-[16px]">speed</span>
+</div>
+</div>
+<div class="relative rounded-2xl overflow-hidden h-36">
+<img class="w-full h-full object-cover" data-alt="High quality close up of luxury packaged fashion garments with quality seal badges inside a modern sun-drenched inspection room with coastal architectural accents, warm terracotta tones, white boxes with coral ribbons." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIIwHxulk0kxaUBtX9O21Vo1mU_8qiu4e0Q_mRXueNAW3zVPn4Vau5DfzPm0VHR65VUFo9-GXSbQuMc1ywYYWnmKzwIGQzPrbuISqwCceA8LuU2FtX3kvvUpYg9d8kzwYw2AIlPbXLKjHWpgpMf4JkCsi1i8NqzdyCWjdycTCBGU6JF1aDRgTHFX-xzS6vZych24zD2rg_0AfntBIaGbQAwobX5O-PpvYH7aYUOYU"/>
+<div class="absolute inset-0 bg-primary/20 backdrop-blur-[2px] flex items-center justify-center p-space-sm text-center">
+<span class="text-on-primary font-headline-sm text-headline-sm drop-shadow-md">ضمان الجودة والسلامة الأصلية</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Editor Bottom Footer Stats & Quick Word Count -->
+<div class="px-space-lg py-3 bg-surface-container-low/60 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-space-md">
+<span>عدد الكلمات: <strong>418 كلمة</strong></span>
+<span>وقت القراءة المقدر: <strong>2.5 دقيقة</strong></span>
+<span>الامتثال القانوني: <strong>100% CPA</strong></span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>تنسيق مهيأ للهواتف المحمولة وتطبيق iOS/Android</span>
+</div>
+</div>
+</div>
+<!-- Collapsible SEO & Meta Configuration Panel -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_4px_18px_-2px_rgba(164,60,18,0.05)] flex flex-col gap-space-md">
+<div class="flex items-center justify-between cursor-pointer" id="seo-toggle-btn">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">travel_explore</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">إعدادات محركات البحث ووسائل التواصل (SEO &amp; Meta)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">تخصيص العرض في نتائج بحث Google وبطاقات المشاركة في Instagram وWhatsApp</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[24px]">tune</span>
+</div>
+<!-- SEO Inputs Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md pt-space-xs">
+<div class="flex flex-col gap-space-sm">
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface flex justify-between">
+<span>عنوان البحث (Meta Title)</span>
+<span class="text-on-surface-variant font-normal">58 / 60 حرف</span>
+</label>
+<input class="w-full bg-surface-container-low text-on-surface font-body-sm text-body-sm rounded-xl py-2 px-3 focus:outline-none focus:ring-1 focus:ring-primary" type="text" value="سياسة الاسترجاع والاستبدال المعتمدة | متجر Glow مصر"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface flex justify-between">
+<span>الوصف التعريفي (Meta Description)</span>
+<span class="text-on-surface-variant font-normal">142 / 160 حرف</span>
+</label>
+<textarea class="w-full bg-surface-container-low text-on-surface font-body-sm text-body-sm rounded-xl py-2 px-3 focus:outline-none focus:ring-1 focus:ring-primary leading-relaxed" rows="3">تعرفي على شروط الاسترجاع والاستبدال لطلبات الأزياء والجمال مع Glow. نافذة استرجاع 14 يوماً مع شحن سريع من الساحل والإسكندرية.</textarea>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface">الرابط القانوني الموحد (Canonical URL)</label>
+<input class="w-full bg-surface-container-low/70 text-on-surface-variant font-body-sm text-body-sm rounded-xl py-2 px-3 focus:outline-none ltr text-left" dir="ltr" readonly="" type="text" value="https://glow.eg/pages/returns-policy"/>
+</div>
+</div>
+<!-- Social Share OpenGraph Live Simulation -->
+<div class="flex flex-col gap-2">
+<span class="font-label-md text-label-md text-on-surface">معاينة بطاقة المشاركة (Social Card Preview)</span>
+<div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm flex flex-col">
+<div class="relative w-full h-28 bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Branded promotional card banner for Glow Egyptian Mediterranean fashion brand featuring coral tones and clean typography with seaside lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYmYckRdKZahwkT7NBAp6rxhGIGBelcTrVqAFrVzmbzLhumcMyh14Vl8QYArsaQqzfXUqzIbKqhOe-qDqR6ZBIA1AaEqJ2UziDROfpqR9c60TyIjwY9wBiM8xneHrTWGi-0VuX6YZdI54SIMagLRkqvc6fWEsh2ezS7Kxxd9F3q_VJubVRGlpjoqsc1ggUXWH62HFSvW6EmRILIb7lOwXlY1dUP07b92Or4AFTbus"/>
+<div class="absolute top-2 right-2 px-2 py-0.5 rounded bg-surface/90 backdrop-blur-md text-primary font-label-sm text-label-sm font-bold">
+                  GLOW.EG
+                </div>
+</div>
+<div class="p-3 flex flex-col gap-1">
+<span class="font-label-lg text-label-lg text-on-surface font-bold truncate">سياسة الاسترجاع والاستبدال المعتمدة | متجر Glow مصر</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                  تعرفي على شروط الاسترجاع والاستبدال لطلبات الأزياء والجمال مع Glow. نافذة استرجاع 14 يوماً مع شحن سريع من الساحل.
+                </p>
+<span class="font-label-sm text-label-sm text-secondary font-semibold mt-1">glow.eg/pages/returns-policy</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Version History Modal / Side Accordion Drawer (Toggled by user action) -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center p-space-md bg-inverse-surface/40 backdrop-blur-sm" id="version-history-panel">
+<div class="bg-surface rounded-3xl max-w-2xl w-full p-space-lg shadow-[0_16px_36px_-6px_rgba(42,23,4,0.16)] flex flex-col gap-space-md animate-in fade-in zoom-in-95 duration-200">
+<!-- Drawer Header -->
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">history</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-md text-headline-md text-on-surface">سجل الإصدارات المؤرشفة (Version History)</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant">مراجعة التعديلات والمقارنة أو استعادة النسخ السابقة</span>
+</div>
+</div>
+<button class="w-9 h-9 rounded-full bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-on-surface transition-colors" id="close-history-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Versions List -->
+<div class="flex flex-col gap-space-sm max-h-96 overflow-y-auto pr-1">
+<!-- Current Version v2.4 -->
+<div class="p-space-md rounded-2xl bg-surface-container-high/60 flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-space-sm">
+<span class="w-3 h-3 rounded-full bg-secondary mt-1.5 flex-shrink-0"></span>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">v2.4 (النسخة المنشورة الحالية)</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold">مفعل</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">18 يوليو 2025، 02:40 م • تم التحرير بواسطة أحمد كمال</span>
+<p class="font-body-sm text-body-sm text-on-surface mt-1">تحديث بنود تسليم طلبات الساحل الشمالي والعلمين الجديدة وإضافة إشعار حماية المستهلك.</p>
+</div>
+</div>
+<span class="text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap bg-surface-container px-2.5 py-1 rounded-full">النسخة الحالية</span>
+</div>
+<!-- Older Version v2.3 -->
+<div class="p-space-md rounded-2xl bg-surface-container-low hover:bg-surface-container flex items-start justify-between gap-space-md transition-colors">
+<div class="flex items-start gap-space-sm">
+<span class="w-3 h-3 rounded-full bg-outline-variant mt-1.5 flex-shrink-0"></span>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">v2.3</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">10 يونيو 2025</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">بواسطة ندى الشريف (المستشار القانوني)</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">إضافة قيود فساتين السهرة واستثناءات أدوات التجميل غير المغلفة.</p>
+</div>
+</div>
+<div class="flex items-center gap-1.5 flex-shrink-0">
+<button class="px-space-sm py-1 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">difference</span>
+<span>مقارنة الفروق</span>
+</button>
+<button class="px-space-sm py-1 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-sm text-label-sm transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">restore</span>
+<span>استعادة النسخة</span>
+</button>
+</div>
+</div>
+<!-- Older Version v2.0 -->
+<div class="p-space-md rounded-2xl bg-surface-container-low hover:bg-surface-container flex items-start justify-between gap-space-md transition-colors">
+<div class="flex items-start gap-space-sm">
+<span class="w-3 h-3 rounded-full bg-outline-variant mt-1.5 flex-shrink-0"></span>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">v2.0</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">1 مايو 2025</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">بواسطة إدارة المنصة المركزية</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">النسخة التأسيسية المعتمدة قانونياً لافتتاح منصة Glow في مصر.</p>
+</div>
+</div>
+<div class="flex items-center gap-1.5 flex-shrink-0">
+<button class="px-space-sm py-1 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">difference</span>
+<span>مقارنة الفروق</span>
+</button>
+<button class="px-space-sm py-1 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-sm text-label-sm transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">restore</span>
+<span>استعادة النسخة</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Footer Action -->
+<div class="pt-space-xs flex justify-end gap-space-sm">
+<button class="px-space-lg py-space-xs rounded-full bg-surface-container text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-colors" id="close-history-bottom-btn" type="button">
+          إغلاق
+        </button>
+</div>
+</div>
+</div>
+<!-- Interactive JavaScript for Version Drawer & Micro-interactions -->
+<script>
+    (function initStaticEditor() {
+      const toggleBtn = document.getElementById('toggle-history-btn');
+      const closeBtn = document.getElementById('close-history-btn');
+      const closeBottomBtn = document.getElementById('close-history-bottom-btn');
+      const historyPanel = document.getElementById('version-history-panel');
+
+      function openHistory() {
+        if (historyPanel) historyPanel.classList.remove('hidden');
+      }
+
+      function closeHistory() {
+        if (historyPanel) historyPanel.classList.add('hidden');
+      }
+
+      if (toggleBtn) toggleBtn.addEventListener('click', openHistory);
+      if (closeBtn) closeBtn.addEventListener('click', closeHistory);
+      if (closeBottomBtn) closeBottomBtn.addEventListener('click', closeHistory);
+
+      // Close when clicking backdrop
+      if (historyPanel) {
+        historyPanel.addEventListener('click', (e) => {
+          if (e.target === historyPanel) closeHistory();
+        });
+      }
+    })();
+  </script>
+</div></main></div></body></html>

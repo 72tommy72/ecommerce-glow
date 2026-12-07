@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><title>Glow Seller App</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#fff8f6;direction:rtl;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-secondary-fixed": "#00201d", "tertiary-fixed": "#ffe16e", "background": "#fff8f6", "on-error-container": "#93000a", "surface-container-low": "#fff1ec", "error": "#ba1a1a", "on-primary-fixed-variant": "#822800", "surface-dim": "#f2d3ca", "inverse-primary": "#ffb59c", "surface-variant": "#fbdcd2", "tertiary-fixed-dim": "#e9c400", "primary-fixed-dim": "#ffb59c", "on-primary": "#ffffff", "surface-container": "#ffe9e3", "surface-tint": "#a43c12", "tertiary-container": "#c1a200", "on-secondary-fixed-variant": "#00504a", "outline": "#8b7169", "inverse-surface": "#3f2c26", "on-surface": "#281812", "surface-container-highest": "#fbdcd2", "on-surface-variant": "#57423b", "on-tertiary-fixed": "#221b00", "secondary-container": "#9deee4", "inverse-on-surface": "#ffede8", "error-container": "#ffdad6", "on-primary-container": "#6c2000", "secondary-fixed": "#a0f1e7", "surface-container-lowest": "#ffffff", "surface-bright": "#fff8f6", "surface-container-high": "#ffe2d9", "on-secondary-container": "#0c6f66", "on-error": "#ffffff", "outline-variant": "#dec0b6", "on-tertiary-container": "#463900", "primary-container": "#ff7f50", "on-primary-fixed": "#380c00", "secondary-fixed-dim": "#84d5cb", "surface": "#fff8f6", "primary": "#a43c12", "tertiary": "#705d00", "on-secondary": "#ffffff", "on-tertiary": "#ffffff", "primary-fixed": "#ffdbcf", "on-tertiary-fixed-variant": "#544600", "on-background": "#281812", "secondary": "#016a62" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "gutter": "1rem", "margin-mobile": "1rem", "space-xl": "2rem", "space-lg": "1.5rem", "margin": "1.5rem", "space-md": "1rem", "gutter-mobile": "0.75rem", "space-sm": "0.5rem", "space-xs": "0.25rem" }, fontFamily: { "label-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"] }, fontSize: { "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "display-lg": ["34px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "30px", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-lg": ["26px", { "lineHeight": "38px", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_4px_20px_-2px_rgba(164,60,18,0.06)]"><div class="h-16 px-margin-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container"><span class="material-symbols-outlined text-[20px]">storefront</span></div><div class="flex flex-col text-right"><div class="flex items-center gap-1"><span class="font-label-sm text-label-sm text-secondary font-bold">متجر جلو</span><span class="w-1.5 h-1.5 rounded-full bg-secondary inline-block"></span></div><h1 class="font-headline-sm text-headline-sm text-on-surface leading-tight">Seller Dashboard</h1></div></div><div class="flex items-center gap-space-xs"><button aria-label="التنبيهات" class="relative w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-primary-container ring-2 ring-surface"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 w-full pt-16 pb-24 bg-surface"><div class="flex flex-col w-full px-margin-mobile pb-space-lg gap-space-lg">
+<!-- Header Action & Overview Greeting Banner -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-high p-space-md shadow-[0_4px_20px_-2px_rgba(164,60,18,0.06)] flex items-center justify-between">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[18px]">insights</span>
+<span class="font-label-md text-label-md">أداء موسم الصيف</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface">نبض المبيعات المباشر</p>
+</div>
+<button class="flex items-center gap-1.5 py-2 px-3.5 rounded-full bg-surface-container-lowest text-primary shadow-[0_2px_8px_-1px_rgba(164,60,18,0.08)] active:scale-95 transition-all text-label-md font-label-md hover:bg-surface-container" id="quickExportBtn">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+<span>تصدير Excel/PDF</span>
+</button>
+</div>
+<!-- 1. Time Range Selector Chips (Scrollable RTL) -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5 -mx-margin-mobile px-margin-mobile">
+<button class="time-chip whitespace-nowrap px-4 py-2 rounded-full font-label-md text-label-md transition-all bg-surface-container-low text-on-surface-variant hover:text-on-surface" data-range="today">
+      اليوم
+    </button>
+<button class="time-chip whitespace-nowrap px-4.5 py-2 rounded-full font-label-md text-label-md transition-all bg-primary-container text-on-primary shadow-[0_4px_12px_rgba(255,127,80,0.35)] ring-2 ring-primary-container/20" data-range="7d">
+      آخر 7 أيام
+    </button>
+<button class="time-chip whitespace-nowrap px-4 py-2 rounded-full font-label-md text-label-md transition-all bg-surface-container-low text-on-surface-variant hover:text-on-surface" data-range="30d">
+      آخر 30 يوم
+    </button>
+<button class="time-chip whitespace-nowrap px-4 py-2 rounded-full font-label-md text-label-md transition-all bg-surface-container-low text-on-surface-variant hover:text-on-surface flex items-center gap-1" data-range="summer">
+<span class="material-symbols-outlined text-[16px] text-tertiary">wb_sunny</span>
+<span>موسم الصيف 2025</span>
+</button>
+</div>
+<!-- 2. KPI Metric Cards (2x2 Grid) -->
+<div class="grid grid-cols-2 gap-gutter-mobile">
+<!-- Card 1: GMV -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] flex flex-col justify-between relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-16 h-16 bg-primary-container/5 rounded-bl-full pointer-events-none"></div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">إجمالي المبيعات (GMV)</span>
+<div class="w-7 h-7 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[16px]">payments</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-1 text-on-surface">
+<span class="font-headline-md text-headline-md font-bold tracking-tight">184,500</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">ج.م</span>
+</div>
+<div class="mt-2 flex items-center gap-1 text-secondary bg-secondary-container/30 px-2 py-0.5 rounded-full w-fit">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+<span class="font-label-sm text-label-sm font-bold">+24%</span>
+<span class="text-[10px] text-on-secondary-container">مقارنة بالأسبوع</span>
+</div>
+</div>
+</div>
+<!-- Card 2: Orders Count -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] flex flex-col justify-between relative overflow-hidden">
+<div class="absolute top-0 right-0 w-16 h-16 bg-secondary-container/15 rounded-bl-full pointer-events-none"></div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">عدد الطلبات</span>
+<div class="w-7 h-7 rounded-full bg-secondary-container/40 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[16px]">local_mall</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-1 text-on-surface">
+<span class="font-headline-md text-headline-md font-bold tracking-tight">112</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">طلب</span>
+</div>
+<div class="mt-2 flex items-center gap-1 text-secondary bg-secondary-container/30 px-2 py-0.5 rounded-full w-fit">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+<span class="font-label-sm text-label-sm font-bold">+14%</span>
+<span class="text-[10px] text-on-secondary-container">إقبال ممتاز</span>
+</div>
+</div>
+</div>
+<!-- Card 3: AOV -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">متوسط السلة (AOV)</span>
+<div class="w-7 h-7 rounded-full bg-surface-container-low flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[16px]">receipt_long</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-1 text-on-surface">
+<span class="font-headline-md text-headline-md font-bold tracking-tight">1,647</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">ج.م</span>
+</div>
+<div class="mt-2 flex items-center gap-1 text-tertiary bg-tertiary-fixed/30 px-2 py-0.5 rounded-full w-fit">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+<span class="font-label-sm text-label-sm font-bold">+8%</span>
+<span class="text-[10px] text-on-surface-variant">نمو السلة</span>
+</div>
+</div>
+</div>
+<!-- Card 4: Return Rate -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">معدل المرتجعات</span>
+<div class="w-7 h-7 rounded-full bg-secondary-container/40 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[16px]">assignment_return</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-1 text-on-surface">
+<span class="font-headline-md text-headline-md font-bold tracking-tight">2.1%</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">آمن جداً</span>
+</div>
+<div class="mt-2 flex items-center gap-1 text-secondary bg-secondary-container/30 px-2 py-0.5 rounded-full w-fit">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+<span class="font-label-sm text-label-sm font-bold">أفضل بنسبة 90%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- 3. Revenue Visual Trend Chart -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_20px_-2px_rgba(164,60,18,0.05)] flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">حركة الإيرادات الأسبوعية</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">ذروة التسوق خلال عطلة نهاية الأسبوع بالساحل</span>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-bold">
+        أسبوع نشط
+      </span>
+</div>
+<!-- Stylized Chart Area with Tooltip -->
+<div class="relative w-full pt-6 pb-2">
+<!-- Interactive Tooltip on Friday Peak -->
+<div class="absolute top-1 left-[24%] -translate-x-1/2 z-10 flex flex-col items-center pointer-events-none animate-bounce">
+<div class="bg-inverse-surface text-inverse-on-surface px-2.5 py-1 rounded-lg text-center shadow-md">
+<span class="block font-label-sm text-label-sm text-secondary-fixed">الجمعة</span>
+<span class="font-label-lg text-label-lg font-bold">42,800 ج.م</span>
+</div>
+<div class="w-2 h-2 bg-inverse-surface rotate-45 -mt-1"></div>
+</div>
+<!-- SVG Chart -->
+<svg class="w-full h-44 overflow-visible" preserveaspectratio="none" viewbox="0 0 350 160">
+<defs>
+<lineargradient id="coralGlowArea" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#FF7F50" stop-opacity="0.35"></stop>
+<stop offset="70%" stop-color="#FF7F50" stop-opacity="0.05"></stop>
+<stop offset="100%" stop-color="#FF7F50" stop-opacity="0"></stop>
+</lineargradient>
+<lineargradient id="lineGlow" x1="0" x2="1" y1="0" y2="0">
+<stop offset="0%" stop-color="#FF7F50"></stop>
+<stop offset="75%" stop-color="#A43C12"></stop>
+<stop offset="100%" stop-color="#016A62"></stop>
+</lineargradient>
+</defs>
+<!-- Subtle horizontal grid lines -->
+<line stroke="#FFE9E3" stroke-dasharray="4 4" stroke-width="1" x1="10" x2="340" y1="30" y2="30"></line>
+<line stroke="#FFE9E3" stroke-dasharray="4 4" stroke-width="1" x1="10" x2="340" y1="75" y2="75"></line>
+<line stroke="#FFE9E3" stroke-dasharray="4 4" stroke-width="1" x1="10" x2="340" y1="120" y2="120"></line>
+<!-- Area Fill: Saturday (Right RTL x=330) -> Friday (x=80) -> Sun (Left x=20) -->
+<path d="M 330 115 
+                 C 290 100, 260 110, 230 85 
+                 C 200 60, 170 70, 140 45 
+                 C 110 20, 95 22, 80 20 
+                 C 55 18, 35 70, 20 95 
+                 L 20 150 L 330 150 Z" fill="url(#coralGlowArea)"></path>
+<!-- Spline Line -->
+<path d="M 330 115 
+                 C 290 100, 260 110, 230 85 
+                 C 200 60, 170 70, 140 45 
+                 C 110 20, 95 22, 80 20 
+                 C 55 18, 35 70, 20 95" fill="none" stroke="url(#lineGlow)" stroke-linecap="round" stroke-width="3"></path>
+<!-- Peak Indicator Line (Friday) -->
+<line opacity="0.6" stroke="#016A62" stroke-dasharray="2 3" stroke-width="1.5" x1="80" x2="80" y1="20" y2="148"></line>
+<!-- Turquoise Dots on Data Points -->
+<circle cx="330" cy="115" fill="#FFF8F6" r="3.5" stroke="#FF7F50" stroke-width="2"></circle>
+<circle cx="230" cy="85" fill="#FFF8F6" r="3.5" stroke="#016A62" stroke-width="2"></circle>
+<circle cx="140" cy="45" fill="#FFF8F6" r="4" stroke="#FF7F50" stroke-width="2"></circle>
+<!-- Friday Peak Dot -->
+<circle cx="80" cy="20" fill="#016A62" r="6"></circle>
+<circle class="animate-ping" cx="80" cy="20" fill="#016A62" opacity="0.2" r="10"></circle>
+<circle cx="80" cy="20" fill="#FFFFFF" r="3"></circle>
+<!-- End dot -->
+<circle cx="20" cy="95" fill="#FFF8F6" r="3.5" stroke="#016A62" stroke-width="2"></circle>
+</svg>
+<!-- Days Axis (RTL: السبت to الجمعة) -->
+<div class="flex justify-between items-center px-1 text-on-surface-variant font-label-sm text-label-sm mt-2">
+<span class="text-secondary font-bold">الجمعة</span>
+<span>الخميس</span>
+<span>الأربعاء</span>
+<span>الثلاثاء</span>
+<span>الإثنين</span>
+<span>الأحد</span>
+<span>السبت</span>
+</div>
+</div>
+<!-- Micro Highlight insight -->
+<div class="bg-surface-container-low rounded-lg p-2.5 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">beach_access</span>
+<p class="font-body-sm text-body-sm text-on-surface">
+<strong class="text-primary font-bold">64% من المبيعات</strong> سُجلت بين الخميس والسبت تزامناً مع عطلات الساحل الشمالي.
+      </p>
+</div>
+</div>
+<!-- 4. Top Selling Products (Horizontal Bars) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_20px_-2px_rgba(164,60,18,0.05)] flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">المنتجات الأكثر طلباً</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">حسب العائد الإجمالي وعدد القطع</span>
+</div>
+<button class="text-primary font-label-md text-label-md flex items-center gap-0.5 hover:underline">
+<span>عرض الكل</span>
+<span class="material-symbols-outlined text-[16px]">chevron_left</span>
+</button>
+</div>
+<!-- Product 1 -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 min-w-0">
+<div class="w-10 h-10 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Embroidered Mediterranean linen luxury summer dress in vibrant terracotta and white tones for coastal resort lifestyle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfLydDrFeyV78o1FDpakhxLBp1QceYj5iKz9IkOHAN28GPDnmGoyuYCSaesx0gP4Uw0AMovW3LA81p0r4giUzM7OdXrgbbrgZIH63fRNIWYkjZcuEto2WOyoxfDymNSRZXij5AFaAvYamrm7bYaGoPTe-xpqShIxckguGogNDtRSqYnLaKaxSk3TtxjPrR_iIKcqnfPjAhbhB4XmE_9U4_eRKV2RGkbjU0Rq_tdkU"/>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface truncate">فستان ريفييرا مطرز</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">48 قطعة مباعة</span>
+</div>
+</div>
+<div class="text-left flex flex-col items-end">
+<span class="font-label-lg text-label-lg font-bold text-primary">88,400 ج.م</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">الأول صيفياً</span>
+</div>
+</div>
+<!-- Progress Bar (Coral) -->
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 86%;"></div>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 min-w-0">
+<div class="w-10 h-10 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Chic wide leg off-white linen pants high-waisted tailored for women warm sunlight Mediterranean backdrop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxaaS8RK902lTtIFZMgdfpqR_wJbaTF0PGgL3nLItSgYzHdFEwCbIvsgRX9qtOkLY4rhw6r_TujHs-L28xPoB4190850Ux9HlOJNZYxRF5g6s2ffPUwLUiVzUio6hA5ZnDmPrpd5lI7os8Lg5E8Ewx4sBvS4Nh8Xi3ubOHrqcluQfEG576NK0MnnAQpNUD0MgEYVWEsg5QoIYEgacWMMWsgPP9QvU4edgpY_cUbLI"/>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface truncate">بنطال كتان واسع أوف وايت</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">28 قطعة مباعة</span>
+</div>
+</div>
+<div class="text-left flex flex-col items-end">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">42,100 ج.م</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">24% مساهمة</span>
+</div>
+</div>
+<!-- Progress Bar (Turquoise) -->
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 52%;"></div>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 min-w-0">
+<div class="w-10 h-10 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Handcrafted crochet beach shawl in light golden sand tone draped over summer beachwear sun-kissed look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxhmeGhqKKX9OiaK-2pgAS02LnkiEol8VW8XVKVtxzR-Jx9IJ1PhizW_cXVuaqWRZGsYIJEtHZME-t9aOg97_xpzxjbxv08uf4TbVo420hsdxvh6cXbCKTxKMFZXu-aHs_dRiCbrd3_qjvCWHGKEl4hn3B9FDjl_ii218aVIVgs7E-dxR6dM2h55Y4HtgyOiVAhaXSbAavXb-SjZSkXX35cPRisrMLDIljZVqZm2E"/>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface truncate">شال كروشيه شاطئي</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">35 قطعة مباعة</span>
+</div>
+</div>
+<div class="text-left flex flex-col items-end">
+<span class="font-label-lg text-label-lg font-bold text-on-surface">28,000 ج.م</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">16% مساهمة</span>
+</div>
+</div>
+<!-- Progress Bar (Sunny Yellow/Tertiary) -->
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-tertiary-fixed-dim rounded-full" style="width: 38%;"></div>
+</div>
+</div>
+</div>
+<!-- 5. Conversion Funnel (مسار تحويل المتسوقات) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_20px_-2px_rgba(164,60,18,0.05)] flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">مسار تحويل المتسوقات</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">مراحل تفاعل الزائرات حتى الشراء الفعلي</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-secondary-container/40 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">filter_alt</span>
+</div>
+</div>
+<div class="flex flex-col gap-2 mt-1">
+<!-- Step 1: Impressions -->
+<div class="bg-surface-container-low rounded-lg p-3 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">زيارات المتجر والمشاهدات</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">14,200 زائرة مهتمة</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container font-label-md text-label-md font-bold text-on-surface">100%</span>
+</div>
+</div>
+<!-- Connector arrow -->
+<div class="flex justify-center -my-1 text-outline-variant">
+<span class="material-symbols-outlined text-[16px]">south</span>
+</div>
+<!-- Step 2: Add to Cart -->
+<div class="bg-surface-container-low rounded-lg p-3 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">إضافة إلى السلة</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">2,130 عميلة اختارت منتجات</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed font-label-md text-label-md font-bold text-on-primary-fixed-variant">15%</span>
+</div>
+</div>
+<!-- Connector arrow -->
+<div class="flex justify-center -my-1 text-outline-variant">
+<span class="material-symbols-outlined text-[16px]">south</span>
+</div>
+<!-- Step 3: Orders Completed -->
+<div class="bg-secondary-container/20 rounded-lg p-3 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">إتمام الدفع وتأكيد الطلب</span>
+<span class="font-body-sm text-body-sm text-secondary font-semibold">112 طلب ناجح مسدد</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary text-on-secondary font-label-md text-label-md font-bold">5.2%</span>
+<span class="font-label-sm text-label-sm text-secondary mt-0.5 font-bold">معدل تحويل قياسي</span>
+</div>
+</div>
+</div>
+</div>
+<!-- 6. Customer Breakdown (عميلات جديدات مقابل عائدات) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_20px_-2px_rgba(164,60,18,0.05)] flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">طبيعة العميلات</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">مقارنة عميلات الساحل الجدد بالولاء المكرر</span>
+</div>
+<span class="material-symbols-outlined text-primary text-[22px]">diversity_1</span>
+</div>
+<!-- Dual Segment Progress Bar -->
+<div class="w-full h-3 rounded-full bg-surface-container overflow-hidden flex">
+<!-- 68% Coral: New Customers -->
+<div class="h-full bg-primary-container" style="width: 68%;"></div>
+<!-- 32% Turquoise: Returning Customers -->
+<div class="h-full bg-secondary" style="width: 32%;"></div>
+</div>
+<!-- Legend & Stats -->
+<div class="grid grid-cols-2 gap-2 mt-1">
+<!-- New Customers -->
+<div class="bg-surface-container-low p-2.5 rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-primary-container"></span>
+<span class="font-label-md text-label-md text-on-surface">عميلات جديدات</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">68%</span>
+</div>
+<!-- Returning Customers -->
+<div class="bg-surface-container-low p-2.5 rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-secondary"></span>
+<span class="font-label-md text-label-md text-on-surface">عميلات مكررات</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-secondary">32%</span>
+</div>
+</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">auto_awesome</span>
+<span>مؤشر ممتاز لنمو انتشار العلامة وتوسع قاعدة عميلات المصايف.</span>
+</div>
+</div>
+<!-- 7. Primary Full-width Export Button -->
+<div class="pt-2">
+<button class="w-full py-3.5 px-4 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-[0_8px_24px_-4px_rgba(255,127,80,0.35)] active:scale-[0.98] transition-transform" id="fullExportBtn">
+<span class="material-symbols-outlined text-[20px]">download</span>
+<span>تصدير التقرير المحاسبي والبيعي المفصل (PDF)</span>
+</button>
+</div>
+</div>
+<script>
+  // Simple interactive chips selection
+  const chips = document.querySelectorAll('.time-chip');
+  chips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      chips.forEach(c => {
+        c.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-[0_4px_12px_rgba(255,127,80,0.35)]', 'ring-2', 'ring-primary-container/20');
+        c.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+      });
+      chip.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+      chip.classList.add('bg-primary-container', 'text-on-primary', 'shadow-[0_4px_12px_rgba(255,127,80,0.35)]', 'ring-2', 'ring-primary-container/20');
+    });
+  });
+
+  // Export button micro-interaction feedback
+  const exportBtn = document.getElementById('fullExportBtn');
+  if (exportBtn) {
+    exportBtn.addEventListener('click', () => {
+      const originalText = exportBtn.innerHTML;
+      exportBtn.innerHTML = `
+        <span class="material-symbols-outlined text-[20px] animate-spin">sync</span>
+        <span>جارٍ تجهيز ملف PDF...</span>
+      `;
+      exportBtn.classList.add('opacity-90');
+      setTimeout(() => {
+        exportBtn.innerHTML = `
+          <span class="material-symbols-outlined text-[20px]">check</span>
+          <span>تم تنزيل التقرير بنجاح!</span>
+        `;
+        setTimeout(() => {
+          exportBtn.innerHTML = originalText;
+          exportBtn.classList.remove('opacity-90');
+        }, 2200);
+      }, 1200);
+    });
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-4px_24px_-4px_rgba(164,60,18,0.08)]" data-active-classes="text-primary-container font-semibold"><div class="h-16 px-space-xs flex items-center justify-around"><a aria-current="page" class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 transition-colors text-primary-container font-semibold" data-path="seller-dashboard" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-label-sm">الرئيسية</span></a><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="products-catalog" href="#"><span class="material-symbols-outlined text-[24px]">inventory_2</span><span class="font-label-sm text-label-sm">المنتجات</span></a><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="orders-management" href="#"><span class="material-symbols-outlined text-[24px]">shopping_bag</span><span class="font-label-sm text-label-sm">الطلبات</span></a><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="earnings-wallet" href="#"><span class="material-symbols-outlined text-[24px]">account_balance_wallet</span><span class="font-label-sm text-label-sm">الأرباح</span></a><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="seller-more-menu" href="#"><span class="material-symbols-outlined text-[24px]">more_horiz</span><span class="font-label-sm text-label-sm">المزيد</span></a></div></nav></body></html>

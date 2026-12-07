@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary-fixed": "#ffe16e", "surface-tint": "#a43c12", "surface-dim": "#f2d3ca", "secondary-fixed-dim": "#84d5cb", "primary-container": "#ff7f50", "secondary-container": "#9deee4", "on-secondary": "#ffffff", "primary": "#a43c12", "on-secondary-container": "#0c6f66", "surface-container-high": "#ffe2d9", "inverse-primary": "#ffb59c", "on-surface-variant": "#57423b", "surface-container-highest": "#fbdcd2", "on-surface": "#281812", "on-primary-container": "#6c2000", "error-container": "#ffdad6", "outline-variant": "#dec0b6", "primary-fixed-dim": "#ffb59c", "on-error-container": "#93000a", "outline": "#8b7169", "on-secondary-fixed": "#00201d", "surface-bright": "#fff8f6", "inverse-surface": "#3f2c26", "on-tertiary-fixed-variant": "#544600", "inverse-on-surface": "#ffede8", "secondary-fixed": "#a0f1e7", "surface-container-lowest": "#ffffff", "surface-container-low": "#fff1ec", "on-tertiary-fixed": "#221b00", "surface-container": "#ffe9e3", "tertiary": "#705d00", "on-tertiary-container": "#463900", "on-primary-fixed": "#380c00", "error": "#ba1a1a", "on-primary": "#ffffff", "surface-variant": "#fbdcd2", "on-error": "#ffffff", "on-tertiary": "#ffffff", "on-background": "#281812", "surface": "#fff8f6", "background": "#fff8f6", "secondary": "#016a62", "on-primary-fixed-variant": "#822800", "tertiary-container": "#c1a200", "primary-fixed": "#ffdbcf", "tertiary-fixed-dim": "#e9c400", "on-secondary-fixed-variant": "#00504a" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "gutter-mobile": "0.75rem", "space-sm": "0.5rem", "space-xl": "2rem", "space-md": "1rem", "space-lg": "1.5rem", "gutter": "1rem", "margin": "1.5rem", "margin-mobile": "1rem" }, "fontFamily": { "headline-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"] }, "fontSize": { "headline-md": ["20px", { "lineHeight": "30px", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "700" }], "headline-lg": ["26px", { "lineHeight": "38px", "fontWeight": "700" }], "display-lg": ["34px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }] } } } }</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed right-0 top-0 h-full w-72 bg-surface-container-low shadow-[0_8px_24px_-4px_rgba(164,60,18,0.08)] z-50 flex flex-col justify-between overflow-y-auto"><div class="flex flex-col p-space-md"><div class="flex items-center gap-space-sm px-space-sm py-space-md mb-space-sm"><div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center shadow-[0_4px_16px_-2px_rgba(164,60,18,0.35)]"><span class="material-symbols-outlined text-on-primary text-[22px]">spa</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-wide">ADMIN GLOW</span><span class="font-label-sm text-label-sm text-on-surface-variant">إدارة المنصة الموحدة</span></div></div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-headline-sm rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.15)]"><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="control-center" href="#">لوحة التحكم المركزية</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="orders-operations" href="#">الطلبات والعمليات</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="returns-exchanges" href="#">المرتجعات والاستبدال</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="products-catalog" href="#">المنتجات والكتالوج</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="vendors-stores" href="#">البائعين والمتاجر</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="customers-shoppers" href="#">العميلات والمتسوقين</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="moderation-reported-content" href="#">رقابة التقييمات والمحتوى المُبلّغ عنه</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="payments-finance" href="#">المدفوعات والمالية</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="content-marketing" href="#">المحتوى والتسويق</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="roles-permissions" href="#">الصلاحيات والمشرفين</a><div class="my-space-xs pt-space-xs border-t border-outline-variant/30"><span class="px-space-md font-label-sm text-label-sm text-outline uppercase tracking-wider block mb-space-xs">الإعدادات المتقدمة</span></div><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="shipping-carriers-zones" href="#">شركات الشحن ومناطق التوصيل</a><a aria-current="page" class="flex items-center px-space-md py-space-sm transition-all bg-primary-container text-on-primary-container font-headline-sm rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.15)]" data-path="tax-currency-settings" href="#">إعدادات الضرائب والعملة</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="audit-logs" href="#">سجل التدقيق والرقابة</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="integrations-system-health" href="#">الربط البرمجي وصحة النظام</a><a class="flex items-center px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-md text-body-md" data-path="system-settings" href="#">الإعدادات العامة</a></nav></div><div class="p-space-md m-space-sm rounded-xl bg-surface-container flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-on-surface-variant">حالة النظام: مستقرة</span></div><span class="material-symbols-outlined text-[16px] text-secondary">shield</span></div></aside><div class="pr-72 min-h-screen"><header class="fixed top-0 left-0 right-72 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(164,60,18,0.04)] z-40 flex items-center justify-between px-space-xl"><div class="flex items-center gap-space-md w-96"><div class="relative w-full flex items-center"><span class="material-symbols-outlined absolute right-3 text-on-surface-variant text-[20px]">search</span><input class="w-full bg-surface-container-low text-on-surface placeholder:text-on-surface-variant font-body-sm text-body-sm rounded-full py-space-xs pr-10 pl-12 focus:outline-none focus:ring-1 focus:ring-primary" placeholder="بحث شامل في النظام..." type="text"/><kbd class="absolute left-3 px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface-variant shadow-sm">⌘K</kbd></div><span class="px-space-sm py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm whitespace-nowrap">صيف 2025</span></div><div class="flex items-center gap-space-md"><button class="flex items-center gap-space-xs bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-lg text-label-lg px-space-md py-space-xs rounded-full shadow-[0_4px_16px_-2px_rgba(164,60,18,0.12)] transition-all" type="button"><span class="material-symbols-outlined text-[18px]">add</span><span>إجراء جديد</span></button><div class="relative flex items-center justify-center"><button class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-on-surface-variant text-[20px]">notifications</span></button><span class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-error text-on-error font-label-sm text-label-sm flex items-center justify-center font-bold">3</span></div><div class="flex items-center gap-space-sm pr-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="flex flex-col text-right"><span class="font-label-lg text-label-lg text-on-surface leading-tight">م. أحمد كمال</span><span class="font-label-sm text-label-sm text-primary">مدير العمليات والنظام SUPER</span></div></div></div></header><main class="w-full pt-16 px-space-xl pb-space-xl bg-surface"><div class="flex flex-col w-full">
+<!-- Top Breadcrumb & Status Indicator -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm mb-space-md">
+<div class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant">
+<span class="hover:text-primary transition-colors cursor-pointer">الإدارة المركزية</span>
+<span class="material-symbols-outlined text-[16px] text-outline rotate-180">arrow_back_ios</span>
+<span class="hover:text-primary transition-colors cursor-pointer">الإعدادات المتقدمة</span>
+<span class="material-symbols-outlined text-[16px] text-outline rotate-180">arrow_back_ios</span>
+<span class="text-primary font-bold">الضرائب والعملة والفوترة</span>
+</div>
+<!-- ETA Live Connection Pill -->
+<div class="flex items-center gap-space-sm px-space-md py-1.5 rounded-full bg-secondary-container/60 shadow-[0_4px_16px_-2px_rgba(1,106,98,0.08)]">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary"></span>
+</span>
+<span class="font-label-md text-label-md text-on-secondary-container">متصل بمنظومة الفاتورة الإلكترونية المصرية ETA v1.0 Live</span>
+<span class="material-symbols-outlined text-[18px] text-on-secondary-container">verified_user</span>
+</div>
+</div>
+<!-- Header Title & Action Bar -->
+<div class="flex flex-col xl:flex-row xl:items-end justify-between gap-space-md pb-space-lg mb-space-lg">
+<div class="flex flex-col max-w-3xl">
+<div class="flex items-center gap-space-xs mb-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">امتثال قانوني محلي</span>
+<span class="font-label-sm text-label-sm text-outline">مُحدّث لـ ربيع/صيف 2025</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">إعدادات الضرائب، العملة، وسياسات التسعير والفوترة الرسمية</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-relaxed">
+        إدارة التوافق المالي مع مصلحة الضرائب المصرية (ETA)، وضبط نسب ضريبة القيمة المضافة لسلع الأزياء ومستحضرات التجميل، وتعيين قواعد تسعير المتجر وقوالب الترقيم الرقمي المالي الموحد.
+      </p>
+</div>
+<div class="flex items-center gap-space-sm self-start xl:self-auto shrink-0">
+<button class="flex items-center gap-space-xs px-space-md py-2.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg shadow-sm transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">data_object</span>
+<span>تصدير الإعدادات كملف JSON</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-lg py-2.5 rounded-full bg-primary hover:bg-on-primary-container text-on-primary font-label-lg text-label-lg shadow-[0_8px_24px_-4px_rgba(164,60,18,0.25)] active:scale-95 transition-all" id="save-settings-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span>حفظ التغييرات وتطبيقها فوراً</span>
+</button>
+</div>
+</div>
+<!-- Layout Grid: 8 Cols Config & Rules | 4 Cols Live Interactive Sandbox -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Left/Primary Form & Table Area (8 Cols) -->
+<div class="lg:col-span-8 flex flex-col gap-space-lg">
+<!-- Section A: Tax Classes & VAT Control -->
+<section class="p-space-lg rounded-xl bg-surface-container-lowest shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] flex flex-col gap-space-lg">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">account_balance</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">إدارة فئات الضرائب وضريبة القيمة المضافة (VAT)</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">التحكم في تفعيل القيمة المضافة ومطابقة الأقسام لجدول الضرائب المصرية</p>
+</div>
+</div>
+<!-- Global VAT Active Pill-toggle -->
+<div class="flex items-center gap-space-sm px-space-sm py-1.5 rounded-full bg-surface-container-low">
+<span class="font-label-md text-label-md text-on-surface">القيمة المضافة العامة (VAT):</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" id="global-vat-toggle" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+<span class="font-label-sm text-label-sm text-secondary font-bold" id="vat-status-badge">نشطة (14%)</span>
+</div>
+</div>
+<!-- Tax Inclusion / Exclusion Consumer Law Banner -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-sm max-w-xl">
+<span class="material-symbols-outlined text-primary text-[22px] mt-0.5">policy</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">سياسة عرض الأسعار للمتسوقات (Consumer Pricing Mode)</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                وفق قانون حماية المستهلك المصري رقم 181 لسنة 2018، تلتزم كافة المنصات الإلكترونية بعرض السعر النهائي شاملاً ضريبة القيمة المضافة (14%) صراحة لكافة المشترين النهائيين.
+              </p>
+</div>
+</div>
+<!-- Mode Switcher Segmented Pills -->
+<div class="inline-flex p-1 rounded-full bg-surface-container shrink-0 self-stretch md:self-auto justify-center">
+<button class="px-space-md py-1.5 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md shadow-sm transition-all" type="button">
+              الأسعار شاملة الضريبة (إلزامي)
+            </button>
+<button class="px-space-md py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all" type="button">
+              الأسعار غير شاملة (B2B فقط)
+            </button>
+</div>
+</div>
+<!-- Tax Classes Table -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface">فئات الضريبة المعرّفة في المنصة</span>
+<button class="flex items-center gap-1 font-label-md text-label-md text-primary hover:text-on-primary-container" type="button">
+<span class="material-symbols-outlined text-[16px]">add_circle</span>
+<span>إضافة فئة ضريبية جديدة</span>
+</button>
+</div>
+<div class="overflow-x-auto rounded-xl bg-surface-container-low/70">
+<table class="w-full text-right">
+<thead>
+<tr class="text-on-surface-variant font-label-sm text-label-sm bg-surface-container">
+<th class="py-space-sm px-space-md font-semibold">فئة الضريبة والنطاق</th>
+<th class="py-space-sm px-space-md font-semibold">النسبة الأساسية</th>
+<th class="py-space-sm px-space-md font-semibold">ضرائب إضافية (جدول/تنمية)</th>
+<th class="py-space-sm px-space-md font-semibold">الإجمالي المطبق</th>
+<th class="py-space-sm px-space-md font-semibold">كود ETA المعتمد</th>
+<th class="py-space-sm px-space-md font-semibold text-left">الإجراء</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container font-body-sm text-body-sm">
+<!-- Class 1 -->
+<tr class="hover:bg-surface-container/50 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">ضريبة القيمة المضافة العامة (Standard VAT)</span>
+<span class="text-on-surface-variant font-body-sm text-[11px]">فساتين الكتان، القفاطين، الأحذية، الإكسسوارات المصنعة محلياً</span>
+</div>
+</td>
+<td class="py-space-md px-space-md font-bold text-on-surface">14.00%</td>
+<td class="py-space-md px-space-md text-on-surface-variant">0.00%</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-xs py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-bold font-label-sm text-label-sm">14.00%</span>
+</td>
+<td class="py-space-md px-space-md">
+<code class="px-1.5 py-0.5 rounded bg-surface text-primary font-mono text-[11px]">T1_V009</code>
+</td>
+<td class="py-space-md px-space-md text-left">
+<button class="w-8 h-8 rounded-full hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</td>
+</tr>
+<!-- Class 2 -->
+<tr class="hover:bg-surface-container/50 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">مستحضرات التجميل والعطور الفاخرة</span>
+<span class="text-on-surface-variant font-body-sm text-[11px]">السيروم، العطور الزيتية المركزة، مساحيق التجميل المستوردة</span>
+</div>
+</td>
+<td class="py-space-md px-space-md font-bold text-on-surface">14.00%</td>
+<td class="py-space-md px-space-md text-primary font-semibold">+ 5.00% رسم جدول</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-xs py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-bold font-label-sm text-label-sm">19.70% مركب</span>
+</td>
+<td class="py-space-md px-space-md">
+<code class="px-1.5 py-0.5 rounded bg-surface text-primary font-mono text-[11px]">T2_Schd05</code>
+</td>
+<td class="py-space-md px-space-md text-left">
+<button class="w-8 h-8 rounded-full hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</td>
+</tr>
+<!-- Class 3 -->
+<tr class="hover:bg-surface-container/50 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">مشغولات وحرف تراثية يدوية معفاة</span>
+<span class="text-on-surface-variant font-body-sm text-[11px]">منتجات الحرفيين المقيدين بجمعيات سيوة وسيناء والواحات</span>
+</div>
+</td>
+<td class="py-space-md px-space-md font-bold text-on-surface">0.00%</td>
+<td class="py-space-md px-space-md text-on-surface-variant">معفى بقرار وزاري</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-xs py-0.5 rounded-full bg-surface-container-high text-on-surface font-bold font-label-sm text-label-sm">0.00% (معفى)</span>
+</td>
+<td class="py-space-md px-space-md">
+<code class="px-1.5 py-0.5 rounded bg-surface text-on-surface-variant font-mono text-[11px]">T4_EXEMPT</code>
+</td>
+<td class="py-space-md px-space-md text-left">
+<button class="w-8 h-8 rounded-full hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</td>
+</tr>
+<!-- Class 4 -->
+<tr class="hover:bg-surface-container/50 transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">خدمات الشحن السريع والتوصيل اللوجستي</span>
+<span class="text-on-surface-variant font-body-sm text-[11px]">رسوم النقل الداخلي لجميع محافظات مصر والساحل الشمالي</span>
+</div>
+</td>
+<td class="py-space-md px-space-md font-bold text-on-surface">14.00%</td>
+<td class="py-space-md px-space-md text-on-surface-variant">0.00%</td>
+<td class="py-space-md px-space-md">
+<span class="px-space-xs py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-bold font-label-sm text-label-sm">14.00%</span>
+</td>
+<td class="py-space-md px-space-md">
+<code class="px-1.5 py-0.5 rounded bg-surface text-primary font-mono text-[11px]">T1_LOG14</code>
+</td>
+<td class="py-space-md px-space-md text-left">
+<button class="w-8 h-8 rounded-full hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- Section B: Currency & Formatting Rules -->
+<section class="p-space-lg rounded-xl bg-surface-container-lowest shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] flex flex-col gap-space-lg">
+<div class="flex items-center gap-space-sm pb-space-sm">
+<div class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">payments</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">إعدادات العملة وقواعد التقريب المالي (Currency &amp; Rounding)</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">تحديد العملة الأساسية للمحفظة الرقمية وطريقة إظهار الكسور للزبائن</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Currency Selection -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface">العملة الافتراضية للمنصة (Platform Currency)</label>
+<div class="relative">
+<select class="w-full h-11 px-space-md rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md appearance-none focus:outline-none focus:ring-1 focus:ring-primary cursor-pointer pr-space-md pl-10">
+<option selected="" value="EGP">الجنيه المصري (EGP - ج.م)</option>
+<option disabled="" value="SAR">ريال سعودي (SAR - ر.س) - فرع التوسع القادم</option>
+<option disabled="" value="AED">درهم إماراتي (AED - د.إ) - قريباً</option>
+</select>
+<span class="material-symbols-outlined absolute left-3 top-3 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant">كافة تسويات البائعين وحسابات العملاء تتم محاسبتها بالجنيه المصري</span>
+</div>
+<!-- Decimal places selector -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface">الخانات العشرية للأسعار (Decimals)</label>
+<div class="grid grid-cols-3 gap-space-xs">
+<button class="py-2.5 px-space-sm rounded-xl bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md text-center transition-all" type="button">0 (بدون قروش)</button>
+<button class="py-2.5 px-space-sm rounded-xl bg-primary-container text-on-primary-container font-bold font-label-md text-label-md text-center shadow-sm" type="button">2 خانات (0.00)</button>
+<button class="py-2.5 px-space-sm rounded-xl bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md text-center transition-all" type="button">3 خانات (للذهب)</button>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant">الخانة العشرية الافتراضية: رقمان لضمان سلامة تفاصيل ضريبة ETA</span>
+</div>
+</div>
+<!-- Format Options -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<label class="font-label-md text-label-md text-on-surface">نمط ظهور رمز العملة على واجهة المتجر</label>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<label class="relative flex items-center p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors has-[:checked]:bg-primary-fixed/40">
+<input checked="" class="text-primary focus:ring-0 ml-space-sm h-4 w-4" name="currency_format" type="radio"/>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface font-mono">1,250 ج.م</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">الرمز بعد الرقم (مفضل في مصر)</span>
+</div>
+</label>
+<label class="relative flex items-center p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors has-[:checked]:bg-primary-fixed/40">
+<input class="text-primary focus:ring-0 ml-space-sm h-4 w-4" name="currency_format" type="radio"/>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface font-mono">ج.م 1,250</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">الرمز قبل الرقم</span>
+</div>
+</label>
+<label class="relative flex items-center p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors has-[:checked]:bg-primary-fixed/40">
+<input class="text-primary focus:ring-0 ml-space-sm h-4 w-4" name="currency_format" type="radio"/>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface font-mono">EGP 1,250.00</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">النمط اللاتيني الدولي</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Rounding Rules -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<label class="font-label-md text-label-md text-on-surface">قواعد التقريب المالي لسلة الشراء (Cart Rounding Rules)</label>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface">تقريب عادي دقيق</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">احتساب دقيق بخانتين عشريتين (مثال: 1,915.20 ج.م) مفضل للبنوك وبوابات الدفع الإلكتروني.</p>
+<span class="font-label-sm text-label-sm text-secondary font-bold">الحالي المفعل</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low/50 hover:bg-surface-container-low flex flex-col justify-between gap-space-sm transition-colors cursor-pointer">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface">تقريب لأقرب 0.50 ج.م</span>
+<span class="material-symbols-outlined text-outline text-[20px]">radio_button_unchecked</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">يقرب الكسر لأقرب 50 قرشاً (مثال: 1,915.20 يصبح 1,915.00 ج.م) لتسهيل الدفع عند الاستلام (COD).</p>
+<span class="font-label-sm text-label-sm text-on-surface-variant">اختياري للدفع النقدي</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low/50 hover:bg-surface-container-low flex flex-col justify-between gap-space-sm transition-colors cursor-pointer">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface">تقريب لأعلى جنيه صحيح</span>
+<span class="material-symbols-outlined text-outline text-[20px]">radio_button_unchecked</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">إلغاء القروش كلياً ورفع المبلغ للجنيه التالي (1,915.20 يصبح 1,916.00 ج.م).</p>
+<span class="font-label-sm text-label-sm text-on-surface-variant">غير مفعّل</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section C: Invoice Numbering & Legal Compliance -->
+<section class="p-space-lg rounded-xl bg-surface-container-lowest shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] flex flex-col gap-space-lg">
+<div class="flex items-center gap-space-sm pb-space-sm">
+<div class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">receipt_long</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">تنسيق ترقيم الفواتير الإلكترونية والربط الحكومي</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">تنسيق المسلسل الضريبي المعتمد لدى مصلحة الضرائب لضمان عدم تكرار الأرقام</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface">بادئة الفاتورة (Invoice Prefix)</label>
+<input class="h-11 px-space-md rounded-xl bg-surface-container-low text-on-surface font-mono font-bold text-body-md focus:outline-none focus:ring-1 focus:ring-primary" type="text" value="INV-GLW-2025-"/>
+<span class="font-body-sm text-[11px] text-on-surface-variant">يتضمن رمز المنصة والسنة المالية</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface">طول خانات العداد التسلسلي (Padding)</label>
+<div class="relative">
+<select class="w-full h-11 px-space-md rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md appearance-none focus:outline-none focus:ring-1 focus:ring-primary pr-space-md pl-10">
+<option selected="" value="6">6 خانات رقمية (008921)</option>
+<option value="8">8 خانات رقمية (00008921)</option>
+</select>
+<span class="material-symbols-outlined absolute left-3 top-3 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant">إعادة التصفير تتم سنوياً في 1 يناير</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface">معاينة الرقم التالي المباشر</label>
+<div class="h-11 px-space-md rounded-xl bg-secondary-fixed/50 flex items-center justify-between font-mono font-bold text-on-secondary-fixed">
+<span>INV-GLW-2025-008921</span>
+<span class="material-symbols-outlined text-[18px]">tag</span>
+</div>
+<span class="font-body-sm text-[11px] text-secondary font-medium">جاهز للإرسال الفوري لـ ETA SDK</span>
+</div>
+</div>
+<!-- Tax Registration & Activity Codes -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[26px]">apartment</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-lg text-label-lg text-on-surface">رقم التسجيل الضريبي للمنصة:</span>
+<span class="font-mono font-bold text-primary">694-281-903</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">كود النشاط الضريبي المصري الموحد: 4791 (تجارة التجزئة عن طريق الإنترنت)</span>
+</div>
+</div>
+<button class="px-space-md py-2 rounded-full bg-surface hover:bg-surface-container text-on-surface font-label-md text-label-md shadow-sm transition-colors whitespace-nowrap" type="button">
+            تحديث الشهادة الرقمية (e-Seal)
+          </button>
+</div>
+</section>
+</div>
+<!-- Right Column: Interactive Price Calculation Sandbox (4 Cols) -->
+<div class="lg:col-span-4 flex flex-col gap-space-md sticky top-20">
+<!-- Visual Card: Live Simulator -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-[0_8px_24px_-4px_rgba(164,60,18,0.08)] flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-xs border-b border-surface-container-high/40">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">calculate</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">محاكي الأسعار والضريبة اللحظي</span>
+</div>
+<span class="px-space-xs py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold">مباشر Sandbox</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          معاينة ديناميكية لكيفية تفكيك السعر بين مستحقات البائع، عمولة المنصة، وضريبة القيمة المضافة المحصلة لخزينة الدولة.
+        </p>
+<!-- Product Under Test Mini-card -->
+<div class="p-space-sm rounded-xl bg-surface-container-low flex items-center gap-space-sm">
+<img class="w-14 h-16 rounded-lg object-cover shadow-sm shrink-0" data-alt="Close-up of a luxurious sun-bleached Riviera linen kaftan with intricate coral embroidery draped elegantly in natural Mediterranean sun." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXcjUQxA2enlsvPMmr1e8K5vuLAH4Wtu-i8VCrOK-rsOaGa_UuaDsgDldK8NTL4AttM9RAYSdE8MVXXjvfVRSh-uV38cOozm5g424bAXgbDR5--ojbX-Nde6ArY7YUOOBPG-ZGmcOe8CAgRWoWlrF3vL2g6Bgx0fvpm_FRO3TU8MOO7JU-AmoVkpuEwhlvBHF6t0Md8PyR1RD4_SWoY_WGZlKft8_t1U7qZjoanXA"/>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-primary">المنتج النموذجي</span>
+<span class="font-label-lg text-label-lg text-on-surface truncate">فستان كتان ريفيرا مطرز يدوياً</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">متجر: دار كليم الإسكندرية (معتمد)</span>
+</div>
+</div>
+<!-- Interactive Sandbox Controls -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface">سعر المنتج الصافي للبائع (ج.م)</span>
+<span class="font-mono text-primary font-bold" id="net-price-val">1,500.00 ج.م</span>
+</div>
+<input class="w-full accent-primary h-2 bg-surface-container rounded-lg cursor-pointer" id="net-price-range" max="8000" min="300" step="50" type="range" value="1500"/>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface">فئة الضريبة</span>
+<select class="h-9 px-space-xs rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md" id="tax-rate-select">
+<option selected="" value="0.14">قيمة مضافة 14%</option>
+<option value="0.197">مستحضرات 19.7%</option>
+<option value="0.0">معفى 0%</option>
+</select>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface">عمولة المنصة</span>
+<select class="h-9 px-space-xs rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md" id="commission-rate-select">
+<option selected="" value="0.12">12% (أزياء راقية)</option>
+<option value="0.08">8% (حرف تراثية)</option>
+<option value="0.15">15% (مستحضرات)</option>
+</select>
+</div>
+</div>
+</div>
+<!-- Visual Breakdown Bar (Coral, Turquoise, Amber) -->
+<div class="flex flex-col gap-1.5 pt-space-xs">
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>توزيع حصص السعر النهائي:</span>
+<span class="font-mono font-bold text-on-surface" id="final-pct-summary">78% صافي | 12% ضريبة | 10% عمولة</span>
+</div>
+<!-- Composite Progress Bar -->
+<div class="w-full h-3.5 rounded-full overflow-hidden flex bg-surface-container">
+<div class="h-full bg-primary-container transition-all" id="bar-net" style="width: 78.3%;" title="صافي البائع"></div>
+<div class="h-full bg-secondary transition-all" id="bar-tax" style="width: 12.3%;" title="ضريبة القيمة المضافة"></div>
+<div class="h-full bg-tertiary-container transition-all" id="bar-comm" style="width: 9.4%;" title="عمولة المنصة"></div>
+</div>
+<div class="flex items-center justify-between font-label-sm text-[10px] text-on-surface-variant px-1">
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-primary-container"></span>صافي التاجر</span>
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-secondary"></span>ضريبة ETA (14%)</span>
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-tertiary-container"></span>عمولة Glow</span>
+</div>
+</div>
+<!-- Tabular Price Breakdown Result -->
+<div class="p-space-md rounded-xl bg-surface-container-low/80 flex flex-col gap-space-xs text-on-surface font-body-sm text-body-sm">
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant">سعر التاجر الصافي:</span>
+<span class="font-mono font-bold" id="res-vendor-net">1,500.00 ج.م</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant">عمولة المنصة (12%):</span>
+<span class="font-mono font-bold text-tertiary" id="res-platform-comm">+ 180.00 ج.م</span>
+</div>
+<div class="flex items-center justify-between pb-space-xs border-b border-surface-variant">
+<span class="text-on-surface-variant">ضريبة القيمة المضافة (14%):</span>
+<span class="font-mono font-bold text-secondary" id="res-tax-amount">+ 235.20 ج.م</span>
+</div>
+<div class="flex items-baseline justify-between pt-1">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">السعر النهائي للزبونة:</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant">شامل الضريبة والعمولة</span>
+</div>
+<div class="flex flex-col text-left">
+<span class="font-headline-md text-headline-md text-primary font-mono tracking-tight" id="res-total-price">1,915.20 ج.م</span>
+<span class="font-label-sm text-[11px] text-outline font-mono" id="res-rounded-price">أو 1,915.00 ج.م بالتقريب</span>
+</div>
+</div>
+</div>
+<!-- Compliance & Customer Experience Note -->
+<div class="p-space-sm rounded-xl bg-surface-container border-r-4 border-secondary flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-secondary mt-0.5 shrink-0">info</span>
+<p class="font-body-sm text-[11px] text-on-surface-variant leading-relaxed">
+            يظهر على كارت المنتج في المتجر <strong class="text-on-surface font-mono">1,915.20 ج.م</strong> متبوعاً بوسم "(شامل القيمة المضافة)". عند الدفع تُفصل الضريبة تلقائياً في الفاتورة الإلكترونية المعتمدة لتقديم إقرار شهر يوليو 2025.
+          </p>
+</div>
+<!-- Mini Analytics Sparkline & ETA Health -->
+<div class="flex items-center justify-between p-space-sm rounded-xl bg-surface-container-low text-on-surface-variant">
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] uppercase tracking-wider text-outline">معدل التوريد الضريبي اليومي</span>
+<span class="font-label-md text-label-md text-on-surface font-mono">42,850.00 ج.م / اليوم</span>
+</div>
+<!-- Sparkline Mini SVG -->
+<svg class="w-24 h-8 text-primary overflow-visible" fill="none" viewbox="0 0 100 30">
+<path d="M0 24 Q 15 20, 25 22 T 45 12 T 65 18 T 85 6 T 100 10" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+<path d="M0 24 Q 15 20, 25 22 T 45 12 T 65 18 T 85 6 T 100 10 L 100 30 L 0 30 Z" fill="currentColor" fill-opacity="0.12"></path>
+</svg>
+</div>
+</div>
+<!-- Quick Action / Documentation Card -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">menu_book</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">دليل الربط مع مصلحة الضرائب المصرية</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">إرشادات الفواتير الإلكترونية (ETA SDK v1.0)</span>
+</div>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px] rotate-180">arrow_back</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Interactive Sandbox Live Price Calculation
+  (function initPriceSandbox() {
+    const netInput = document.getElementById('net-price-range');
+    const taxSelect = document.getElementById('tax-rate-select');
+    const commSelect = document.getElementById('commission-rate-select');
+
+    const netValLabel = document.getElementById('net-price-val');
+    const resVendorNet = document.getElementById('res-vendor-net');
+    const resPlatformComm = document.getElementById('res-platform-comm');
+    const resTaxAmount = document.getElementById('res-tax-amount');
+    const resTotalPrice = document.getElementById('res-total-price');
+    const resRoundedPrice = document.getElementById('res-rounded-price');
+
+    const barNet = document.getElementById('bar-net');
+    const barTax = document.getElementById('bar-tax');
+    const barComm = document.getElementById('bar-comm');
+    const pctSummary = document.getElementById('final-pct-summary');
+
+    function updateCalculations() {
+      if (!netInput || !taxSelect || !commSelect) return;
+      const net = parseFloat(netInput.value) || 1500;
+      const taxRate = parseFloat(taxSelect.value) || 0.14;
+      const commRate = parseFloat(commSelect.value) || 0.12;
+
+      const commAmount = net * commRate;
+      const taxableBase = net + commAmount;
+      const taxAmount = taxableBase * taxRate;
+      const finalPrice = taxableBase + taxAmount;
+      const roundedPrice = Math.round(finalPrice * 2) / 2; // to nearest 0.50
+
+      // Update text values
+      netValLabel.textContent = net.toLocaleString('ar-EG', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' ج.م';
+      resVendorNet.textContent = net.toLocaleString('ar-EG', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' ج.م';
+      resPlatformComm.textContent = '+ ' + commAmount.toLocaleString('ar-EG', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' ج.م';
+      resTaxAmount.textContent = '+ ' + taxAmount.toLocaleString('ar-EG', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' ج.م';
+      resTotalPrice.textContent = finalPrice.toLocaleString('ar-EG', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' ج.م';
+      resRoundedPrice.textContent = 'أو ' + roundedPrice.toLocaleString('ar-EG', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' ج.م بالتقريب';
+
+      // Update Progress Bar %
+      const netPct = (net / finalPrice) * 100;
+      const taxPct = (taxAmount / finalPrice) * 100;
+      const commPct = (commAmount / finalPrice) * 100;
+
+      barNet.style.width = netPct.toFixed(1) + '%';
+      barTax.style.width = taxPct.toFixed(1) + '%';
+      barComm.style.width = commPct.toFixed(1) + '%';
+
+      pctSummary.textContent = `${Math.round(netPct)}% صافي | ${Math.round(taxPct)}% ضريبة | ${Math.round(commPct)}% عمولة`;
+    }
+
+    if (netInput && taxSelect && commSelect) {
+      netInput.addEventListener('input', updateCalculations);
+      taxSelect.addEventListener('change', updateCalculations);
+      commSelect.addEventListener('change', updateCalculations);
+    }
+
+    // Toggle interaction for VAT switch
+    const vatToggle = document.getElementById('global-vat-toggle');
+    const vatStatusBadge = document.getElementById('vat-status-badge');
+    if (vatToggle && vatStatusBadge) {
+      vatToggle.addEventListener('change', (e) => {
+        if (e.target.checked) {
+          vatStatusBadge.textContent = 'نشطة (14%)';
+          vatStatusBadge.className = 'font-label-sm text-label-sm text-secondary font-bold';
+        } else {
+          vatStatusBadge.textContent = 'معطلة مؤقتاً';
+          vatStatusBadge.className = 'font-label-sm text-label-sm text-outline font-bold';
+        }
+      });
+    }
+
+    // Save button micro-interaction
+    const saveBtn = document.getElementById('save-settings-btn');
+    if (saveBtn) {
+      saveBtn.addEventListener('click', () => {
+        const originalText = saveBtn.innerHTML;
+        saveBtn.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span><span>جاري حفظ الإعدادات...</span>';
+        saveBtn.classList.add('opacity-80', 'pointer-events-none');
+        setTimeout(() => {
+          saveBtn.innerHTML = '<span class="material-symbols-outlined text-[18px]">done_all</span><span>تم حفظ الإعدادات وتحديث الكاش!</span>';
+          saveBtn.classList.remove('opacity-80');
+          saveBtn.classList.add('bg-secondary', 'text-on-secondary');
+          setTimeout(() => {
+            saveBtn.innerHTML = originalText;
+            saveBtn.classList.remove('pointer-events-none', 'bg-secondary', 'text-on-secondary');
+          }, 2400);
+        }, 800);
+      });
+    }
+  })();
+</script></main></div></body></html>

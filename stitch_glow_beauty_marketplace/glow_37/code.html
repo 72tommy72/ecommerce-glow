@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_blank" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;min-height:100vh;margin:0;padding:0;background-color:#fff8f6;font-family:'IBM Plex Sans Arabic','Plus Jakarta Sans',sans-serif;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}.pl-safe{padding-left:env(safe-area-inset-left,0px);}.pr-safe{padding-right:env(safe-area-inset-right,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary-fixed": "#221b00", "primary": "#a43c12", "on-error": "#ffffff", "on-secondary-container": "#0c6f66", "on-surface": "#281812", "tertiary-container": "#c1a200", "on-secondary-fixed-variant": "#00504a", "surface-container-high": "#ffe2d9", "surface-variant": "#fbdcd2", "surface-container-highest": "#fbdcd2", "surface-tint": "#a43c12", "secondary": "#016a62", "surface-bright": "#fff8f6", "primary-container": "#ff7f50", "tertiary-fixed": "#ffe16e", "error-container": "#ffdad6", "background": "#fff8f6", "tertiary": "#705d00", "on-primary-fixed-variant": "#822800", "surface-container-lowest": "#ffffff", "surface": "#fff8f6", "inverse-surface": "#3f2c26", "secondary-fixed": "#a0f1e7", "on-primary-container": "#6c2000", "inverse-on-surface": "#ffede8", "error": "#ba1a1a", "on-background": "#281812", "tertiary-fixed-dim": "#e9c400", "secondary-container": "#9deee4", "primary-fixed-dim": "#ffb59c", "outline": "#8b7169", "on-tertiary-fixed-variant": "#544600", "on-secondary": "#ffffff", "on-tertiary-container": "#463900", "on-error-container": "#93000a", "on-surface-variant": "#57423b", "primary-fixed": "#ffdbcf", "on-secondary-fixed": "#00201d", "on-tertiary": "#ffffff", "on-primary-fixed": "#380c00", "outline-variant": "#dec0b6", "on-primary": "#ffffff", "inverse-primary": "#ffb59c", "surface-container-low": "#fff1ec", "surface-container": "#ffe9e3", "surface-dim": "#f2d3ca", "secondary-fixed-dim": "#84d5cb" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "margin": "1.5rem", "space-xl": "2rem", "space-xs": "0.25rem", "space-md": "1rem", "space-lg": "1.5rem", "gutter": "1rem", "gutter-mobile": "0.75rem", "margin-mobile": "1rem" }, "fontFamily": { "display-lg": ["Plus Jakarta Sans", "IBM Plex Sans Arabic"], "body-sm": ["Plus Jakarta Sans", "IBM Plex Sans Arabic"], "label-md": ["Plus Jakarta Sans", "IBM Plex Sans Arabic"], "body-md": ["Plus Jakarta Sans", "IBM Plex Sans Arabic"], "headline-md": ["Plus Jakarta Sans", "IBM Plex Sans Arabic"], "headline-lg": ["Plus Jakarta Sans", "IBM Plex Sans Arabic"], "label-sm": ["Plus Jakarta Sans", "IBM Plex Sans Arabic"], "label-lg": ["Plus Jakarta Sans", "IBM Plex Sans Arabic"], "body-lg": ["Plus Jakarta Sans", "IBM Plex Sans Arabic"], "headline-sm": ["Plus Jakarta Sans", "IBM Plex Sans Arabic"] }, "fontSize": { "display-lg": ["34px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-md": ["20px", { "lineHeight": "30px", "fontWeight": "700" }], "headline-lg": ["26px", { "lineHeight": "38px", "fontWeight": "700" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col pt-safe pb-safe pl-safe pr-safe selection:bg-primary-fixed selection:text-on-primary-fixed"><main class="flex-1 flex flex-col relative w-full bg-surface"><div class="flex flex-col w-full relative select-none overflow-hidden pb-8">
+<!-- Top Utility Bar (RTL: Counter on Right, Skip on Left) -->
+<div class="w-full px-5 py-3 flex items-center justify-between">
+<!-- Step Badge / Counter -->
+<div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high/70 backdrop-blur-md">
+<span class="material-symbols-outlined text-primary text-[15px]" style="font-variation-settings: 'FILL' 1;">wb_sunny</span>
+<span class="font-label-md text-text-label-md text-primary tracking-wide" id="step-counter">
+        خطوة <span id="current-step-num">١</span> من ٣
+      </span>
+</div>
+<!-- Skip Button (Left side in RTL) -->
+<button class="group flex items-center gap-1 px-3 py-1.5 rounded-full hover:bg-surface-container-high transition-colors active:scale-95 duration-150" type="button">
+<span class="font-label-md text-text-label-md text-on-surface-variant group-hover:text-primary transition-colors">تخطي</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant group-hover:text-primary transition-transform group-hover:-translate-x-0.5">arrow_back</span>
+</button>
+</div>
+<!-- Interactive Slide Track Wrapper -->
+<div class="relative w-full overflow-hidden mt-1 px-4">
+<div class="relative w-full min-h-[500px]" id="slides-viewport">
+<!-- SLIDE 1: Fashion & Resortwear -->
+<div class="slide-item absolute inset-0 w-full flex flex-col transition-all duration-500 ease-out opacity-100 translate-x-0 pointer-events-auto" id="slide-0">
+<!-- Visual Card with Coral Ambient Shadow -->
+<div class="relative w-full h-[320px] rounded-[24px] overflow-hidden shadow-[0px_10px_28px_-6px_rgba(164,60,18,0.18)] bg-surface-container-low">
+<img class="w-full h-full object-cover object-center" data-alt="Editorial Mediterranean lifestyle photograph of a radiant Egyptian young woman wearing a flowing airy ivory linen dress with golden accessories, standing on a sun-drenched sunlit stone terrace overlooking crystalline turquoise sea and white cabanas in North Coast Sahel Egypt, golden sun rays, high fashion luxury editorial styling, warm coral and amber hues." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLskSOGjB5SxENqzhgi86FI7vzglhvtPXtul88FpbMDvDY4MYb19lY0z8JUs9fLqHv4_8mVJOi7b0upkUVL6mzLOk-TEyF1IVfwz1LfvNGurKFh-vbS-NQwYrcPMEbm1FkkU9vvN7RXQCIDX7qGB-TN_EAUk4-9SelBMIi1FM8mTmn3mLY-az1Ep3df1MccYd8N9jdoTjt6rduGA27I7rRg6SeLjrF6PNKvq2TY5U"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/40 via-transparent to-transparent"></div>
+<!-- Floating Season Tag -->
+<div class="absolute top-4 right-4 flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-bright/90 backdrop-blur-md shadow-sm">
+<span class="font-label-sm text-text-label-sm text-primary font-bold">كولكشن صيف 2025</span>
+<span class="text-xs">☀️</span>
+</div>
+<!-- Glass Floating Micro-Vendor Pill -->
+<div class="absolute bottom-3.5 right-3.5 left-3.5 flex items-center justify-between p-2 rounded-2xl bg-surface-bright/85 backdrop-blur-md shadow-sm">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-base">styler</span>
+</div>
+<div class="flex flex-col text-right">
+<span class="font-label-sm text-text-label-sm text-on-surface font-semibold">أرقى بوتيكات الإسكندرية</span>
+<span class="font-body-sm text-text-body-sm text-on-surface-variant text-[10px] leading-tight">كتان طبيعي 100% وتصاميم حصرية</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<!-- Slide Editorial Content -->
+<div class="pt-5 px-1 flex flex-col text-right">
+<div class="inline-flex items-center gap-1.5 self-start px-2.5 py-0.5 rounded-full bg-secondary-container/40 text-on-secondary-container mb-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-text-label-sm font-semibold">أزياء صيفية فاخرة</span>
+</div>
+<h2 class="font-headline-lg text-text-headline-lg text-on-surface tracking-tight mb-2">
+            اكتشفي أحدث صيحات الموضة
+          </h2>
+<p class="font-body-md text-text-body-md text-on-surface-variant leading-relaxed">
+            تشكيلات كتان ريزورت حصرية، فساتين شاطئية وأطقم صيفية منتقاة بعناية من أرقى المصممين وبوتيكات الإسكندرية لتألق لا يضاهى.
+          </p>
+</div>
+</div>
+<!-- SLIDE 2: Skincare & Beauty -->
+<div class="slide-item absolute inset-0 w-full flex flex-col transition-all duration-500 ease-out opacity-0 translate-x-[100%] pointer-events-none" id="slide-1">
+<div class="relative w-full h-[320px] rounded-[24px] overflow-hidden shadow-[0px_10px_28px_-6px_rgba(1,106,98,0.18)] bg-surface-container-low">
+<img class="w-full h-full object-cover object-center" data-alt="Close-up luxury beauty and sun care flatlay against warm sand and glistening shallow turquoise Mediterranean water, organic shimmering body oils with golden flecks, luxury coral-tinted lip gloss, radiant bronzer powder compact with seashell accents, soft sunlight reflections, high aesthetic cosmetic editorial, warm coral and sea foam tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCReCQvOAGikAbStYyFTq1VP5NttyNIXE7Ghye2_IHq8TRHxjttuh4gHrFT489TMqNWBXqfDDvjz0K7_qK1dJdchWFoBayJocuBDuAAGETW1aGCS9lNDrPFG_Jh78F_6jS2JT96UseMPZTYRtXO7a0iQgcYxQb49OezvUqsGGW77dfOzhf-W56FkMYefNZl0TnyBaAMU13VA0-1Rzo6XkqxYVT5lUvf3lqHEyMCFEs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/40 via-transparent to-transparent"></div>
+<div class="absolute top-4 right-4 flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-bright/90 backdrop-blur-md shadow-sm">
+<span class="font-label-sm text-text-label-sm text-secondary font-bold">إشراقة طبيعية ساحرة</span>
+<span class="text-xs">✨</span>
+</div>
+<div class="absolute bottom-3.5 right-3.5 left-3.5 flex items-center justify-between p-2 rounded-2xl bg-surface-bright/85 backdrop-blur-md shadow-sm">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-secondary-container/40 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-base">spa</span>
+</div>
+<div class="flex flex-col text-right">
+<span class="font-label-sm text-text-label-sm text-on-surface font-semibold">مستحضرات شمسية معتمدة</span>
+<span class="font-body-sm text-text-body-sm text-on-surface-variant text-[10px] leading-tight">حماية وترطيب فائق تحت شمس الصيف</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div class="pt-5 px-1 flex flex-col text-right">
+<div class="inline-flex items-center gap-1.5 self-start px-2.5 py-0.5 rounded-full bg-primary-container/20 text-on-primary-container mb-2">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span class="font-label-sm text-text-label-sm font-semibold">عناية وجمال متكامل</span>
+</div>
+<h2 class="font-headline-lg text-text-headline-lg text-on-surface tracking-tight mb-2">
+            سكين كير وميكب بأفضل الأسعار
+          </h2>
+<p class="font-body-md text-text-body-md text-on-surface-variant leading-relaxed">
+            مستحضرات التسمير الطبيعية، زيوت اللمعان الشاطئية، وعناية صيفية فائقة تمنح بشرتك نضارة ذهبية تدوم طوال الموسم.
+          </p>
+</div>
+</div>
+<!-- SLIDE 3: Express Resort Delivery -->
+<div class="slide-item absolute inset-0 w-full flex flex-col transition-all duration-500 ease-out opacity-0 translate-x-[100%] pointer-events-none" id="slide-2">
+<div class="relative w-full h-[320px] rounded-[24px] overflow-hidden shadow-[0px_10px_28px_-6px_rgba(164,60,18,0.18)] bg-surface-container-low">
+<img class="w-full h-full object-cover object-center" data-alt="Chic premium delivery experience at a sunlit luxury beach chalet in North Coast Egypt, an elegant branded luxury coral-peach gift package with silk ribbon resting on a white marble table by a turquoise swimming pool, Mediterranean sea background with warm afternoon sunlight, crisp shadows, boutique aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5TBfdxhHNXyWk3AYGMtoskRXcDecniHvuTndL030siWr5ijP5m-3DxwOgJBNeRNaElgWoXVHkA22k6hfljy3wcY4onzIlGRoyiGzXnAp8NyGg30-2adVzt09WGazowKTZ864t971qydIqxvSrOqSjhXfq1IDMxAjf_HK9FXQMH_0DXy0ArZxDNpOUwIFwVa0rs5Ho3gRJv17P4V6OgAN9LXbI59glRXxD_mKGI9U"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/40 via-transparent to-transparent"></div>
+<div class="absolute top-4 right-4 flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-bright/90 backdrop-blur-md shadow-sm">
+<span class="font-label-sm text-text-label-sm text-primary font-bold">توصيل لباب الشاليه</span>
+<span class="text-xs">⚡</span>
+</div>
+<div class="absolute bottom-3.5 right-3.5 left-3.5 flex items-center justify-between p-2 rounded-2xl bg-surface-bright/85 backdrop-blur-md shadow-sm">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-base">local_shipping</span>
+</div>
+<div class="flex flex-col text-right">
+<span class="font-label-sm text-text-label-sm text-on-surface font-semibold">خدمة كونسيرج الساحل</span>
+<span class="font-body-sm text-text-body-sm text-on-surface-variant text-[10px] leading-tight">معاينة وتجربة مجانية قبل الاستلام</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<div class="pt-5 px-1 flex flex-col text-right">
+<div class="inline-flex items-center gap-1.5 self-start px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed mb-2">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+<span class="font-label-sm text-text-label-sm font-semibold">سرعة وراحة استثنائية</span>
+</div>
+<h2 class="font-headline-lg text-text-headline-lg text-on-surface tracking-tight mb-2">
+            شحن سريع وإرجاع سهل
+          </h2>
+<p class="font-body-md text-text-body-md text-on-surface-variant leading-relaxed">
+            توصيل في نفس اليوم لقرى الساحل الشمالي ومعاينة مجانية عند باب الشاليه مع إمكانية التبديل الفوري بدون أي تعقيدات.
+          </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Mini Slide Navigation / Feature Indicators -->
+<div class="w-full px-4 mt-2">
+<div class="flex items-center gap-2 p-1.5 rounded-2xl bg-surface-container-low">
+<button class="flex-1 py-1.5 px-2 rounded-xl flex items-center justify-center gap-1 text-center transition-all bg-surface-bright shadow-sm text-primary font-label-md text-text-label-md" id="tab-btn-0" onclick="goToSlide(0)" type="button">
+<span class="material-symbols-outlined text-[16px]">checkroom</span>
+<span>الموضة</span>
+</button>
+<button class="flex-1 py-1.5 px-2 rounded-xl flex items-center justify-center gap-1 text-center transition-all text-on-surface-variant hover:text-on-surface font-label-md text-text-label-md" id="tab-btn-1" onclick="goToSlide(1)" type="button">
+<span class="material-symbols-outlined text-[16px]">water_drop</span>
+<span>سكين كير</span>
+</button>
+<button class="flex-1 py-1.5 px-2 rounded-xl flex items-center justify-center gap-1 text-center transition-all text-on-surface-variant hover:text-on-surface font-label-md text-text-label-md" id="tab-btn-2" onclick="goToSlide(2)" type="button">
+<span class="material-symbols-outlined text-[16px]">bolt</span>
+<span>شحن فوري</span>
+</button>
+</div>
+</div>
+<!-- Bottom Controls: Pagination Pill Dots & Action Buttons -->
+<div class="w-full px-4 mt-6 flex flex-col gap-5">
+<!-- Elongated Coral Pill Pagination Dots -->
+<div class="flex items-center justify-center gap-2 py-1">
+<button aria-label="الشريحة الأولى" class="h-2 rounded-full transition-all duration-300 w-7 bg-primary-container shadow-[0_2px_8px_rgba(255,127,80,0.3)]" id="dot-0" onclick="goToSlide(0)" type="button">
+</button>
+<button aria-label="الشريحة الثانية" class="h-2 rounded-full transition-all duration-300 w-2.5 bg-surface-container-highest hover:bg-outline-variant" id="dot-1" onclick="goToSlide(1)" type="button">
+</button>
+<button aria-label="الشريحة الثالثة" class="h-2 rounded-full transition-all duration-300 w-2.5 bg-surface-container-highest hover:bg-outline-variant" id="dot-2" onclick="goToSlide(2)" type="button">
+</button>
+</div>
+<!-- Action Button Row -->
+<div class="w-full flex items-center gap-3">
+<!-- Previous Button (RTL: Arrow pointing right) -->
+<button class="hidden w-12 h-12 rounded-full bg-surface-container hover:bg-surface-container-high items-center justify-center text-on-surface transition-all active:scale-95 duration-150" id="prev-btn" onclick="prevSlide()" type="button">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+<!-- Main Next / CTA Button (RTL: Arrow pointing left) -->
+<button class="flex-1 h-12 rounded-full bg-primary-container hover:bg-[#e06336] text-on-primary font-label-lg text-text-label-lg flex items-center justify-center gap-2 shadow-[0_8px_20px_-4px_rgba(255,127,80,0.4)] active:scale-[0.98] transition-all duration-150" id="next-btn" onclick="nextSlide()" type="button">
+<span id="next-btn-text">التالي</span>
+<span class="material-symbols-outlined text-[20px] transition-transform duration-200" id="next-btn-icon">arrow_back</span>
+</button>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    let currentSlide = 0;
+    const totalSlides = 3;
+    const arabicNumerals = ['١', '٢', '٣'];
+
+    function updateCarousel() {
+      // 1. Update Slide Visibilities and Transitions (RTL aware)
+      for (let i = 0; i < totalSlides; i++) {
+        const slideEl = document.getElementById(`slide-${i}`);
+        const tabEl = document.getElementById(`tab-btn-${i}`);
+        const dotEl = document.getElementById(`dot-${i}`);
+
+        if (i === currentSlide) {
+          // Active Slide
+          slideEl.classList.remove('opacity-0', 'pointer-events-none', '-translate-x-[100%]', 'translate-x-[100%]');
+          slideEl.classList.add('opacity-100', 'translate-x-0', 'pointer-events-auto');
+
+          // Active Tab
+          tabEl.className = "flex-1 py-1.5 px-2 rounded-xl flex items-center justify-center gap-1 text-center transition-all bg-surface-bright shadow-sm text-primary font-label-md text-text-label-md";
+
+          // Active Dot (Elongated Coral Pill)
+          dotEl.className = "h-2 rounded-full transition-all duration-300 w-7 bg-primary-container shadow-[0_2px_8px_rgba(255,127,80,0.3)]";
+        } else {
+          // Inactive Slides
+          slideEl.classList.remove('opacity-100', 'translate-x-0', 'pointer-events-auto');
+          slideEl.classList.add('opacity-0', 'pointer-events-none');
+          
+          if (i < currentSlide) {
+            slideEl.classList.add('-translate-x-[100%]');
+            slideEl.classList.remove('translate-x-[100%]');
+          } else {
+            slideEl.classList.add('translate-x-[100%]');
+            slideEl.classList.remove('-translate-x-[100%]');
+          }
+
+          // Inactive Tab
+          tabEl.className = "flex-1 py-1.5 px-2 rounded-xl flex items-center justify-center gap-1 text-center transition-all text-on-surface-variant hover:text-on-surface font-label-md text-text-label-md";
+
+          // Inactive Dot
+          dotEl.className = "h-2 rounded-full transition-all duration-300 w-2.5 bg-surface-container-highest hover:bg-outline-variant";
+        }
+      }
+
+      // 2. Update Counter
+      const counterEl = document.getElementById('current-step-num');
+      if (counterEl) {
+        counterEl.textContent = arabicNumerals[currentSlide];
+      }
+
+      // 3. Update Action Buttons
+      const prevBtn = document.getElementById('prev-btn');
+      const nextBtnText = document.getElementById('next-btn-text');
+      const nextBtnIcon = document.getElementById('next-btn-icon');
+
+      if (currentSlide === 0) {
+        prevBtn.classList.add('hidden');
+        prevBtn.classList.remove('flex');
+      } else {
+        prevBtn.classList.remove('hidden');
+        prevBtn.classList.add('flex');
+      }
+
+      if (currentSlide === totalSlides - 1) {
+        nextBtnText.textContent = 'ابدأ التسوق';
+        nextBtnIcon.textContent = 'shopping_bag';
+      } else {
+        nextBtnText.textContent = 'التالي';
+        nextBtnIcon.textContent = 'arrow_back';
+      }
+    }
+
+    window.goToSlide = function(index) {
+      if (index >= 0 && index < totalSlides) {
+        currentSlide = index;
+        updateCarousel();
+      }
+    };
+
+    window.nextSlide = function() {
+      if (currentSlide < totalSlides - 1) {
+        currentSlide++;
+        updateCarousel();
+      } else {
+        // Celebrate interaction completed
+        const nextBtn = document.getElementById('next-btn');
+        nextBtn.classList.add('scale-95');
+        setTimeout(() => nextBtn.classList.remove('scale-95'), 150);
+      }
+    };
+
+    window.prevSlide = function() {
+      if (currentSlide > 0) {
+        currentSlide--;
+        updateCarousel();
+      }
+    };
+
+    // Touch Swipe Gesture Handling (RTL: swipe left = next, swipe right = previous)
+    let touchStartX = 0;
+    let touchEndX = 0;
+    const viewport = document.getElementById('slides-viewport');
+
+    viewport.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    viewport.addEventListener('touchend', (e) => {
+      touchEndX = e.changedTouches[0].screenX;
+      handleSwipe();
+    }, { passive: true });
+
+    function handleSwipe() {
+      const diff = touchEndX - touchStartX;
+      const threshold = 40;
+      if (Math.abs(diff) > threshold) {
+        if (diff > 0) {
+          // Swiped right (in RTL this goes to next or prev depending on convention, standard RTL swipe right reveals left slide / previous)
+          window.prevSlide();
+        } else {
+          // Swiped left -> next slide
+          window.nextSlide();
+        }
+      }
+    }
+  })();
+</script></main></body></html>

@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary": "#a43c12", "on-tertiary-fixed": "#221b00", "surface-container": "#ffe9e3", "on-primary-fixed": "#380c00", "tertiary-fixed-dim": "#e9c400", "tertiary-container": "#c1a200", "inverse-primary": "#ffb59c", "on-tertiary-fixed-variant": "#544600", "tertiary": "#705d00", "secondary-fixed-dim": "#84d5cb", "on-tertiary-container": "#463900", "on-primary-container": "#6c2000", "on-surface": "#281812", "on-error": "#ffffff", "surface-container-lowest": "#ffffff", "secondary-container": "#9deee4", "error": "#ba1a1a", "secondary-fixed": "#a0f1e7", "surface-container-highest": "#fbdcd2", "on-tertiary": "#ffffff", "outline": "#8b7169", "inverse-surface": "#3f2c26", "on-secondary-container": "#0c6f66", "surface-container-high": "#ffe2d9", "outline-variant": "#dec0b6", "error-container": "#ffdad6", "surface-dim": "#f2d3ca", "primary-container": "#ff7f50", "surface-variant": "#fbdcd2", "inverse-on-surface": "#ffede8", "surface-bright": "#fff8f6", "on-primary-fixed-variant": "#822800", "on-secondary-fixed-variant": "#00504a", "surface-tint": "#a43c12", "background": "#fff8f6", "on-error-container": "#93000a", "on-secondary-fixed": "#00201d", "on-secondary": "#ffffff", "secondary": "#016a62", "surface": "#fff8f6", "tertiary-fixed": "#ffe16e", "surface-container-low": "#fff1ec", "primary-fixed-dim": "#ffb59c", "on-primary": "#ffffff", "on-surface-variant": "#57423b", "primary-fixed": "#ffdbcf", "on-background": "#281812" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "margin-mobile": "1rem", "space-xs": "0.25rem", "margin": "1.5rem", "space-lg": "1.5rem", "space-md": "1rem", "space-xl": "2rem", "gutter-mobile": "0.75rem", "gutter": "1rem" }, "fontFamily": { "label-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"] }, "fontSize": { "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "display-lg": ["34px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "headline-lg": ["26px", { "lineHeight": "38px", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "headline-md": ["20px", { "lineHeight": "30px", "fontWeight": "700" }] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed right-0 top-0 h-full w-72 bg-surface-container-low z-50 flex flex-col pt-space-lg pb-space-lg shadow-[0_1px_8px_rgba(164,60,18,0.04)]"><div class="px-space-lg pb-space-lg flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-xl bg-primary flex items-center justify-center shadow-[0_4px_16px_-2px_rgba(164,60,18,0.15)]"><span class="material-symbols-outlined text-on-primary text-[20px]">auto_awesome</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">جلو | Glow</span><span class="font-label-sm text-label-sm text-primary uppercase">Staff Back-office</span></div></div></div><nav class="flex-1 px-space-md space-y-space-xs mt-space-md" data-active-classes="bg-primary-container text-on-primary font-bold shadow-[0_4px_16px_-2px_rgba(164,60,18,0.15)]"><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="orders" href="#"><span class="material-symbols-outlined text-[20px]">shopping_bag</span><span class="font-label-lg text-label-lg">الطلبات</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="returns" href="#"><span class="material-symbols-outlined text-[20px]">assignment_return</span><span class="font-label-lg text-label-lg">المرتجعات</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="products" href="#"><span class="material-symbols-outlined text-[20px]">inventory_2</span><span class="font-label-lg text-label-lg">المنتجات</span></a><a aria-current="page" class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl transition-all bg-primary-container text-on-primary font-bold shadow-[0_4px_16px_-2px_rgba(164,60,18,0.15)]" data-path="sellers" href="#"><span class="material-symbols-outlined text-[20px]">storefront</span><span class="font-label-lg text-label-lg">البائعين</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="finance" href="#"><span class="material-symbols-outlined text-[20px]">account_balance_wallet</span><span class="font-label-lg text-label-lg">المدفوعات والمالية</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span class="font-label-lg text-label-lg">إعدادات النظام</span></a></nav><div class="px-space-md pt-space-md mt-auto"><div class="bg-surface-container rounded-xl p-space-md flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center"><span class="material-symbols-outlined text-on-secondary-container text-[18px]">support_agent</span></div><div class="flex flex-col"><span class="font-label-md text-label-md text-on-surface">بوابة الدعم الداخلي</span><span class="font-body-sm text-body-sm text-on-surface-variant">الاتصال بالفريق التقني</span></div></div></div></aside><div class="pr-72"><header class="fixed top-0 right-72 left-0 h-16 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(164,60,18,0.04)] z-40 flex items-center justify-between px-space-xl"><div class="flex items-center gap-space-md"><span class="inline-flex items-center px-space-sm py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Glow Admin</span><div class="flex items-center gap-space-sm bg-surface-container-low px-space-md py-space-xs rounded-full shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] text-on-surface-variant cursor-pointer hover:bg-surface-container hover:text-on-surface transition-all"><span class="material-symbols-outlined text-[18px]">search</span><span class="font-body-sm text-body-sm">بحث سريع...</span><kbd class="px-1.5 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-[10px]">⌘K</kbd></div></div><div class="flex items-center gap-space-lg"><button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all relative"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary"></span></button><div class="flex items-center gap-space-sm"><div class="text-left"><div class="font-label-md text-label-md text-on-surface">نورين</div><div class="font-body-sm text-body-sm text-on-surface-variant">مسؤولة العمليات</div></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative pt-16 bg-surface min-h-screen px-space-xl py-space-lg"><div class="flex flex-col w-full gap-space-lg pb-space-xl">
+<!-- Top Workspace Context Header -->
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-2xl bg-primary-container text-on-primary-container flex items-center justify-center shadow-[0_4px_16px_-2px_rgba(164,60,18,0.15)]">
+<span class="material-symbols-outlined text-[26px]">verified_user</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-sm">
+<span class="font-headline-lg text-headline-lg text-on-surface">إدارة الحسابات والعمليات المالية</span>
+<span class="px-space-sm py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">KYB &amp; Dispute Console</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">معالجة استردادات العملاء وتدقيق وثائق البائعين الجدد بأسواق البحر المتوسط</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-low px-space-md py-space-xs rounded-full shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)]">
+<span class="inline-block w-2.5 h-2.5 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-md text-label-md text-on-surface">صلاحيات الموظف: مدير عمليات مالي (Level 3)</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-body-sm text-body-sm text-primary font-bold">حد أقصى: 5,000 ج.م</span>
+</div>
+</div>
+<!-- Main Dual Workspace (Split screen: Left Interactive Refund Module / Right KYB Audit Panel) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT PANEL: Issue Refund Modal / High-Security Financial Action (col 5) -->
+<section class="lg:col-span-5 flex flex-col gap-space-md bg-surface-container-lowest p-space-lg rounded-2xl shadow-[0_8px_24px_-4px_rgba(164,60,18,0.08)] relative overflow-hidden">
+<!-- Ambient Glow Behind Modal -->
+<div class="absolute -top-16 -left-16 w-48 h-48 rounded-full bg-primary-fixed opacity-30 blur-2xl pointer-events-none"></div>
+<!-- Modal Header -->
+<div class="flex items-start justify-between relative z-10 pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-error-container text-error flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">currency_exchange</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">إصدار استرداد مالي آمن</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">مرتبط بالطلب <span class="font-bold text-on-surface">#GLW-89241</span></p>
+</div>
+</div>
+<span class="px-space-sm py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+          MFA نشط
+        </span>
+</div>
+<!-- Financial Balance Strip -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-xs relative z-10">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-on-surface-variant">إجمالي القيمة المدفوعة:</span>
+<span class="text-on-surface font-bold">1,430 ج.م</span>
+</div>
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-secondary font-bold">المبلغ القابل للاسترداد:</span>
+<span class="text-secondary font-bold">1,430 ج.م (المتبقي: 1,430 ج.م)</span>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden mt-1">
+<div class="bg-secondary h-full rounded-full" style="width: 100%;"></div>
+</div>
+<div class="flex items-center gap-1 font-body-sm text-body-sm text-on-surface-variant pt-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary">info</span>
+<span>الحد الأقصى المسموح لصلاحيتك: 5,000 ج.م لكل عملية</span>
+</div>
+</div>
+<!-- Refund Amount Form Control with Live Error State -->
+<div class="flex flex-col gap-space-xs relative z-10">
+<div class="flex justify-between items-center">
+<label class="font-label-md text-label-md text-on-surface" for="refund-amount-input">المبلغ المراد استرداده (ج.م)</label>
+<button class="text-primary font-label-sm text-label-sm hover:underline" id="btn-full-amount" type="button">استرداد كامل القيمة</button>
+</div>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface font-headline-sm text-headline-sm px-space-md py-space-sm rounded-xl focus:outline-none focus:bg-surface-container transition-all" id="refund-amount-input" max="1430" placeholder="0.00" type="number" value="1430"/>
+<div class="absolute left-space-md top-1/2 -translate-y-1/2 font-label-md text-label-md text-on-surface-variant pointer-events-none">
+            ج.م EGP
+          </div>
+</div>
+<!-- Dynamic Validation Error Container (Toggles via script) -->
+<div class="hidden items-center gap-space-xs text-error font-body-sm text-body-sm pt-1" id="refund-error-msg">
+<span class="material-symbols-outlined text-[16px]">error</span>
+<span>خطأ (REFUND_EXCEEDS_CAPTURED): لا يمكن استرداد مبلغ أكبر من القيمة الفعلية المدفوعة (1,430 ج.م).</span>
+</div>
+</div>
+<!-- Refund Destination Selectors -->
+<div class="flex flex-col gap-space-xs relative z-10">
+<span class="font-label-md text-label-md text-on-surface">وجهة إيداع المبلغ</span>
+<div class="grid grid-cols-1 gap-space-xs">
+<!-- Glow Wallet Option -->
+<label class="flex items-center justify-between p-space-sm rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-all">
+<div class="flex items-center gap-space-sm">
+<input checked="" class="accent-primary w-4 h-4" name="refund_destination" type="radio" value="wallet"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface flex items-center gap-1">
+                  رصيد فوري بمحفظة Glow
+                  <span class="px-1.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-[10px]">بونص 5% إضافي</span>
+</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">إيداع فوري لحظي داخل التطبيق (+71.50 ج.م هدية)</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-tertiary text-[22px]">account_balance_wallet</span>
+</label>
+<!-- Original Payment Card -->
+<label class="flex items-center justify-between p-space-sm rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-all">
+<div class="flex items-center gap-space-sm">
+<input class="accent-primary w-4 h-4" name="refund_destination" type="radio" value="stripe_card"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">البطاقة البنكية الأصلية عبر Stripe</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">البنك التجاري الدولي (CIB) •••• 4092 (خلال 3-5 أيام)</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary text-[22px]">credit_card</span>
+</label>
+</div>
+</div>
+<!-- Step-up MFA Fresh Code -->
+<div class="bg-surface-container p-space-md rounded-xl flex flex-col gap-space-xs relative z-10">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">lock</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">رمز الأمان الثنائي (MFA Fresh)</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary">إرسال رمز جديد</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">إجراء مالي حساس يتطلب تأكيد الهوية الثنائية للموظف قبل التنفيذ.</p>
+<!-- 6-digit MFA inputs -->
+<div class="flex justify-between items-center gap-space-xs pt-1 dir-ltr" dir="ltr">
+<input class="mfa-input w-11 h-12 text-center font-headline-md text-headline-md bg-surface-container-lowest text-on-surface rounded-lg focus:outline-none focus:bg-surface-bright shadow-sm" maxlength="1" type="text" value="8"/>
+<input class="mfa-input w-11 h-12 text-center font-headline-md text-headline-md bg-surface-container-lowest text-on-surface rounded-lg focus:outline-none focus:bg-surface-bright shadow-sm" maxlength="1" type="text" value="4"/>
+<input class="mfa-input w-11 h-12 text-center font-headline-md text-headline-md bg-surface-container-lowest text-on-surface rounded-lg focus:outline-none focus:bg-surface-bright shadow-sm" maxlength="1" type="text" value="1"/>
+<input class="mfa-input w-11 h-12 text-center font-headline-md text-headline-md bg-surface-container-lowest text-on-surface rounded-lg focus:outline-none focus:bg-surface-bright shadow-sm" maxlength="1" type="text" value="9"/>
+<input class="mfa-input w-11 h-12 text-center font-headline-md text-headline-md bg-surface-container-lowest text-on-surface rounded-lg focus:outline-none focus:bg-surface-bright shadow-sm" maxlength="1" type="text" value="0"/>
+<input class="mfa-input w-11 h-12 text-center font-headline-md text-headline-md bg-surface-container-lowest text-on-surface rounded-lg focus:outline-none focus:bg-surface-bright shadow-sm" maxlength="1" type="text" value="2"/>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex items-center gap-space-sm pt-space-xs relative z-10">
+<button class="flex-1 py-space-sm px-space-md rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:brightness-105 active:scale-[0.98] transition-all flex items-center justify-center gap-space-xs shadow-[0_4px_16px_-2px_rgba(164,60,18,0.25)]" id="btn-submit-refund">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>تأكيد وتنفيذ الاسترداد المالي</span>
+</button>
+<button class="px-space-md py-space-sm rounded-full text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container transition-all">
+          إلغاء
+        </button>
+</div>
+</section>
+<!-- RIGHT PANEL: Seller KYB Verification & Audit Detail Panel (col 7) -->
+<section class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- Top Card: Profile & Audit Summary -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-[0_8px_24px_-4px_rgba(164,60,18,0.05)] flex flex-col gap-space-md">
+<!-- Header Info -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pb-space-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-16 h-16 rounded-2xl overflow-hidden shadow-sm relative">
+<img class="w-full h-full object-cover" data-alt="Luxurious coastal Mediterranean fashion brand logo in Alexandria, elegant typography with warm terracotta hues and seaside sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEgXnCyDOE4__SfoY9z8MbMKZBQx-4Eqfapr4eAWqhMVmtwPDC051-irqRfjYbBe_MXxAiNM3jVcNvgHEGGh1s_sKIw7dZcaE0d9KZBgMQz2G2_Gl8BuD07NM-S2plPiJIp1qCD7vKT4bp_3j9PCT8IP-rRONF6KOiQ2tySy1e4ce3u4-61wEQn2lI2VMT8rVw7jhq7Z4U-0ynRskarSam2SLp-C9c44kIqwih1GU"/>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<h3 class="font-headline-md text-headline-md text-on-surface">بوتيك ليلى الساحلي</h3>
+<span class="px-space-xs py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-[10px]">علامة مصممة محلية</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant">دار كنعان للأزياء الراقية • مالك السجل: ليلى كنعان</span>
+<span class="font-body-sm text-body-sm text-primary flex items-center gap-1 pt-0.5">
+<span class="material-symbols-outlined text-[14px]">pin_drop</span> الإسكندرية / لوران، مصر
+              </span>
+</div>
+</div>
+<!-- Risk Rating / Verification Score Badge -->
+<div class="flex flex-col items-end">
+<span class="font-label-sm text-label-sm text-on-surface-variant">مؤشر الجدارة الائتمانية</span>
+<div class="flex items-center gap-1 text-secondary font-headline-sm text-headline-sm">
+<span class="material-symbols-outlined text-[20px] text-secondary">security</span>
+<span>96.4%</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">منخفض المخاطر (Low Risk)</span>
+</div>
+</div>
+<!-- Verification Timeline (Arabic RTL Status History Pill Bar) -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface">مسار التحقق والمراجعة القانونية</span>
+<div class="grid grid-cols-3 gap-space-xs pt-1">
+<!-- Step 1: Done -->
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-1">
+<div class="w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-label-sm text-[10px]">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">طلب تقديم جديد</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant pr-7">12 مارس 2025</span>
+</div>
+<!-- Step 2: Done -->
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-1">
+<div class="w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-label-sm text-[10px]">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">مستندات مكتملة</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant pr-7">14 مارس 2025</span>
+</div>
+<!-- Step 3: Current in progress -->
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-1">
+<div class="w-6 h-6 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center font-label-sm text-[10px] animate-pulse">
+<span class="material-symbols-outlined text-[14px]">sync</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-bold text-tertiary">قيد الفحص البنكي</span>
+</div>
+<span class="font-body-sm text-body-sm text-tertiary font-bold pr-7">جارٍ المراجعة الآن</span>
+</div>
+</div>
+</div>
+<!-- Business & Tax Data Table (No borders, tonal structure) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm">
+<div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">رقم السجل التجاري (CR)</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-mono pt-1">1049284-EG</span>
+<span class="font-body-sm text-body-sm text-secondary flex items-center gap-1 mt-auto pt-1">
+<span class="material-symbols-outlined text-[14px]">task_alt</span> سارٍ حتى 2028
+            </span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">البطاقة الضريبية (Tax ID)</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-mono pt-1">829-104-332</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-auto pt-1">مأمورية ضرائب المنتزه</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">الفئة الضريبية المطبقة</span>
+<span class="font-headline-sm text-headline-sm text-on-surface pt-1">14% ض.ق.م</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-auto pt-1">مدمجة بالفاتورة الإلكترونية</span>
+</div>
+</div>
+<!-- Document Previews / Thumbnails Section -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface">وثائق التحقق المرفوعة (KYB Documents)</span>
+<span class="font-body-sm text-body-sm text-primary">تم التحقق آلياً عبر مصلحة الضرائب المصرية</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md pt-space-xs">
+<!-- Document 1: Commercial Registry PDF -->
+<div class="group relative bg-surface-container rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+<div class="h-28 w-full overflow-hidden relative bg-surface-container-high flex items-center justify-center">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Official Egyptian governmental stamp on an authentic corporate business registry document with fine guilloche security patterns and arabic calligraphy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBweTDYaOMnkIltsV0TFknaTfUF5Es0-JmTQuSxOpkY0oCWt26PlSrZM38v0rkVC8M2bSpjiOU4y5OPLE1PD7mXFAlth5fSlgN-vp3ix_YgDPGpJ9l6H6NJmz5Taw_SVan6KDcOuq9FCqiES7OhLdGDIWKN_3b0a5kyYSsOn4rtfaDFuKsHzYNUkeCEWe_p59P9R6Anini9MvMO6Ds1M2W1fX3gckYtU0FhfIYwy5c"/>
+<span class="absolute top-2 right-2 px-1.5 py-0.5 rounded bg-surface/90 font-label-sm text-[10px] text-on-surface">PDF مميكن</span>
+</div>
+<div class="p-space-sm flex flex-col justify-between flex-1">
+<div>
+<span class="font-label-md text-label-md text-on-surface block truncate">السجل التجاري المميكن</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">حجم الملف: 2.4 ميجابايت</span>
+</div>
+<div class="flex items-center justify-between pt-2">
+<span class="text-secondary font-label-sm text-label-sm flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">verified</span> مطابق
+                  </span>
+<button class="w-7 h-7 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface hover:bg-primary-container hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Document 2: Owner National ID -->
+<div class="group relative bg-surface-container rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+<div class="h-28 w-full overflow-hidden relative bg-surface-container-high flex items-center justify-center">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Macro perspective of high-security national identity card chip and watermarks with Arabic typography in warm studio Mediterranean lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAk_GZYOy_dQLsPYx3GVcZOkSy6WTbZ-4ivQAwtTmTegvfx5ZVqLUzMcCfRvkPqdunchzryC9h7z4uF9FBDs7y7VOkeAWMIK2rrze3mpxDinxauzCIaJYQvVroHacyuBtWoWe1_BQGFXs5xptD0wGEdcGwwByI7Ueb27IEH6lDUanajC3c5MH_h1iflk9i_0E5K3R4ZXGSmsRMxMB6nEEl0WP0VK6SZNLGerpg_09U"/>
+<span class="absolute top-2 right-2 px-1.5 py-0.5 rounded bg-surface/90 font-label-sm text-[10px] text-on-surface">هوية المالك</span>
+</div>
+<div class="p-space-sm flex flex-col justify-between flex-1">
+<div>
+<span class="font-label-md text-label-md text-on-surface block truncate">الهوية الوطنية (الوجهين)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">الرقم القومي: 29408•••</span>
+</div>
+<div class="flex items-center justify-between pt-2">
+<span class="text-secondary font-label-sm text-label-sm flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">verified</span> سارية
+                  </span>
+<button class="w-7 h-7 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface hover:bg-primary-container hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Document 3: Tax Registration Certificate -->
+<div class="group relative bg-surface-container rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+<div class="h-28 w-full overflow-hidden relative bg-surface-container-high flex items-center justify-center">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Official tax certificate seal with embossed golden emblem and Arabic numerals in a modern clean corporate archive desk setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBu7qyUMG3senj71tJSvKv82-uW1duEZ3XOFaVrXgEIwNxLAWYMsb0q1UlvWJyCnLW0wHw_Zfe9hdXTmM63NR5_u1V06vtHnlNgJE3etfMapzv9q9NvDKhVkOOjh8xi6l272Gscnu84EApw-04l8BwO42Q-27wqDrFu-co5EiH8k_i_niYBGDugQ5YbrAWaL-YsXFhY5gm8pUCiPuP0L2I68OJoXanZOybws60FOYw"/>
+<span class="absolute top-2 right-2 px-1.5 py-0.5 rounded bg-surface/90 font-label-sm text-[10px] text-on-surface">شهادة التسجيل</span>
+</div>
+<div class="p-space-sm flex flex-col justify-between flex-1">
+<div>
+<span class="font-label-md text-label-md text-on-surface block truncate">شهادة التسجيل الضريبي</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">ضريبة القيمة المضافة</span>
+</div>
+<div class="flex items-center justify-between pt-2">
+<span class="text-secondary font-label-sm text-label-sm flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">verified</span> معتمدة
+                  </span>
+<button class="w-7 h-7 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface hover:bg-primary-container hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Verification Audit CTAs -->
+<div class="flex flex-wrap items-center justify-between gap-space-md pt-space-sm bg-surface-container-low p-space-md rounded-xl">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<span>باعتماد هذا المتجر سيتم تفعيل حساب الدفع عبر بوابة Stripe Connect فوراً.</span>
+</div>
+<div class="flex items-center gap-space-sm w-full md:w-auto">
+<!-- Reject Button -->
+<button class="flex-1 md:flex-initial px-space-md py-space-sm rounded-full bg-error-container text-error hover:brightness-95 font-label-lg text-label-lg transition-all flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[18px]">block</span>
+<span>رفض الطلب مع ذكر السبب</span>
+</button>
+<!-- Approve Button (Turquoise styling as requested) -->
+<button class="flex-1 md:flex-initial px-space-lg py-space-sm rounded-full bg-secondary text-on-secondary hover:brightness-110 active:scale-[0.98] font-label-lg text-label-lg transition-all flex items-center justify-center gap-1 shadow-[0_4px_16px_-2px_rgba(1,106,98,0.25)]">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span>اعتماد وتوثيق المتجر (Approve Seller)</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Quick Inspection Notes Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-2xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.04)] flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center mt-0.5">
+<span class="material-symbols-outlined text-[18px]">rate_review</span>
+</div>
+<div>
+<span class="font-label-md text-label-md text-on-surface">ملاحظات مراجع الامتثال القانوني (نورين):</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-0.5">
+              تمت مطابقة الاسم التجاري "دار كنعان للأزياء" مع رقم السجل 1049284 بالغرفة التجارية بالإسكندرية. الحساب البنكي باسم المؤسسة متطابق بنسبة 100%.
+            </p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">منذ 22 دقيقة</span>
+</div>
+</section>
+</div>
+</div>
+<script>
+  (function() {
+    // Interactive validation for Refund Amount
+    const amountInput = document.getElementById('refund-amount-input');
+    const errorBox = document.getElementById('refund-error-msg');
+    const submitBtn = document.getElementById('btn-submit-refund');
+    const btnFullAmount = document.getElementById('btn-full-amount');
+    const MAX_REFUND = 1430;
+
+    function validateAmount() {
+      const val = parseFloat(amountInput.value);
+      if (isNaN(val) || val > MAX_REFUND || val <= 0) {
+        errorBox.classList.remove('hidden');
+        errorBox.classList.add('flex');
+        amountInput.classList.add('bg-error-container', 'text-error');
+        submitBtn.disabled = true;
+        submitBtn.classList.add('opacity-50', 'cursor-not-allowed');
+      } else {
+        errorBox.classList.add('hidden');
+        errorBox.classList.remove('flex');
+        amountInput.classList.remove('bg-error-container', 'text-error');
+        submitBtn.disabled = false;
+        submitBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+      }
+    }
+
+    if (amountInput) {
+      amountInput.addEventListener('input', validateAmount);
+    }
+
+    if (btnFullAmount) {
+      btnFullAmount.addEventListener('click', function() {
+        amountInput.value = MAX_REFUND;
+        validateAmount();
+      });
+    }
+
+    // Auto-advance for MFA Fresh inputs
+    const mfaInputs = document.querySelectorAll('.mfa-input');
+    mfaInputs.forEach((input, index) => {
+      input.addEventListener('input', function() {
+        if (this.value.length === 1 && index < mfaInputs.length - 1) {
+          mfaInputs[index + 1].focus();
+        }
+      });
+      input.addEventListener('keydown', function(e) {
+        if (e.key === 'Backspace' && !this.value && index > 0) {
+          mfaInputs[index - 1].focus();
+        }
+      });
+    });
+
+    // Submit animation simulation
+    if (submitBtn) {
+      submitBtn.addEventListener('click', function() {
+        if (this.disabled) return;
+        const originalContent = this.innerHTML;
+        this.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span> جارٍ معالجة الاسترداد...';
+        this.disabled = true;
+        setTimeout(() => {
+          this.innerHTML = '<span class="material-symbols-outlined text-[18px]">done_all</span> تم الاسترداد بنجاح (1,430 ج.م)';
+          this.classList.remove('bg-primary-container');
+          this.classList.add('bg-secondary', 'text-on-secondary');
+        }, 1200);
+      });
+    }
+  })();
+</script></main></div></body></html>

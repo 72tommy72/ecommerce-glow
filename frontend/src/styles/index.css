@@ -1,0 +1,412 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===========================================================================
+   Theme tokens
+   ---------------------------------------------------------------------------
+   Every colour is a variable so a single class works in both themes. Swapping
+   the palette is then one attribute on <html> rather than a rewrite of every
+   component.
+   =========================================================================== */
+
+:root,
+html[data-theme="dark"] {
+    --c-background: #0E0E0E;
+    --c-surface: #0E0E0E;
+    --c-surface-dim: #0E0E0E;
+    --c-surface-bright: #242424;
+    --c-surface-container-lowest: #181818;
+    --c-surface-container-low: #151515;
+    --c-surface-container: #181818;
+    --c-surface-container-high: #1F1F1F;
+    --c-surface-container-highest: #242424;
+    --c-surface-variant: #1F1F1F;
+    --c-primary: #FFFFFF;
+    --c-on-primary: #0E0E0E;
+    --c-primary-container: #E8E8E8;
+    --c-on-primary-container: #D0D0D0;
+    --c-secondary: #D0D0D0;
+    --c-on-secondary: #0E0E0E;
+    --c-secondary-container: #242424;
+    --c-on-secondary-container: #D0D0D0;
+    --c-secondary-fixed-dim: #8A8A8A;
+    --c-on-background: #FFFFFF;
+    --c-on-surface: #FFFFFF;
+    --c-on-surface-variant: #D0D0D0;
+    --c-tertiary: #B08D57;
+    --c-on-tertiary: #111111;
+    --c-outline: #7A7A7A;
+    --c-outline-variant: #2A2A2A;
+    --c-inverse-surface: #FAF9F7;
+    --c-inverse-on-surface: #111111;
+    --c-inverse-primary: #666666;
+    --c-surface-tint: #B08D57;
+    --c-error: #F2B8B2;
+    --c-on-error: #4A140F;
+    --c-error-container: #5C1A14;
+    --c-on-error-container: #F7DDDA;
+    --c-accent: #B08D57;
+    --c-accent-fill: #B08D57;
+    --c-on-accent-fill: #111111;
+}
+
+html[data-theme="light"] {
+    --c-background: #FAF9F7;
+    --c-surface: #FAF9F7;
+    --c-surface-dim: #F2F0ED;
+    --c-surface-bright: #FFFFFF;
+    --c-surface-container-lowest: #FFFFFF;
+    --c-surface-container-low: #F7F5F2;
+    --c-surface-container: #F2F0ED;
+    --c-surface-container-high: #EDEAE6;
+    --c-surface-container-highest: #E8E5E0;
+    --c-surface-variant: #F2F0ED;
+    --c-primary: #111111;
+    --c-on-primary: #FAF9F7;
+    --c-primary-container: #111111;
+    --c-on-primary-container: #666666;
+    --c-secondary: #666666;
+    --c-on-secondary: #FAF9F7;
+    --c-secondary-container: #EDEAE6;
+    --c-on-secondary-container: #666666;
+    --c-secondary-fixed-dim: #B5B5B5;
+    --c-on-background: #111111;
+    --c-on-surface: #111111;
+    --c-on-surface-variant: #666666;
+    --c-tertiary: #B08D57;
+    --c-on-tertiary: #111111;
+    --c-outline: #9A9A9A;
+    --c-outline-variant: #E8E8E8;
+    --c-inverse-surface: #111111;
+    --c-inverse-on-surface: #FAF9F7;
+    --c-inverse-primary: #8A8A8A;
+    --c-surface-tint: #B08D57;
+    --c-error: #8A2A22;
+    --c-on-error: #FFFFFF;
+    --c-error-container: #F5E4E2;
+    --c-on-error-container: #6B1F19;
+    --c-accent: #896D41;
+    --c-accent-fill: #B08D57;
+    --c-on-accent-fill: #111111;
+}
+
+
+@layer base {
+    /* The Arabic face is applied by language, so one class set serves both
+       scripts and no component needs to know which is active. */
+    html[lang="ar"] body,
+    html[lang="ar"] input,
+    html[lang="ar"] textarea,
+    html[lang="ar"] select,
+    html[lang="ar"] button {
+        font-family: "IBM Plex Sans Arabic", "Inter", system-ui, sans-serif;
+    }
+
+    /* Arabic has no capital letters: uppercase does nothing to it, and the
+       wide tracking used for Latin micro-labels breaks the joined script. */
+    html[lang="ar"] .uppercase {
+        text-transform: none;
+    }
+
+    html[lang="ar"] .tracking-widest,
+    html[lang="ar"] .tracking-tighter,
+    html[lang="ar"] .tracking-tight {
+        letter-spacing: normal;
+    }
+
+    body {
+        background-color: var(--c-surface-container-low);
+        color: var(--c-on-surface);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    ::-webkit-scrollbar {
+        width: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: var(--c-surface-container-low);
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: var(--c-surface-variant);
+        border-radius: 10px;
+    }
+}
+
+/* Helpers taken from the Stitch export. They sit in the components layer so
+   Tailwind utilities can still override them. */
+@layer components {
+    .aspect-4-5 {
+        aspect-ratio: 4 / 5;
+    }
+
+    .editorial-border {
+        border: 1px solid var(--c-outline-variant);
+    }
+
+    .editorial-image-container {
+        aspect-ratio: 4 / 5;
+        overflow: hidden;
+        background-color: var(--c-surface-container);
+    }
+
+    .editorial-image-container img {
+        transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .editorial-image-container:hover img {
+        transform: scale(1.03);
+    }
+
+    .cart-table-row {
+        transition: background-color 0.2s ease;
+    }
+
+    .cart-table-row:hover {
+        background-color: var(--c-surface-container-low);
+    }
+
+    .order-step-line {
+        height: 1px;
+        background-color: var(--c-outline);
+        flex-grow: 1;
+    }
+
+    .order-step-line.active {
+        background-color: var(--c-primary);
+    }
+
+    .filter-content {
+        transition: max-height 0.3s ease-out, opacity 0.2s ease-out;
+        overflow: hidden;
+    }
+
+    .filter-collapsed {
+        max-height: 0 !important;
+        opacity: 0;
+    }
+
+    .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .material-symbols-outlined {
+        font-family: "Material Symbols Outlined";
+        font-weight: normal;
+        font-style: normal;
+        font-size: 24px;
+        line-height: 1;
+        letter-spacing: normal;
+        text-transform: none;
+        display: inline-block;
+        white-space: nowrap;
+        word-wrap: normal;
+        direction: ltr;
+        font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24;
+        vertical-align: middle;
+    }
+
+    .thin-spinner {
+        width: 28px;
+        height: 28px;
+        border: 1px solid var(--c-outline-variant);
+        border-top-color: var(--c-primary);
+        border-radius: 9999px;
+        animation: spin 0.9s linear infinite;
+        display: inline-block;
+    }
+
+    /* The admin export leans on these instead of Tailwind border utilities. */
+    .hairline {
+        border: 1px solid var(--c-outline-variant);
+    }
+
+    .hairline-b {
+        border-bottom: 1px solid var(--c-outline-variant);
+    }
+
+    .hairline-t {
+        border-top: 1px solid var(--c-outline-variant);
+    }
+
+    .hairline-border {
+        border: 1px solid var(--c-outline-variant);
+    }
+
+    .field-box {
+        width: 100%;
+        background-color: var(--c-surface-container-lowest);
+        border: 1px solid var(--c-outline-variant);
+        border-radius: 8px;
+        padding: 16px;
+        transition: border-color 0.2s;
+    }
+
+    .field-box:focus {
+        outline: none;
+        border-color: var(--c-primary);
+    }
+}
+
+@layer utilities {
+    .animate-marquee {
+        display: flex;
+        animation: marquee 30s linear infinite;
+    }
+
+    .animate-marquee:hover {
+        animation-play-state: paused;
+    }
+
+    .fade-in {
+        animation: fade-in 0.8s ease-out forwards;
+    }
+}
+
+@keyframes marquee {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Range slider — minimal track with a solid thumb */
+input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    background: transparent;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 2px;
+    background: var(--c-outline-variant);
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 12px;
+    width: 12px;
+    border-radius: 50%;
+    background: var(--c-primary);
+    margin-top: -5px;
+}
+
+input[type="range"]::-moz-range-track {
+    height: 2px;
+    background: var(--c-outline-variant);
+}
+
+input[type="range"]::-moz-range-thumb {
+    height: 12px;
+    width: 12px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--c-primary);
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ===========================================================================
+   Brand layer
+   =========================================================================== */
+
+@layer base {
+    /* Bodoni's thin strokes need optical sizing and real antialiasing or they
+       look broken at display sizes. */
+    h1, h2, h3 {
+        font-optical-sizing: auto;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    /* WCAG asks for a visible focus indicator; the design asks for no glow.
+       An offset outline in the ink colour satisfies both. */
+    :where(a, button, input, select, textarea, [tabindex]):focus-visible {
+        outline: 2px solid var(--c-primary);
+        outline-offset: 3px;
+    }
+
+    ::selection {
+        background: var(--c-accent-fill);
+        color: var(--c-on-accent-fill);
+    }
+}
+
+@layer components {
+    /* Champagne is a signature, not a UI colour: it underlines rather than
+       fills, so it never has to carry text contrast on its own. */
+    .accent-rule {
+        border-bottom: 1px solid var(--c-accent);
+        padding-bottom: 2px;
+    }
+
+    .badge-premium {
+        background: var(--c-accent-fill);
+        color: var(--c-on-accent-fill);
+        font-size: 10px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        padding: 4px 8px;
+    }
+
+    /* Fashion photography earns a slow, small move. Anything faster reads as a
+       web app rather than a lookbook. */
+    .hover-zoom img {
+        transition: transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .hover-zoom:hover img {
+        transform: scale(1.03);
+    }
+
+    .rise {
+        animation: rise 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+}
+
+@keyframes rise {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* Motion is decoration here; anyone who has asked for less should get none. */
+@media (prefers-reduced-motion: reduce) {
+    .rise,
+    .hover-zoom img {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
+    }
+}

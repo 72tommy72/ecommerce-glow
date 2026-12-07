@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;font-family:'IBM Plex Sans Arabic','Plus Jakarta Sans',sans-serif;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;display:inline-block;vertical-align:middle;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-primary-fixed":"#380c00","on-secondary-fixed-variant":"#00504a","primary-fixed":"#ffdbcf","on-error":"#ffffff","on-surface-variant":"#57423b","primary-fixed-dim":"#ffb59c","on-secondary":"#ffffff","primary-container":"#ff7f50","on-secondary-container":"#0c6f66","tertiary":"#705d00","outline-variant":"#dec0b6","tertiary-fixed-dim":"#e9c400","on-primary-container":"#6c2000","secondary-fixed":"#a0f1e7","on-secondary-fixed":"#00201d","error":"#ba1a1a","secondary-fixed-dim":"#84d5cb","on-surface":"#281812","surface":"#fff8f6","on-tertiary-fixed-variant":"#544600","surface-tint":"#a43c12","surface-container-high":"#ffe2d9","inverse-surface":"#3f2c26","on-tertiary-fixed":"#221b00","surface-bright":"#fff8f6","inverse-on-surface":"#ffede8","surface-container-highest":"#fbdcd2","secondary-container":"#9deee4","inverse-primary":"#ffb59c","outline":"#8b7169","surface-container-lowest":"#ffffff","secondary":"#016a62","surface-variant":"#fbdcd2","surface-container-low":"#fff1ec","on-tertiary-container":"#463900","on-tertiary":"#ffffff","primary":"#a43c12","surface-container":"#ffe9e3","on-error-container":"#93000a","error-container":"#ffdad6","background":"#fff8f6","on-background":"#281812","on-primary-fixed-variant":"#822800","tertiary-container":"#c1a200","surface-dim":"#f2d3ca","on-primary":"#ffffff","tertiary-fixed":"#ffe16e"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter-mobile":"0.75rem","space-xl":"2rem","space-xs":"0.25rem","space-lg":"1.5rem","gutter":"1rem","margin":"1.5rem","margin-mobile":"1rem","space-md":"1rem","space-sm":"0.5rem"},"fontFamily":{"label-sm":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"]},"fontSize":{"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"700"}],"headline-lg":["26px",{"lineHeight":"38px","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"26px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"display-lg":["34px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"800"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"22px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","fontWeight":"600"}],"headline-sm":["18px",{"lineHeight":"26px","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"30px","fontWeight":"700"}]}}}};</script></head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen"><aside class="fixed right-0 top-0 h-screen w-72 bg-surface-container-low z-50 flex flex-col justify-between shadow-[0_4px_24px_-4px_rgba(164,60,18,0.06)]"><div class="flex flex-col flex-1 min-h-0"><div class="h-20 px-space-lg flex items-center justify-between border-b border-surface-container-high/40"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary flex items-center justify-center shadow-[0_4px_16px_-2px_rgba(164,60,18,0.25)]"><span class="material-symbols-outlined text-[24px]">shield_with_house</span></div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-on-surface font-extrabold tracking-tight">GLOW</span><span class="px-space-xs py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">ADMIN</span></div><span class="font-label-sm text-label-sm text-on-surface-variant">الإدارة المركزية الموحدة</span></div></div><div class="w-2.5 h-2.5 rounded-full bg-secondary ring-4 ring-secondary-fixed/50 animate-pulse" title="النظام متصل"></div></div><div class="px-space-md py-space-sm"><div class="p-space-sm rounded-xl bg-surface-container flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary text-[18px]">verified</span><span class="font-label-sm text-label-sm text-on-surface font-bold">الأنظمة متصلة ومستقرة</span></div><span class="font-label-sm text-label-sm text-secondary font-bold">99.98%</span></div></div><nav class="flex-1 px-space-md py-space-xs overflow-y-auto space-y-1" data-active-classes="bg-primary-container text-on-primary font-bold shadow-[0_4px_16px_-2px_rgba(164,60,18,0.2)]"><a class="flex items-center justify-between px-space-md py-2.5 rounded-xl font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="dashboard" href="#"><span>لوحة التحكم المركزية</span></a><a class="flex items-center justify-between px-space-md py-2.5 rounded-xl font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="orders" href="#"><span>الطلبات والعمليات</span></a><a class="flex items-center justify-between px-space-md py-2.5 rounded-xl font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="returns" href="#"><span>المرتجعات والاستبدال</span></a><div class="space-y-1"><a class="flex items-center justify-between px-space-md py-2.5 rounded-xl font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="catalogue" href="#"><span>المنتجات والكتالوج</span></a><div class="pr-space-md space-y-1"><a class="flex items-center justify-between px-space-md py-2 rounded-lg font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all duration-200" data-path="product-moderation" href="#"><span>مراجعة واعتماد المنتجات</span></a><a class="flex items-center justify-between px-space-md py-2 rounded-lg font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all duration-200" data-path="category-tree" href="#"><span>إدارة شجرة الأقسام والتصنيفات</span></a><a class="flex items-center justify-between px-space-md py-2 rounded-lg font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all duration-200" data-path="brands-and-tax" href="#"><span>إدارة الماركات والضرائب</span></a></div></div><div class="space-y-1"><a class="flex items-center justify-between px-space-md py-2.5 rounded-xl font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="sellers" href="#"><span>البائعين والمتاجر</span></a><div class="pr-space-md space-y-1"><a class="flex items-center justify-between px-space-md py-2 rounded-lg font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all duration-200" data-path="sellers-directory" href="#"><span>دليل البائعين والعمولات</span></a></div></div><a class="flex items-center justify-between px-space-md py-2.5 rounded-xl font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="customers" href="#"><span>العميلات والمتسوقين</span></a><a class="flex items-center justify-between px-space-md py-2.5 rounded-xl font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="finance-and-payouts" href="#"><span>المدفوعات والمالية</span></a><a class="flex items-center justify-between px-space-md py-2.5 rounded-xl font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="content-and-marketing" href="#"><span>المحتوى والتسويق</span></a><a class="flex items-center justify-between px-space-md py-2.5 rounded-xl font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="staff-and-rbac" href="#"><span>الصلاحيات والمشرفين</span></a><a class="flex items-center justify-between px-space-md py-2.5 rounded-xl font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="settings" href="#"><span>الإعدادات المتقدمة</span></a></nav></div><div class="p-space-md space-y-space-sm border-t border-surface-container-high/40"><div class="p-space-sm rounded-xl bg-surface-container-lowest/80 shadow-[0_4px_16px_-2px_rgba(164,60,18,0.04)] flex flex-col gap-1"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm text-on-surface-variant">استهلاك الخوادم (Cairo-1)</span><span class="font-label-sm text-label-sm text-primary font-bold">18%</span></div><div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden"><div class="w-[18%] h-full bg-secondary rounded-full"></div></div></div><div class="flex items-center justify-between gap-space-xs pt-1"><button class="flex-1 flex items-center justify-center gap-space-xs py-2 px-space-sm rounded-xl font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" type="button"><span class="material-symbols-outlined text-[18px]">help_outline</span><span>الدعم والمساعدة</span></button><button class="w-9 h-9 rounded-xl flex items-center justify-center text-error hover:bg-error-container hover:text-on-error-container transition-all" title="تسجيل الخروج" type="button"><span class="material-symbols-outlined text-[20px]">logout</span></button></div></div></aside><div class="pr-72"><header class="fixed top-0 right-72 left-0 h-20 bg-surface/85 backdrop-blur-xl z-40 shadow-[0_1px_12px_rgba(164,60,18,0.04)]"><div class="h-20 w-full px-space-lg flex items-center justify-between gap-space-lg"><div class="flex-1 max-w-xl"><div class="relative flex items-center"><span class="material-symbols-outlined absolute right-space-md text-on-surface-variant text-[20px] pointer-events-none">search</span><input class="w-full h-11 pr-11 pl-16 rounded-full bg-surface-container-low text-on-surface placeholder:text-on-surface-variant font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" placeholder="بحث برقم الطلب، اسم العميل، التاجر، كود SKU..." type="text"/><div class="absolute left-space-sm flex items-center gap-0.5 px-2 py-1 rounded-lg bg-surface-container-lowest shadow-sm text-on-surface-variant font-label-sm text-label-sm pointer-events-none"><span class="text-[11px]">⌘</span><span>K</span></div></div></div><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-space-xs px-3 py-1.5 rounded-full bg-surface-container-low"><span class="w-2 h-2 rounded-full bg-tertiary-container"></span><span class="font-label-sm text-label-sm text-on-surface-variant">بيئة الإنتاج • صيف 2025</span></div><button class="h-10 px-3.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md flex items-center gap-space-xs shadow-[0_4px_16px_-2px_rgba(164,60,18,0.25)] hover:scale-[1.02] active:scale-[0.98] transition-all" type="button"><span class="material-symbols-outlined text-[18px]">add</span><span>إجراء سريع</span></button><button class="relative w-10 h-10 rounded-full bg-surface-container-low text-on-surface flex items-center justify-center hover:bg-surface-container transition-colors" title="تنبيهات النظام" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-4 h-4 rounded-full bg-primary-container text-on-primary font-label-sm text-[10px] flex items-center justify-center font-bold ring-2 ring-surface">3</span></button><div class="h-6 w-px bg-surface-container-high"></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="flex flex-col text-left"><div class="flex items-center justify-end gap-space-xs"><span class="font-label-md text-label-md text-on-surface font-bold">م. أحمد كمال</span><span class="px-1.5 py-0.2 rounded bg-primary-fixed text-on-primary-fixed font-label-sm text-[10px] font-bold">SUPER</span></div><span class="font-label-sm text-label-sm text-on-surface-variant">مدير العميلات والنظام</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="relative pt-20 w-full min-h-screen bg-surface px-space-lg py-space-lg"><div class="flex flex-col w-full gap-space-lg">
+<!-- 1. Breadcrumbs, Header & Top Global Actions -->
+<div class="flex flex-col md:flex-row md:items-center md:justify-between gap-space-md">
+<div class="flex flex-col gap-1">
+<nav class="flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant">
+<span class="hover:text-primary transition-colors cursor-pointer">الإدارة المركزية</span>
+<span class="material-symbols-outlined text-[14px]">chevron_left</span>
+<span class="hover:text-primary transition-colors cursor-pointer">الكتالوج والتصنيفات</span>
+<span class="material-symbols-outlined text-[14px]">chevron_left</span>
+<span class="text-primary font-bold">شجرة الأقسام</span>
+</nav>
+<div class="flex items-center gap-space-sm mt-0.5">
+<h1 class="font-headline-lg text-headline-lg text-on-surface font-extrabold tracking-tight">
+          إدارة شجرة الأقسام والتصنيفات
+        </h1>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">
+          مستويات نشطة (v2.4)
+        </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-2xl">
+        تنظيم الهيكل الهرمي للشجرة وتنسيق مستويات التصفح لتطبيق Glow والمتجر الإلكتروني، مع إدارة خصائص الفلترة وسمات تحسين محركات البحث SEO.
+      </p>
+</div>
+<!-- Global CTA Buttons -->
+<div class="flex items-center gap-space-sm flex-shrink-0">
+<button class="h-11 px-space-md rounded-full bg-secondary text-on-secondary font-label-md text-label-md flex items-center gap-space-xs shadow-sm hover:opacity-95 active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">swap_vert</span>
+<span>إعادة ترتيب الأقسام وحفظ التسلسل</span>
+</button>
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary font-label-md text-label-md flex items-center gap-space-xs shadow-md shadow-primary-container/20 hover:scale-[1.02] active:scale-[0.98] transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+<span>إضافة قسم رئيسي جديد</span>
+</button>
+</div>
+</div>
+<!-- 2. Master Split-Pane Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- RIGHT PANE: Interactive Multi-Level Taxonomy Tree (5 Columns) -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Tree Controls & Filter Card -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs text-on-surface font-headline-sm text-headline-sm font-bold">
+<span class="material-symbols-outlined text-primary text-[22px]">account_tree</span>
+<span>هيكل التصنيفات</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-[11px]">4 أقسام رئيسية</span>
+</div>
+<div class="flex items-center gap-1">
+<button class="h-8 px-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1 transition-all" id="expandAllBtn" title="توسيع كافة المستويات" type="button">
+<span class="material-symbols-outlined text-[16px]">unfold_more</span>
+<span>توسيع</span>
+</button>
+<button class="h-8 px-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1 transition-all" id="collapseAllBtn" title="طي كافة المستويات" type="button">
+<span class="material-symbols-outlined text-[16px]">unfold_less</span>
+<span>طي</span>
+</button>
+</div>
+</div>
+<!-- Quick Tree Search -->
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute right-3 text-on-surface-variant text-[18px] pointer-events-none">search</span>
+<input class="w-full h-10 pr-9 pl-4 rounded-xl bg-surface-container-low text-on-surface placeholder:text-on-surface-variant font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest transition-all" placeholder="تصفية شجرة التصنيفات أو الـ SKU..." type="text"/>
+</div>
+</div>
+<!-- Tree Nodes Canvas -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm flex flex-col gap-2 min-h-[640px]">
+<!-- Root 1: أزياء الصيف والريزورت (Expanded) -->
+<div class="flex flex-col gap-1.5 group/node">
+<!-- Main Level Item -->
+<div class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all cursor-pointer">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant cursor-grab text-[18px] opacity-40 group-hover/node:opacity-100">drag_indicator</span>
+<button class="w-6 h-6 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+<div class="w-8 h-8 rounded-lg bg-primary-fixed/60 flex items-center justify-center text-on-primary-fixed text-[16px]">
+                👗
+              </div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md text-on-surface font-bold truncate">أزياء الصيف والريزورت</span>
+<span class="px-1.5 py-0.2 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-[10px]">نشط</span>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant">1,240 منتجاً متاحاً</span>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-primary flex items-center justify-center transition-all" title="إضافة قسم فرعي" type="button">
+<span class="material-symbols-outlined text-[16px]">add_circle</span>
+</button>
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-secondary flex items-center justify-center transition-all" title="تعديل" type="button">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+</button>
+</div>
+</div>
+<!-- Level 1 Sub-nodes Container -->
+<div class="pr-6 flex flex-col gap-1.5">
+<!-- Sub-Level 1: فساتين الكتان الصيفية (SELECTED STATE) -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between p-2.5 rounded-xl bg-primary-fixed/20 shadow-sm transition-all cursor-pointer">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-primary cursor-grab text-[18px]">drag_indicator</span>
+<button class="w-5 h-5 rounded-md bg-primary-container text-on-primary flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[14px]">expand_more</span>
+</button>
+<span class="material-symbols-outlined text-primary text-[18px]">styler</span>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md text-primary font-extrabold truncate">فساتين الكتان الصيفية</span>
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse" title="قيد التعديل الآن"></span>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant">480 منتجاً • مستوى 1</span>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<span class="px-2 py-0.5 rounded-full bg-primary text-on-primary font-label-sm text-[10px] font-bold">محدد</span>
+<button class="w-7 h-7 rounded-lg bg-surface-container-lowest text-primary hover:bg-primary-container hover:text-on-primary flex items-center justify-center transition-all" title="إضافة قسم فرعي هنا" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+<!-- Level 2 Sub-nodes -->
+<div class="pr-7 flex flex-col gap-1">
+<!-- Level 2: فساتين بوهو ماكسي -->
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-lowest hover:bg-surface-container-low transition-all">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-[16px] opacity-40">drag_indicator</span>
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+<span class="font-label-md text-label-md text-on-surface">فساتين بوهو ماكسي</span>
+<span class="text-on-surface-variant text-[11px] font-body-sm">(180)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-[16px]" title="مرئي">visibility</span>
+<button class="w-6 h-6 rounded flex items-center justify-center text-on-surface-variant hover:text-on-surface" type="button">
+<span class="material-symbols-outlined text-[14px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Level 2: فساتين قصيرة وشاطئية -->
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-lowest hover:bg-surface-container-low transition-all">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-[16px] opacity-40">drag_indicator</span>
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+<span class="font-label-md text-label-md text-on-surface">فساتين قصيرة وشاطئية</span>
+<span class="text-on-surface-variant text-[11px] font-body-sm">(300)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-[16px]" title="مرئي">visibility</span>
+<button class="w-6 h-6 rounded flex items-center justify-center text-on-surface-variant hover:text-on-surface" type="button">
+<span class="material-symbols-outlined text-[14px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Sub-Level 1: قفاطين وعبايات الشاطئ -->
+<div class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container-lowest hover:bg-surface-container-low transition-all cursor-pointer">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant cursor-grab text-[18px] opacity-40">drag_indicator</span>
+<span class="w-4 h-4 rounded flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px]">chevron_left</span>
+</span>
+<span class="font-label-md text-label-md text-on-surface truncate">قفاطين وعبايات الشاطئ</span>
+<span class="text-on-surface-variant text-[11px] font-body-sm">(320 منتجاً)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-[16px]">visibility</span>
+<button class="w-6 h-6 rounded flex items-center justify-center text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[14px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Sub-Level 1: أطقم الشاطئ القطنية -->
+<div class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container-lowest hover:bg-surface-container-low transition-all cursor-pointer">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant cursor-grab text-[18px] opacity-40">drag_indicator</span>
+<span class="w-4 h-4 rounded flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px]">chevron_left</span>
+</span>
+<span class="font-label-md text-label-md text-on-surface truncate">أطقم الشاطئ القطنية</span>
+<span class="text-on-surface-variant text-[11px] font-body-sm">(440 منتجاً)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-[16px]">visibility</span>
+<button class="w-6 h-6 rounded flex items-center justify-center text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[14px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Root 2: مستحضرات التسمير والعناية -->
+<div class="flex flex-col gap-1 group/node">
+<div class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all cursor-pointer">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant cursor-grab text-[18px] opacity-40 group-hover/node:opacity-100">drag_indicator</span>
+<button class="w-6 h-6 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[16px]">chevron_left</span>
+</button>
+<div class="w-8 h-8 rounded-lg bg-tertiary-fixed/60 flex items-center justify-center text-on-tertiary-fixed text-[16px]">
+                🧴
+              </div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md text-on-surface font-bold truncate">مستحضرات التسمير والعناية</span>
+<span class="px-1.5 py-0.2 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-[10px]">نشط</span>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant">650 منتجاً • 3 أقسام فرعية</span>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container text-on-surface-variant flex items-center justify-center transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">add_circle</span>
+</button>
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container text-on-surface-variant flex items-center justify-center transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Root 3: حقائب وإكسسوارات البحر -->
+<div class="flex flex-col gap-1 group/node">
+<div class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all cursor-pointer">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant cursor-grab text-[18px] opacity-40 group-hover/node:opacity-100">drag_indicator</span>
+<button class="w-6 h-6 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[16px]">chevron_left</span>
+</button>
+<div class="w-8 h-8 rounded-lg bg-secondary-fixed/60 flex items-center justify-center text-on-secondary-fixed text-[16px]">
+                👜
+              </div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md text-on-surface font-bold truncate">حقائب وإكسسوارات البحر</span>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant">380 منتجاً</span>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container text-on-surface-variant flex items-center justify-center transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">add_circle</span>
+</button>
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container text-on-surface-variant flex items-center justify-center transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Root 4: الصنادل والأحذية الشاطئية -->
+<div class="flex flex-col gap-1 group/node">
+<div class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all cursor-pointer">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant cursor-grab text-[18px] opacity-40 group-hover/node:opacity-100">drag_indicator</span>
+<button class="w-6 h-6 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[16px]">chevron_left</span>
+</button>
+<div class="w-8 h-8 rounded-lg bg-primary-fixed-dim/60 flex items-center justify-center text-on-primary-fixed text-[16px]">
+                👡
+              </div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md text-on-surface font-bold truncate">الصنادل والأحذية الشاطئية</span>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant">210 منتجاً</span>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container text-on-surface-variant flex items-center justify-center transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">add_circle</span>
+</button>
+<button class="w-7 h-7 rounded-lg hover:bg-surface-container text-on-surface-variant flex items-center justify-center transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Tree Footer Stat -->
+<div class="mt-auto pt-space-md border-t border-surface-container-high/40 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>إجمالي الأصناف المصنفة: 2,480</span>
+<span class="text-secondary font-bold">100% متطابقة مع الكتالوج</span>
+</div>
+</div>
+</div>
+<!-- LEFT PANE: Selected Category Editor (7 Columns) -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- Editor Header & Hierarchy Indicator Card -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-2xl bg-primary-container text-on-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[26px]">edit_note</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<h2 class="font-headline-md text-headline-md text-on-surface font-extrabold">محرر القسم: فساتين الكتان الصيفية</h2>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-[11px] font-bold">معرف: #CAT-408</span>
+</div>
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant mt-0.5">
+<span>مستوى فرعي (Level 1) تابع لـ:</span>
+<span class="px-2 py-0.5 rounded-lg bg-surface-container font-bold text-primary">👗 أزياء الصيف والريزورت</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-3 py-1 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>تحديث تلقائي مفعل</span>
+</span>
+</div>
+</div>
+</div>
+<!-- Main Form Container -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm flex flex-col gap-space-xl">
+<!-- Section A: Basic Names & Slug -->
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center gap-2 border-b border-surface-container-high/40 pb-2">
+<span class="material-symbols-outlined text-primary text-[20px]">badge</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">البيانات التعريفية والروابط</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Arabic Name -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-bold flex items-center justify-between">
+<span>اسم القسم بالعربية</span>
+<span class="text-primary text-[11px]">مطلوب *</span>
+</label>
+<input class="w-full h-11 px-space-md rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container transition-all" type="text" value="فساتين الكتان الصيفية"/>
+<span class="font-body-sm text-[11px] text-on-surface-variant">الاسم كما يظهر للمتسوق في القوائم الرئيسية.</span>
+</div>
+<!-- English Name -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-bold flex items-center justify-between">
+<span>اسم القسم بالإنجليزية (English)</span>
+<span class="text-primary text-[11px]">مطلوب *</span>
+</label>
+<input class="w-full h-11 px-space-md rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container transition-all text-left" dir="ltr" type="text" value="Summer Linen Dresses"/>
+<span class="font-body-sm text-[11px] text-on-surface-variant">الاسم المستخدم عند تفعيل اللغة الإنجليزية.</span>
+</div>
+</div>
+<!-- Slug / Canonical URL -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-bold">المعرف اللطيف للرابط (Slug)</label>
+<div class="flex items-center rounded-xl bg-surface-container-low overflow-hidden focus-within:ring-2 focus-within:ring-primary-container">
+<span class="px-space-md py-2.5 bg-surface-container text-on-surface-variant font-label-sm text-label-sm select-none" dir="ltr">glow.eg/c/summer-resortwear/</span>
+<input class="w-full h-11 px-space-md bg-transparent text-on-surface font-body-md text-body-md focus:outline-none text-left" dir="ltr" type="text" value="summer-linen-dresses"/>
+<button class="px-space-md text-primary hover:text-on-surface transition-colors flex items-center justify-center" title="معاينة الرابط المباشر" type="button">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+</div>
+</div>
+<!-- Toggles for Visibility -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md pt-2">
+<!-- Toggle 1: Nav Bar -->
+<div class="flex items-center justify-between p-space-md rounded-xl bg-surface-container-low">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md text-on-surface font-bold">شريط التصفح العلوي</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">إظهار الرابط في القائمة الرئيسية للتطبيق والموقع.</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:right-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Toggle 2: Home Page Banner -->
+<div class="flex items-center justify-between p-space-md rounded-xl bg-surface-container-low">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md text-on-surface font-bold">الصفحة الرئيسية وبانر الموسم</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">إدراج القسم ضمن استكشافات صيف 2025 المميزة.</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:right-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+</div>
+</div>
+<!-- Section B: Icon & Hero Banner Assets -->
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center gap-2 border-b border-surface-container-high/40 pb-2">
+<span class="material-symbols-outlined text-primary text-[20px]">photo_library</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">الهوية البصرية والغلاف (Assets)</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md items-center">
+<!-- Category Icon Upload (3 cols) -->
+<div class="md:col-span-4 flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface font-bold">أيقونة القسم (SVG/Vector)</label>
+<div class="flex flex-col items-center justify-center p-space-md rounded-2xl bg-surface-container-low border-2 border-dashed border-outline-variant hover:border-primary-container transition-all cursor-pointer text-center group">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-lowest flex items-center justify-center text-primary shadow-sm group-hover:scale-105 transition-all mb-2">
+<span class="material-symbols-outlined text-[30px]">dry_cleaning</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface font-bold">تغيير الأيقونة</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant">SVG, PNG حتى 2 ميجابايت</span>
+</div>
+</div>
+<!-- Hero Banner 16:9 Upload (8 cols) -->
+<div class="md:col-span-8 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface font-bold">بانر الترويسة الصيفي (Summer Hero Banner)</label>
+<span class="font-label-sm text-[11px] text-on-surface-variant">النسبة الموصى بها 16:9</span>
+</div>
+<div class="relative w-full h-36 rounded-2xl overflow-hidden group shadow-sm">
+<!-- Rich placeholder image with strict required data-alt -->
+<img class="w-full h-full object-cover" data-alt="Sunlit Mediterranean editorial fashion banner featuring elegant models in breezy white and beige linen resort dresses against whitewashed terracotta walls with turquoise seaside lighting and warm coral accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpnUk2mXGxTfHuFqrHk_yV1HTsJuk4qL0_SKzdYH_v1dvuRUFmBfaWiZu3hTLJLA5nTX6ro0-vIRelYaCWmuLcB9LuHBOci_wC8bKSY4vzoF4sUpHKvsOJajbbL8lj0UwsuAGGhNwer0xFQ6_VBgKE8Nusm3buj8X-Dovr23QnsRuMf8r5I3HfNdgG-uMH18IKthyTrYP2QkrHasiFNPPnlRld-dQbi6kCYEDYB1I"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent flex items-end justify-between p-space-md">
+<div class="flex flex-col text-on-error">
+<span class="font-label-md text-label-md font-bold">غلاف الموسم: تشكيلة الكتان الساحلية 2025</span>
+<span class="font-body-sm text-[11px] opacity-90">1920×1080 بكسل • تم الرفع بواسطة الإشراف</span>
+</div>
+<button class="h-8 px-3 rounded-lg bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-label-sm text-label-sm flex items-center gap-1 hover:bg-surface-container-lowest transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">crop</span>
+<span>ضبط الإطار</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section C: SEO & Discovery Settings -->
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center gap-2 border-b border-surface-container-high/40 pb-2">
+<span class="material-symbols-outlined text-primary text-[20px]">travel_explore</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">تحسين محركات البحث والكلمات المفتاحية (SEO)</h3>
+</div>
+<!-- Meta Title -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface font-bold">عنوان الميتا (Meta Title)</label>
+<span class="font-label-sm text-label-sm text-secondary font-bold">42 / 60 حرفاً</span>
+</div>
+<input class="w-full h-11 px-space-md rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container transition-all" type="text" value="فساتين كتان صيفية فاخرة | متجر Glow مصر"/>
+</div>
+<!-- Meta Description -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface font-bold">وصف الميتا (Meta Description)</label>
+<span class="font-label-sm text-label-sm text-secondary font-bold">128 / 160 حرفاً</span>
+</div>
+<textarea class="w-full p-space-md rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container transition-all resize-none" rows="2">اكتشفي تشكيلة فساتين الكتان الطبيعية الأنيقة لصيف 2025 في الساحل الشمالي والإسكندرية. تصاميم بوهو ماكسي وعصرية بأقمشة قطنية مصرية فاخرة وباردة.</textarea>
+</div>
+<!-- Internal Tags Chips -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-bold">الكلمات الدلالية ومحركات البحث الداخلية (Search Tags)</label>
+<div class="flex flex-wrap items-center gap-2 p-2.5 rounded-xl bg-surface-container-low">
+<span class="px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm flex items-center gap-1 shadow-sm">
+<span>كتان طبيعي</span>
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant hover:text-error cursor-pointer">close</span>
+</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm flex items-center gap-1 shadow-sm">
+<span>صيف 2025</span>
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant hover:text-error cursor-pointer">close</span>
+</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm flex items-center gap-1 shadow-sm">
+<span>ريزورت وير</span>
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant hover:text-error cursor-pointer">close</span>
+</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm flex items-center gap-1 shadow-sm">
+<span>هاسيندا ومراسي</span>
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant hover:text-error cursor-pointer">close</span>
+</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm flex items-center gap-1 shadow-sm">
+<span>بوهو ستايل</span>
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant hover:text-error cursor-pointer">close</span>
+</span>
+<button class="h-7 px-2.5 rounded-full bg-primary-fixed text-on-primary-fixed hover:bg-primary-container hover:text-on-primary font-label-sm text-label-sm flex items-center gap-1 transition-all" type="button">
+<span class="material-symbols-outlined text-[14px]">add</span>
+<span>إضافة وسم</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Section D: Category Filter Attributes & Facets -->
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between border-b border-surface-container-high/40 pb-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">tune</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">خصائص الفلترة المخصصة للقسم (Facets &amp; Filters)</h3>
+</div>
+<button class="h-8 px-3 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm flex items-center gap-1 hover:opacity-90 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span>إضافة خاصية تصفية جديدة</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm">
+<!-- Attribute 1: Sizes -->
+<div class="p-space-md rounded-2xl bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-bold">المقاس (Size)</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-[10px]">متعدد الخيارات</span>
+</div>
+<div class="flex flex-wrap gap-1 mt-1">
+<span class="px-2 py-0.5 rounded-md bg-surface-container-lowest font-label-sm text-[11px] text-on-surface">XS</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-lowest font-label-sm text-[11px] text-on-surface">S</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-lowest font-label-sm text-[11px] text-on-surface">M</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-lowest font-label-sm text-[11px] text-on-surface">L</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-lowest font-label-sm text-[11px] text-on-surface">XL</span>
+</div>
+</div>
+<!-- Attribute 2: Fabric -->
+<div class="p-space-md rounded-2xl bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-bold">نوع الخامة (Fabric)</span>
+<span class="px-1.5 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-label-sm text-[10px]">ميزة رئيسية</span>
+</div>
+<div class="flex flex-wrap gap-1 mt-1">
+<span class="px-2 py-0.5 rounded-md bg-primary-fixed text-on-primary-fixed font-label-sm text-[11px]">كتان مصري 100%</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-lowest font-label-sm text-[11px] text-on-surface">مخلوط صيفي</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-lowest font-label-sm text-[11px] text-on-surface">حرير مغسول</span>
+</div>
+</div>
+<!-- Attribute 3: Occasion -->
+<div class="p-space-md rounded-2xl bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-bold">المناسبة (Occasion)</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-[10px]">تصفية نمط</span>
+</div>
+<div class="flex flex-wrap gap-1 mt-1">
+<span class="px-2 py-0.5 rounded-md bg-surface-container-lowest font-label-sm text-[11px] text-on-surface">شاطئ وصباحي</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-lowest font-label-sm text-[11px] text-on-surface">سهرة ساحلية</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-lowest font-label-sm text-[11px] text-on-surface">برانش ريزورت</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section E: Safety Warning Banner & Action Buttons -->
+<div class="flex flex-col gap-space-md pt-space-xs">
+<!-- Safety Warning Banner -->
+<div class="p-space-md rounded-2xl bg-error-container text-on-error-container flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-[24px] text-error flex-shrink-0 mt-0.5">warning</span>
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md font-extrabold text-error">حماية الكتالوج وتفادي أخطاء الروابط (404 Prevention):</span>
+<p class="font-body-sm text-body-sm leading-relaxed">
+                هذا القسم يحتوي على <span class="font-bold underline">480 منتجاً نشطاً</span> معروضاً للمتسوقين عبر تطبيق الهاتف والمتجر. لا يمكن حذف هذا القسم نهائياً إلا بعد نقل المنتجات لقسم بديل، أو تحويله إلى حالة "أرشيف موسمي" لتجنب كسر الروابط وفقدان ترتيب محركات البحث.
+              </p>
+</div>
+</div>
+<!-- Bottom Action Buttons Strip -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-md pt-2 border-t border-surface-container-high/40">
+<div class="flex items-center gap-space-sm w-full sm:w-auto">
+<button class="flex-1 sm:flex-none h-12 px-space-xl rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-xs shadow-md shadow-primary-container/20 hover:scale-[1.02] active:scale-[0.98] transition-all" id="saveCategoryBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">check</span>
+<span>حفظ تغييرات القسم</span>
+</button>
+<button class="h-12 px-space-lg rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-all" type="button">
+                إلغاء التعديل
+              </button>
+</div>
+<button class="w-full sm:w-auto h-12 px-space-md rounded-full bg-error-container/60 hover:bg-error-container text-error font-label-md text-label-md flex items-center justify-center gap-space-xs transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">archive</span>
+<span>نقل المنتجات وأرشفة القسم</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Toast Notification Modal Trigger (Interactive Micro-Interaction) -->
+<div class="fixed bottom-6 left-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none" id="saveFeedback">
+<div class="bg-inverse-surface text-inverse-on-surface px-space-lg py-space-sm rounded-2xl shadow-xl flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary-fixed text-[22px]">check_circle</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold">تم حفظ تعديلات التصنيف بنجاح!</span>
+<span class="font-body-sm text-[11px] text-inverse-on-surface/80">تم تحديث بيانات "فساتين الكتان الصيفية" في شجرة الموقع.</span>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple micro-interactions for expanding, collapsing, and save feedback
+  const saveBtn = document.getElementById('saveCategoryBtn');
+  const toast = document.getElementById('saveFeedback');
+  if (saveBtn && toast) {
+    saveBtn.addEventListener('click', () => {
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+      setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 3500);
+    });
+  }
+
+  const expandAllBtn = document.getElementById('expandAllBtn');
+  const collapseAllBtn = document.getElementById('collapseAllBtn');
+  if (expandAllBtn && collapseAllBtn) {
+    expandAllBtn.addEventListener('click', () => {
+      expandAllBtn.classList.add('bg-primary', 'text-on-primary');
+      collapseAllBtn.classList.remove('bg-primary', 'text-on-primary');
+    });
+    collapseAllBtn.addEventListener('click', () => {
+      collapseAllBtn.classList.add('bg-primary', 'text-on-primary');
+      expandAllBtn.classList.remove('bg-primary', 'text-on-primary');
+    });
+  }
+</script></main></div></body></html>

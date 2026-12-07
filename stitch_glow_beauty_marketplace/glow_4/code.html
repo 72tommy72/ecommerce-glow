@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "surface-container": "#ffe9e3",
+          "background": "#fff8f6",
+          "on-tertiary": "#ffffff",
+          "surface-container-lowest": "#ffffff",
+          "on-surface-variant": "#57423b",
+          "surface": "#fff8f6",
+          "on-tertiary-container": "#463900",
+          "on-primary": "#ffffff",
+          "on-tertiary-fixed-variant": "#544600",
+          "surface-container-low": "#fff1ec",
+          "surface-bright": "#fff8f6",
+          "surface-dim": "#f2d3ca",
+          "outline-variant": "#dec0b6",
+          "tertiary-fixed-dim": "#e9c400",
+          "tertiary-fixed": "#ffe16e",
+          "on-error": "#ffffff",
+          "on-secondary-fixed": "#00201d",
+          "secondary-fixed": "#a0f1e7",
+          "on-tertiary-fixed": "#221b00",
+          "on-primary-fixed-variant": "#822800",
+          "secondary": "#016a62",
+          "secondary-fixed-dim": "#84d5cb",
+          "tertiary": "#705d00",
+          "primary-fixed": "#ffdbcf",
+          "on-secondary-fixed-variant": "#00504a",
+          "on-surface": "#281812",
+          "inverse-surface": "#3f2c26",
+          "inverse-on-surface": "#ffede8",
+          "on-secondary": "#ffffff",
+          "inverse-primary": "#ffb59c",
+          "surface-variant": "#fbdcd2",
+          "secondary-container": "#9deee4",
+          "on-secondary-container": "#0c6f66",
+          "on-primary-fixed": "#380c00",
+          "primary": "#a43c12",
+          "on-background": "#281812",
+          "surface-tint": "#a43c12",
+          "on-error-container": "#93000a",
+          "error-container": "#ffdad6",
+          "on-primary-container": "#6c2000",
+          "surface-container-highest": "#fbdcd2",
+          "outline": "#8b7169",
+          "surface-container-high": "#ffe2d9",
+          "tertiary-container": "#c1a200",
+          "primary-container": "#ff7f50",
+          "primary-fixed-dim": "#ffb59c",
+          "error": "#ba1a1a"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "margin": "1.5rem",
+          "gutter": "1rem",
+          "margin-mobile": "1rem",
+          "space-sm": "0.5rem",
+          "space-md": "1rem",
+          "space-xs": "0.25rem",
+          "space-xl": "2rem",
+          "space-lg": "1.5rem",
+          "gutter-mobile": "0.75rem"
+        },
+        "fontFamily": {
+          "label-sm": ["Plus Jakarta Sans"],
+          "body-md": ["Plus Jakarta Sans"],
+          "headline-lg": ["Plus Jakarta Sans"],
+          "label-md": ["Plus Jakarta Sans"],
+          "label-lg": ["Plus Jakarta Sans"],
+          "headline-md": ["Plus Jakarta Sans"],
+          "headline-sm": ["Plus Jakarta Sans"],
+          "display-lg": ["Plus Jakarta Sans"],
+          "body-sm": ["Plus Jakarta Sans"],
+          "body-lg": ["Plus Jakarta Sans"]
+        },
+        "fontSize": {
+          "label-sm": ["10px", {"lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "700"}],
+          "body-md": ["14px", {"lineHeight": "22px", "fontWeight": "400"}],
+          "headline-lg": ["26px", {"lineHeight": "38px", "fontWeight": "700"}],
+          "label-md": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+          "label-lg": ["14px", {"lineHeight": "20px", "fontWeight": "700"}],
+          "headline-md": ["20px", {"lineHeight": "30px", "fontWeight": "700"}],
+          "headline-sm": ["18px", {"lineHeight": "26px", "fontWeight": "600"}],
+          "display-lg": ["34px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+          "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}],
+          "body-lg": ["16px", {"lineHeight": "26px", "fontWeight": "400"}]
+        }
+      }
+    }
+  }</script></head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_4px_20px_-2px_rgba(164,60,18,0.06)]"><div class="h-20 max-w-[1200px] mx-auto px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center shadow-[0_2px_8px_rgba(255,127,80,0.3)]"><span class="material-symbols-outlined text-on-primary text-[22px]">flare</span></div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-md text-headline-md text-primary tracking-tight leading-none">GLOW</span><span class="font-headline-sm text-headline-sm text-on-surface leading-none font-bold">(جلو)</span></div><span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Design System 1.0</span></div></div><nav class="hidden lg:flex items-center gap-space-xs" data-active-classes="bg-surface-container-high text-primary font-bold rounded-full px-space-md py-space-xs shadow-[0_2px_8px_rgba(164,60,18,0.04)]"><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" data-path="brand-identity" href="#">Brand Identity</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" data-path="app-icons" href="#">App Icons</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" data-path="ui-style-guide" href="#">UI Style Guide</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" data-path="social-packaging" href="#">Social &amp; Packaging</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" data-path="design-tokens-summary" href="#">Design Tokens</a></nav></div><div class="flex items-center gap-space-md"><button class="inline-flex items-center gap-space-xs px-space-lg py-space-sm rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-[0_4px_16px_-2px_rgba(164,60,18,0.25)] hover:bg-primary transition-all active:scale-95" type="button"><span class="material-symbols-outlined text-[18px]">download</span><span>Export PDF</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-background min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Ambient Banner & Metadata Bar -->
+<div class="relative w-full overflow-hidden bg-surface-container-low px-margin py-space-xl">
+<div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-primary-fixed/20 blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-20 -right-20 w-80 h-80 rounded-full bg-secondary-container/25 blur-3xl pointer-events-none"></div>
+<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row md:items-end justify-between gap-space-lg relative z-10">
+<div class="flex flex-col gap-space-xs max-w-3xl">
+<div class="inline-flex items-center gap-space-xs self-start px-space-md py-space-xs rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">style</span>
+<span>الهوية البصرية والمخرجات التسويقية الميدانية • Brand Collateral Suite</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight">
+          حملات التواصل الاجتماعي، التغليف الفاخر وبطاقات الهدايا
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          توثيق وتصاميم مخرجات علامة Glow (جلو) لساحل البحر الأبيض المتوسط: قوالب إنستغرام التحريرية، طرود الشحن الفاخرة، ورق التغليف الحريري وبطاقات الإهداء الرقمية لعملاء الإسكندرية والساحل الشمالي.
+        </p>
+</div>
+<!-- Quick Action Pill Group -->
+<div class="flex items-center gap-space-sm self-start md:self-auto">
+<div class="px-space-md py-space-sm rounded-xl bg-surface shadow-sm flex items-center gap-space-sm">
+<span class="w-3 h-3 rounded-full bg-secondary"></span>
+<span class="font-label-md text-label-md text-on-surface">الإصدار: الصيف التحريري 2025</span>
+</div>
+<div class="px-space-md py-space-sm rounded-xl bg-surface shadow-sm flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span class="font-label-md text-label-md text-on-surface">مطابق لمواصفات الطباعة</span>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION 1: INSTAGRAM SUITE -->
+<section class="max-w-[1200px] w-full mx-auto px-margin py-space-xl">
+<div class="flex flex-col gap-space-xs mb-space-lg">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">القسم الأول</span>
+<span class="w-8 h-[2px] bg-primary/20"></span>
+</div>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          قوالب منصات التواصل الاجتماعي (1:1 مربع &amp; 9:16 ستوري)
+        </h2>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container px-space-md py-space-xs rounded-full">
+          3 قوالب حصرية عالية التفاعل ومصممة لجمهور الساحل
+        </span>
+</div>
+</div>
+<!-- Layout Grid: 3 Editorial Templates -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-lg">
+<!-- Template A: Big Summer Sale (Story Layout 9:16) -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_-2px_rgba(164,60,18,0.06)] overflow-hidden transition-all duration-300 hover:shadow-xl">
+<div class="p-space-md flex items-center justify-between bg-surface-container-low">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">view_carousel</span>
+<span class="font-label-lg text-label-lg text-on-surface">قالب A: ستوري التخفيضات (9:16)</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-fixed/50 px-space-sm py-0.5 rounded-full">1080 × 1920 px</span>
+</div>
+<!-- Phone/Story Mockup Container -->
+<div class="p-space-lg flex justify-center bg-surface-container/30">
+<div class="relative w-[280px] h-[498px] rounded-[32px] overflow-hidden shadow-2xl bg-surface flex flex-col justify-between">
+<!-- Background Image Placeholder -->
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Sun-drenched luxury editorial fashion photograph of an Egyptian woman wearing chic oversized resort sunglasses and flowing cream linen by a shimmering turquoise Mediterranean swimming pool in Marassi Sahel, golden hour light, high fashion aesthetic, warm coral tones." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB6YJ-1vXwDSaq15eMzFS0aA7Eoq5i7O28TWhF8U7GDdaQyW06JVuuMsir9lVqXTjuS8VM0YKHCry4aafws2DKXfQhfhsbkVdcGDt7Uk3zEFIA2AY2RSIOEG_iu9fyJzz2EtgFsXsSNuB1a5hXF0pJxw9fRlgKr5L9nR_AsHFuZTOCdub3wf1wPhBOglc77SUbT0jlVJHa8hXZ4evABaq7cFzIIHxH-F9yi3yUHjXs')"></div>
+<!-- Coral & Shadow Gradient Scrim -->
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/95 via-inverse-surface/40 to-transparent"></div>
+<!-- Story Header Elements -->
+<div class="relative z-10 p-4 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-on-primary font-bold text-xs">
+                  G
+                </div>
+<div class="flex flex-col text-right">
+<span class="text-white text-xs font-bold leading-tight drop-shadow-sm">glow.resort</span>
+<span class="text-white/80 text-[10px] leading-none">مُعلن • الساحل الشمالي</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md text-white font-label-sm text-label-sm">
+                مباشر الآن
+              </span>
+</div>
+<!-- Middle Discount Pill -->
+<div class="relative z-10 px-4 self-center">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-container/95 text-on-primary shadow-lg backdrop-blur-sm animate-pulse">
+<span class="material-symbols-outlined text-[18px]">local_fire_department</span>
+<span class="font-label-lg text-label-lg">خصومات حتى 50%</span>
+</div>
+</div>
+<!-- Bottom Story Copy & Swipe CTA -->
+<div class="relative z-10 p-5 flex flex-col gap-3 text-right">
+<span class="text-tertiary-fixed font-label-md text-label-md uppercase tracking-wider">عروض صيف الساحل الكبرى</span>
+<h3 class="text-white font-headline-md text-headline-md font-extrabold leading-snug drop-shadow-md">
+                تألقي مع باقة الإجازة وإشراقة الصيف المتوسطي
+              </h3>
+<p class="text-white/90 text-xs leading-relaxed">
+                استمتعي بخصومات حصرية على فساتين الكتان، أزياء المنتجعات، ومستحضرات التسمير الطبيعية حتى نهاية أغسطس.
+              </p>
+<!-- Interactive Swipe Up Pill -->
+<div class="mt-2 flex flex-col items-center justify-center p-2.5 rounded-full bg-white/90 backdrop-blur-md text-on-surface shadow-md">
+<span class="material-symbols-outlined text-primary text-[18px] animate-bounce">keyboard_arrow_up</span>
+<span class="font-label-sm text-label-sm font-bold text-primary">اسحبي للأعلى للشراء الآن</span>
+</div>
+</div>
+</div>
+</div>
+<div class="p-space-md bg-surface flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">إعلان تخفيضات موسم الساحل</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">مخصص للإعلانات الممولة وقصص الانستغرام اليومية</span>
+</div>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-high text-primary hover:bg-primary-container hover:text-on-primary font-label-sm text-label-sm transition-colors" type="button">
+            تحميل القالب
+          </button>
+</div>
+</div>
+<!-- Template B: New Linen Collection (Post Layout 1:1) -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_-2px_rgba(164,60,18,0.06)] overflow-hidden transition-all duration-300 hover:shadow-xl">
+<div class="p-space-md flex items-center justify-between bg-surface-container-low">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">photo_library</span>
+<span class="font-label-lg text-label-lg text-on-surface">قالب B: منشور تشكيلة الكتان (1:1)</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-fixed/50 px-space-sm py-0.5 rounded-full">1080 × 1080 px</span>
+</div>
+<!-- Square Post Mockup Container -->
+<div class="p-space-lg flex justify-center bg-surface-container/30">
+<div class="relative w-[300px] h-[300px] rounded-2xl overflow-hidden shadow-2xl bg-surface-container-lowest p-4 flex flex-col justify-between">
+<!-- Background Texture Tint -->
+<div class="absolute inset-0 bg-gradient-to-tr from-surface-container-high/40 via-surface/60 to-surface-container-low/80"></div>
+<!-- Post Header inside Graphic -->
+<div class="relative z-10 flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm font-bold text-primary tracking-tight">GLOW RESORT</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+                تشكيلة 2025
+              </span>
+</div>
+<!-- Overlapping Polaroid-Style Cutouts -->
+<div class="relative z-10 h-40 my-auto flex items-center justify-center">
+<!-- Left Polaroid -->
+<div class="absolute right-3 w-32 h-36 bg-white p-2 rounded-lg shadow-lg rotate-[-6deg] transition-transform group-hover:rotate-[-8deg]">
+<div class="w-full h-24 bg-cover bg-center rounded" data-alt="High-fashion close-up of relaxed sand-beige pure linen beach shirt on an elegant model resting against white stucco villa walls in Alexandria, natural sunlight and gentle shadows." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAV5rIptHy0r_dnVpcbuLJLBfl7x5ahG7bk-G3Ml58dpXONYa9MaHFwsOKYTpInJmHSNJqqcdsP8osUW7h7ZbN6o8ezgR26L7vo0SkDJEfHgUzHI8jxOgUUyR7y3tB_FOFSV1BSNHWBbkCa5EvBThxo0K0tn_uNDyJm2J5L871VNkjc-L0liEhNQxJxb_Ae1RlsMc9SXFj0C7xESukrPZKXHd5IgBd-JaBpTBi3IgA')"></div>
+<div class="pt-1.5 flex justify-between items-center">
+<span class="text-[9px] font-bold text-on-surface">قميص كتان بيتش</span>
+<span class="text-[9px] font-bold text-primary">1,850 ج.م</span>
+</div>
+</div>
+<!-- Right Polaroid -->
+<div class="absolute left-3 w-32 h-36 bg-white p-2 rounded-lg shadow-lg rotate-[6deg] transition-transform group-hover:rotate-[8deg]">
+<div class="w-full h-24 bg-cover bg-center rounded" data-alt="Editorial lookbook shot of a woman in an amber terracotta linen resort wrap dress walking on golden Mediterranean sand dunes at sunset, warm breeze flowing fabric." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDMqyuRZrh089Tm6zaqrmJwBjs6k-sKfEr4sQ7DosPaGDAEKq-TbW87haqsu8ac0T75oxA08vZ-q_e08yQurVJz_E6oWkyl7wkxG1VD_B3TUuEaUSmdrqi_oBotukFf99PTmBRIbq2M02BkD3G-UfbOHcaU9Aa05Li_qaEIrqMeDlyM4obrMBMJee_7lpTs3ZsXfZmNxsux7x1giWpFt1NobsS1kLliD2zql9m7fvw')"></div>
+<div class="pt-1.5 flex justify-between items-center">
+<span class="text-[9px] font-bold text-on-surface">فستان كيمونو روز</span>
+<span class="text-[9px] font-bold text-primary">2,600 ج.م</span>
+</div>
+</div>
+</div>
+<!-- Post Footer Graphic -->
+<div class="relative z-10 flex items-center justify-between pt-2 border-t border-transparent">
+<div class="flex flex-col text-right">
+<span class="font-headline-sm text-headline-sm text-on-surface font-extrabold leading-tight">وصول تشكيلة الكتان الفاخرة</span>
+<span class="text-[10px] text-on-surface-variant font-medium">أقمشة عضوية 100% صُنعت لإطلالات الصيف الخالدة</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white shadow-sm">
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+<div class="p-space-md bg-surface flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">عرض وصول المنتجات الجديدة</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">تكوين بولارويد شبكي لزيادة معدل النقر والحفظ</span>
+</div>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-high text-primary hover:bg-primary-container hover:text-on-primary font-label-sm text-label-sm transition-colors" type="button">
+            تحميل القالب
+          </button>
+</div>
+</div>
+<!-- Template C: Beauty & Skincare Editorial Tip (Post Layout 1:1) -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_-2px_rgba(164,60,18,0.06)] overflow-hidden transition-all duration-300 hover:shadow-xl">
+<div class="p-space-md flex items-center justify-between bg-surface-container-low">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">spa</span>
+<span class="font-label-lg text-label-lg text-on-surface">قالب C: نصائح التسمير والعناية (1:1)</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-fixed/50 px-space-sm py-0.5 rounded-full">1080 × 1080 px</span>
+</div>
+<!-- Square Post Mockup Container -->
+<div class="p-space-lg flex justify-center bg-surface-container/30">
+<div class="relative w-[300px] h-[300px] rounded-2xl overflow-hidden shadow-2xl bg-surface-container-low p-5 flex flex-col justify-between">
+<!-- Decorative Subtle Sun SVG in background -->
+<svg class="absolute -left-10 -bottom-10 w-48 h-48 text-primary-fixed/30 fill-current opacity-50" viewbox="0 0 200 200">
+<circle cx="100" cy="100" r="50"></circle>
+<g stroke="currentColor" stroke-linecap="round" stroke-width="6">
+<line x1="100" x2="100" y1="10" y2="30"></line>
+<line x1="100" x2="100" y1="170" y2="190"></line>
+<line x1="10" x2="30" y1="100" y2="100"></line>
+<line x1="170" x2="190" y1="100" y2="100"></line>
+<line x1="36" x2="50" y1="36" y2="50"></line>
+<line x1="150" x2="164" y1="150" y2="164"></line>
+<line x1="36" x2="50" y1="164" y2="150"></line>
+<line x1="150" x2="164" y1="50" y2="36"></line>
+</g>
+</svg>
+<!-- Post Header -->
+<div class="relative z-10 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold">Glow Beauty Rituals</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+                نصيحة الأسبوع #04
+              </span>
+</div>
+<!-- Middle Content: Product + Quote Tip -->
+<div class="relative z-10 flex gap-3 items-center">
+<div class="w-20 h-24 rounded-xl overflow-hidden shadow-md flex-shrink-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="Minimalist aesthetic amber glass dropper bottle of golden carrot tanning oil resting on wet sea pebbles with clean Mediterranean sea spray and warm sunlight, luxurious skincare product photography." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCQaHcafmIlc5HYjJi9db-hvqSsMJZAF06v4eVle1Z63_QihKWOVTyGYeyG1C-MdmF4l7apxOujYnIj6me2TSq1DH6robg0o1IZEYiyKBsyLAL8asCN1T-3enMp3fbXiAyS0gxQccLdVzdgybV_aYKuunY42FnFq-TRyqUNsAYgi_4bGPTplxS1VtU5ZIAACokte7MXnOo-Yy98g6gr2dyZ3_hPtiqnA_3dwJjIaHA')"></div>
+</div>
+<div class="flex flex-col text-right">
+<span class="text-[11px] font-bold text-primary">سر التسمير البرونزي المتوازن</span>
+<p class="text-xs text-on-surface leading-snug mt-1 font-medium">
+                  "استخدمي زيت الجزر الطبيعي بعد الترطيب الصباحي بـ 15 دقيقة لتحصلي على لون برونزي دافئ يدوم طويلاً دون جفاف."
+                </p>
+<div class="flex items-center gap-1 mt-1 text-[10px] text-on-surface-variant">
+<span class="material-symbols-outlined text-[13px] text-tertiary">star</span>
+<span>موصى به من خبراء العناية في الإسكندرية</span>
+</div>
+</div>
+</div>
+<!-- Footer & Save Post CTA -->
+<div class="relative z-10 flex items-center justify-between pt-2">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-[10px]">
+                  G
+                </div>
+<span class="text-[11px] font-bold text-on-surface">Glow Natural Oils</span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface shadow-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[14px]">bookmark</span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold">احفظي المنشور</span>
+</div>
+</div>
+</div>
+</div>
+<div class="p-space-md bg-surface flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">محتوى العناية بالبشرة والطقوس</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">نمط اقتباس تثقيفي يشجع على الحفظ والمشاركة</span>
+</div>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-high text-primary hover:bg-primary-container hover:text-on-primary font-label-sm text-label-sm transition-colors" type="button">
+            تحميل القالب
+          </button>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: LUXURY PACKAGING & UNBOXING SUITE -->
+<section class="w-full bg-surface-container-low/70 py-space-xl">
+<div class="max-w-[1200px] mx-auto px-margin">
+<div class="flex flex-col gap-space-xs mb-space-lg">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">القسم الثاني</span>
+<span class="w-8 h-[2px] bg-secondary/20"></span>
+</div>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+              الموكاب الفاخر للتغليف والشحن (Unboxing Suite)
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              تجربة فتح الطرد المصممة لتعكس فخامة المنتجعات الساحلية وحفاوة الاستقبال المصري الراقي
+            </p>
+</div>
+<div class="flex items-center gap-space-xs text-secondary font-label-md text-label-md bg-surface px-space-md py-space-xs rounded-full shadow-sm">
+<span class="material-symbols-outlined text-[16px]">eco</span>
+<span>كرتون مقوى صديق للبيئة 100%</span>
+</div>
+</div>
+</div>
+<!-- 3-Column Luxury Packaging Showcase -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-lg">
+<!-- Packaging Item 1: Glow Rigid Shipping Box -->
+<div class="flex flex-col bg-surface rounded-xl shadow-[0_4px_20px_-2px_rgba(164,60,18,0.06)] overflow-hidden">
+<div class="relative h-64 bg-surface-container-high/40 flex items-center justify-center p-6">
+<div class="w-full h-full bg-cover bg-center rounded-lg shadow-md" data-alt="High-end editorial studio product shot of a luxury matte warm cream rigid packaging box with embossed shimmering coral foil logo GLOW on the lid, tied with an elegant textured terracotta cotton ribbon and a turquoise palm seal sticker, set on warm travertine stone in bright Mediterranean light." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBNK2waodtyisBFDbSltMS04JmTttdVIntDcBBUidxcy0cpN7LoFlIR5hq2LTqzVjddmAvAiIcqPY-N9MutOAG5Ars2qzxVREgXELWbi4GGpuEoUCh1QK116JUKqBhxaky6OlJ1qfbdjoBYsKRXHtPcuEgBQIIhku3Eh0RSoR_90iYBhGiCsU-XMwm6_JRziuMw3fDwoi5q6tnGynkSTD8l-VOUwnFsaroC18pNDTU')"></div>
+<div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-surface/90 backdrop-blur-md text-on-surface font-label-sm text-label-sm shadow-sm">
+              صندوق الشحن الرئيسي
+            </div>
+</div>
+<div class="p-space-lg flex flex-col gap-space-sm flex-1 justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold">صندوق الشحن المقوى الفاخر</h3>
+<span class="text-xs font-bold text-primary bg-primary-fixed/40 px-2.5 py-1 rounded-full">Rigid Box</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                صندوق كرتوني فاخر مطفي باللون البيج المتوسطي الدافئ مع شعار GLOW محفور بالبصمة الحرارية المرجانية البراقة (Coral Hot Foil) وشريط تثبيت مخملي بختم النخلة الساحلية.
+              </p>
+</div>
+<div class="pt-space-sm border-t border-surface-container flex flex-col gap-1.5 font-label-sm text-label-sm text-on-surface-variant">
+<div class="flex justify-between">
+<span>المقاس الهندسي:</span>
+<span class="font-bold text-on-surface">32 × 24 × 12 سم</span>
+</div>
+<div class="flex justify-between">
+<span>المادة والوزن:</span>
+<span class="font-bold text-on-surface">Greyboard 1200gsm + كوشيه مط 150gsm</span>
+</div>
+<div class="flex justify-between">
+<span>المعالجة السطحية:</span>
+<span class="font-bold text-primary">Soft-touch Velvet + بصمة كورال نافرة</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Packaging Item 2: Custom Silk Tissue Paper -->
+<div class="flex flex-col bg-surface rounded-xl shadow-[0_4px_20px_-2px_rgba(164,60,18,0.06)] overflow-hidden">
+<div class="relative h-64 bg-surface-container-high/40 flex items-center justify-center p-6">
+<div class="w-full h-full bg-cover bg-center rounded-lg shadow-md" data-alt="Top down flatlay of delicate translucent ivory tissue paper with repeated subtle watermark sunburst emblems and playful modern Arabic typography saying 'نورتينا في عالم جلو' wrapped elegantly around high-end resort linen clothes, sealed with round metallic gold wax sticker." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCsLnN1hKRguvjXMJg-KD8ptbmAv3cR8z7Y2HQuj554CAnRotOrbW29gopnA69jWxqw-0taotlKdEhgRDV17w8vzyMP46V1mVcgHHXHTzSbUX8duzYqVR28oTTL3MpqU39Es7fq_tJB1rQCI2BmqJ2VYuMDY8Rj46svumcdL9VBLY3K4_H7uubDzoy35i7WRt8GDAEHq2iSCIT3hbH2mETw-S6iKJsHwPfFpqcVAWg')"></div>
+<div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-surface/90 backdrop-blur-md text-on-surface font-label-sm text-label-sm shadow-sm">
+              ورق اللف الحريري الداخلي
+            </div>
+</div>
+<div class="p-space-lg flex flex-col gap-space-sm flex-1 justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold">ورق التغليف الحريري المخصص</h3>
+<span class="text-xs font-bold text-secondary bg-secondary-container px-2.5 py-1 rounded-full">Custom Tissue</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                ورق حريري نصف شفاف يحمل نمطاً متكرراً ناعماً لأشعة شمس Glow وعبارة الترحيب المصرية الأصيلة المخطوطة بانسيابية "نورتينا في عالم جلو" لحماية الأزياء أثناء النقل.
+              </p>
+</div>
+<div class="pt-space-sm border-t border-surface-container flex flex-col gap-1.5 font-label-sm text-label-sm text-on-surface-variant">
+<div class="flex justify-between">
+<span>المقاس المفتوح:</span>
+<span class="font-bold text-on-surface">50 × 70 سم</span>
+</div>
+<div class="flex justify-between">
+<span>المواصفة:</span>
+<span class="font-bold text-on-surface">Acid-Free Silk Tissue 28gsm</span>
+</div>
+<div class="flex justify-between">
+<span>أسلوب الطباعة:</span>
+<span class="font-bold text-secondary">حبر مائي بلون الخوخ المطفي 1 Spot Color</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Packaging Item 3: Linen Care Guide & Thank You Card -->
+<div class="flex flex-col bg-surface rounded-xl shadow-[0_4px_20px_-2px_rgba(164,60,18,0.06)] overflow-hidden">
+<div class="relative h-64 bg-surface-container-high/40 flex items-center justify-center p-6">
+<div class="w-full h-full bg-cover bg-center rounded-lg shadow-md" data-alt="Still life close up of high-gsm textured heavyweight cotton paper thank you card with gold foil stamped Arabic calligraphy, debossed emblem, and modern minimal QR code guide resting on a smooth terracotta dish next to sea shells." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBBo3IkEYGQcKt3E2Mfs1ndXrCcD3JiNOcQIUihF0tiuOlUlGfBSm4ocEQRV0lJVySDJSXRgvJpN9Adi0lAUluI1GwrJjq9y8Dq1Cu0bM_2a0CPaiIdxlTlfwK20HEPsNnGSP_ljQQkbYAwL0DH7a_wFbQd_lTVP3NlWE7kKsAw4nl4aW4cqjsiLrKTG_KivxnQZN3c3KDaVNbRWd2Ddc3POjRERQpKzIbue15tN6Q')"></div>
+<div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-surface/90 backdrop-blur-md text-on-surface font-label-sm text-label-sm shadow-sm">
+              بطاقة الشكر ودليل العناية
+            </div>
+</div>
+<div class="p-space-lg flex flex-col gap-space-sm flex-1 justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold">بطاقة الإهداء ودليل العناية بالكتان</h3>
+<span class="text-xs font-bold text-tertiary bg-tertiary-fixed px-2.5 py-1 rounded-full">Care Guide</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                بطاقة قطنية ذات ملمس طبيعي بارز تتضمن رسالة شكر خاصة لضيوف منتجعات الساحل، مع رمز استجابة سريعة (QR) يقود إلى نصائح العناية بأقمشة الكتان وحفظ ألوان الصيف.
+              </p>
+</div>
+<div class="pt-space-sm border-t border-surface-container flex flex-col gap-1.5 font-label-sm text-label-sm text-on-surface-variant">
+<div class="flex justify-between">
+<span>المقاس:</span>
+<span class="font-bold text-on-surface">A6 (10.5 × 14.8 سم)</span>
+</div>
+<div class="flex justify-between">
+<span>نوع الورق:</span>
+<span class="font-bold text-on-surface">ورق قطني إيطالي محبب (Cotton 350gsm)</span>
+</div>
+<div class="flex justify-between">
+<span>التشطيب:</span>
+<span class="font-bold text-tertiary">بصمة ذهبية حارة + حفر بارز (Deboss)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Unboxing Sequence Strip -->
+<div class="mt-space-lg p-space-lg bg-surface rounded-xl shadow-sm">
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-md">تسلسل تجربة فتح الطرد (Unboxing Ritual Flow)</h4>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-space-md">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary font-bold flex items-center justify-center flex-shrink-0">
+              ١
+            </div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">استلام الصندوق المقوى</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">صندوق كريمي متين مقاوم لرطوبة البحر محاط بشريط التثبيت.</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary font-bold flex items-center justify-center flex-shrink-0">
+              ٢
+            </div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">فض ختم النخلة الفيروزي</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">ملصق أمان شمعي يحمل شعار Glow يفتح بانسيابية دون تمزق.</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary font-bold flex items-center justify-center flex-shrink-0">
+              ٣
+            </div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">استكشاف الورق الحريري</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">كشف طبقات الكتان المعطرة بنفحات المسك والياسمين السكندري.</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary font-bold flex items-center justify-center flex-shrink-0">
+              ٤
+            </div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">بطاقة الشكر التفاعلية</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">مسح الـ QR للانضمام لنادي عملاء الساحل وتفعيل بطاقة الهدية.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: LUXURY GIFT CARDS SUITE -->
+<section class="max-w-[1200px] w-full mx-auto px-margin py-space-xl">
+<div class="flex flex-col gap-space-xs mb-space-lg">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">القسم الثالث</span>
+<span class="w-8 h-[2px] bg-primary/20"></span>
+</div>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+            بطاقات الإهداء الفاخرة (الرقمية والمطبوعة VIP)
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            إهداء تجربة التسوق الراقية لأحبائك في الساحل الشمالي مع ميزات إلكترونية ومادية استثنائية
+          </p>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-space-md py-space-xs rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-sm transition-all" id="giftToggleDigital">
+            البطاقة الرقمية
+          </button>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-all" id="giftToggleVip">
+            بطاقة كبار المقيمين VIP
+          </button>
+</div>
+</div>
+</div>
+<!-- Cards Display Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-space-xl items-center">
+<!-- Card 1: Digital Summer Glow Gift Card -->
+<div class="flex flex-col items-center">
+<!-- Physical Credit Card Form Factor -->
+<div class="relative w-full max-w-[420px] h-[260px] rounded-2xl p-6 shadow-2xl overflow-hidden transition-all duration-500 hover:scale-[1.02] flex flex-col justify-between text-white" style="background: linear-gradient(135deg, #FF7F50 0%, #A43C12 70%, #705D00 100%);">
+<!-- Glossy Reflection Sheen -->
+<div class="absolute -top-1/2 -right-1/2 w-full h-full bg-gradient-to-b from-white/30 to-transparent rotate-45 pointer-events-none"></div>
+<!-- Top Row -->
+<div class="relative z-10 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-[18px]">flare</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold tracking-tight">GLOW RESORT</span>
+</div>
+<!-- Metallic Chip Visual -->
+<div class="w-12 h-9 rounded-md bg-gradient-to-tr from-amber-200 via-yellow-400 to-amber-100 shadow-inner flex items-center justify-center">
+<div class="w-8 h-6 border border-amber-600/40 rounded flex flex-col justify-around py-0.5">
+<div class="w-full h-0.5 bg-amber-700/30"></div>
+<div class="w-full h-0.5 bg-amber-700/30"></div>
+</div>
+</div>
+</div>
+<!-- Middle Value & Voucher -->
+<div class="relative z-10 flex flex-col text-right my-auto">
+<span class="text-white/80 font-label-sm text-label-sm uppercase">بطاقة إهداء رقمية مسبقة الدفع</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-display-lg text-display-lg font-black tracking-tight leading-none">2,500</span>
+<span class="font-headline-sm text-headline-sm font-bold">جنيه مصري</span>
+</div>
+<div class="mt-2 font-mono text-sm tracking-widest text-white/90 dir-ltr text-right">
+              GLOW-SAHEL-8842-SUMMER
+            </div>
+</div>
+<!-- Bottom Recipient Details -->
+<div class="relative z-10 flex items-end justify-between pt-2 border-t border-white/20">
+<div class="flex flex-col text-right">
+<span class="text-[10px] text-white/70 font-medium">مُهداة بكل حب إلى:</span>
+<span class="font-label-lg text-label-lg font-bold">سارة كمال الشريف</span>
+</div>
+<div class="flex flex-col text-left">
+<span class="text-[10px] text-white/70 font-medium">صالحة حتى</span>
+<span class="font-label-md text-label-md font-bold">10 / 2026</span>
+</div>
+</div>
+</div>
+<!-- Specifications Breakdown for Card 1 -->
+<div class="w-full max-w-[420px] mt-space-md p-space-md bg-surface-container-low rounded-xl flex items-center justify-between text-on-surface">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">send_to_mobile</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold">تسليم فوري عبر واتساب وApple Wallet</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">رمز تفعيل إلكتروني يطبق في الموقع وتطبيق الساحل</span>
+</div>
+</div>
+<button class="p-2 rounded-full bg-surface text-primary shadow-sm hover:bg-primary hover:text-on-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">share</span>
+</button>
+</div>
+</div>
+<!-- Card 2: VIP Sahel Resident Luxury Physical Card -->
+<div class="flex flex-col items-center">
+<!-- Physical Deep Turquoise & Gold Foil Card Form Factor -->
+<div class="relative w-full max-w-[420px] h-[260px] rounded-2xl p-6 shadow-2xl overflow-hidden transition-all duration-500 hover:scale-[1.02] flex flex-col justify-between text-white" style="background: linear-gradient(135deg, #016A62 0%, #00423D 60%, #00201D 100%);">
+<!-- Gold Leaf Pattern Overlay -->
+<div class="absolute inset-0 opacity-15 pointer-events-none" style="background-image: radial-gradient(#FFE16E 1px, transparent 1px); background-size: 16px 16px;"></div>
+<!-- Top Row -->
+<div class="relative z-10 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-bold flex items-center justify-center shadow">
+                VIP
+              </div>
+<div class="flex flex-col text-right">
+<span class="font-headline-sm text-headline-sm font-bold tracking-tight text-tertiary-fixed">GLOW RESIDENT</span>
+<span class="text-[9px] text-white/70 uppercase">العضوية الخاصة بمقيمي الساحل</span>
+</div>
+</div>
+<!-- Gold Foil Embossed Seal -->
+<div class="w-12 h-12 rounded-full border border-tertiary-fixed/60 flex items-center justify-center p-1 bg-secondary/40 backdrop-blur-sm">
+<span class="material-symbols-outlined text-tertiary-fixed text-[24px]">workspace_premium</span>
+</div>
+</div>
+<!-- Middle Privilege Note -->
+<div class="relative z-10 flex flex-col text-right my-auto">
+<span class="text-tertiary-fixed-dim font-label-sm text-label-sm uppercase">امتيازات حصرية وتسليم مجاني</span>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-display-lg text-display-lg font-black tracking-tight leading-none text-tertiary-fixed">5,000</span>
+<span class="font-headline-sm text-headline-sm font-bold">ج.م رصيد استثنائي</span>
+</div>
+<div class="mt-2 font-mono text-sm tracking-widest text-white/90 dir-ltr text-right">
+              VIP-NORTHCOAST-0012
+            </div>
+</div>
+<!-- Bottom Recipient & Velvet Sleeve Note -->
+<div class="relative z-10 flex items-end justify-between pt-2 border-t border-tertiary-fixed/30">
+<div class="flex flex-col text-right">
+<span class="text-[10px] text-white/70 font-medium">حامل البطاقة المعتمد:</span>
+<span class="font-label-lg text-label-lg font-bold text-tertiary-fixed">كريم الدين المنشاوي</span>
+</div>
+<div class="flex items-center gap-1 text-tertiary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">stars</span>
+<span>بطاقة معدنية فاخرة</span>
+</div>
+</div>
+</div>
+<!-- Specifications Breakdown for Card 2 -->
+<div class="w-full max-w-[420px] mt-space-md p-space-md bg-surface-container-low rounded-xl flex items-center justify-between text-on-surface">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[20px]">mail</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold">مرفقة بغلاف مخملي داكن ومغلف الشمع</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">تسليم باليد داخل مجمعات هاسيندا ومراسي وسوان ليك</span>
+</div>
+</div>
+<button class="p-2 rounded-full bg-surface text-secondary shadow-sm hover:bg-secondary hover:text-on-secondary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">inventory_2</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: PRODUCTION & PRINTING SPECIFICATIONS TABLE -->
+<section class="max-w-[1200px] w-full mx-auto px-margin py-space-xl">
+<div class="flex flex-col gap-space-xs mb-space-lg">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">القسم الرابع</span>
+<span class="w-8 h-[2px] bg-primary/20"></span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+        دليل المواصفات الفنية للطباعة والإنتاج (Production Specs)
+      </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        أكواد بانتون الدقيقة، أوزان الورق ومعالجات الأسطح الفاخرة المعتمدة لدى مطابع الإسكندرية والقاهرة
+      </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg mb-space-lg">
+<!-- Pantone Swatch 1 -->
+<div class="p-space-lg rounded-xl bg-surface-container-low flex flex-col justify-between shadow-sm">
+<div class="w-full h-24 rounded-lg bg-[#FF7F50] shadow-inner mb-space-md flex items-end p-2 text-white font-bold text-xs">
+          Living Coral 16-1546 TCX
+        </div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Pantone 16-1546 TCX</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">المرجاني الساحلي الدافئ • الشعار والفويل الحراري</span>
+<div class="mt-2 text-xs font-mono text-outline">
+            HEX: #FF7F50 | CMYK: 0 / 65 / 60 / 0
+          </div>
+</div>
+</div>
+<!-- Pantone Swatch 2 -->
+<div class="p-space-lg rounded-xl bg-surface-container-low flex flex-col justify-between shadow-sm">
+<div class="w-full h-24 rounded-lg bg-[#016A62] shadow-inner mb-space-md flex items-end p-2 text-white font-bold text-xs">
+          Deep Turquoise 7476 C
+        </div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Pantone 7476 C</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">الفيروزي المتوسطي العميق • بطاقات VIP والأختام</span>
+<div class="mt-2 text-xs font-mono text-outline">
+            HEX: #016A62 | CMYK: 88 / 32 / 56 / 28
+          </div>
+</div>
+</div>
+<!-- Pantone Swatch 3 -->
+<div class="p-space-lg rounded-xl bg-surface-container-low flex flex-col justify-between shadow-sm">
+<div class="w-full h-24 rounded-lg bg-[#FFE16E] shadow-inner mb-space-md flex items-end p-2 text-on-surface font-bold text-xs">
+          Sahara Sun Gold 101 C
+        </div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Pantone 101 C / Gold Foil</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">الذهب الرملي المشمس • رقائق الحفر الساخن والحواف</span>
+<div class="mt-2 text-xs font-mono text-outline">
+            HEX: #FFE16E | Metallic Kurz Foil #385
+          </div>
+</div>
+</div>
+</div>
+<!-- Technical Specification Table (No Borders - Shifted Surfaces) -->
+<div class="w-full overflow-x-auto rounded-xl shadow-sm bg-surface-container-lowest">
+<table class="w-full text-right border-collapse">
+<thead>
+<tr class="bg-surface-container-high text-on-surface font-label-lg text-label-lg">
+<th class="p-space-md">العنصر الإنتاجي</th>
+<th class="p-space-md">نوع وخامة الورق</th>
+<th class="p-space-md">الوزن / السماكة</th>
+<th class="p-space-md">أسلوب الطباعة</th>
+<th class="p-space-md">المعالجة والتشطيب الفاخر</th>
+<th class="p-space-md">موقع التنفيذ</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md text-on-surface-variant divide-y-0">
+<tr class="bg-surface hover:bg-surface-container-low transition-colors">
+<td class="p-space-md font-bold text-on-surface">صندوق الشحن المقوى (Rigid Box)</td>
+<td class="p-space-md">Greyboard صلب مع كوشيه ناعم</td>
+<td class="p-space-md font-mono text-xs font-bold text-primary">1200 gsm</td>
+<td class="p-space-md">Offset 2 Spot Colors</td>
+<td class="p-space-md">سلوفان مخملي مطفي (Soft-touch) + بصمة كورال نافرة</td>
+<td class="p-space-md">القاهرة / برج العرب</td>
+</tr>
+<tr class="bg-surface-container-lowest hover:bg-surface-container-low transition-colors">
+<td class="p-space-md font-bold text-on-surface">ورق التغليف الحريري (Tissue Paper)</td>
+<td class="p-space-md">ورق حريري مانع للرطوبة خالٍ من الأحماض</td>
+<td class="p-space-md font-mono text-xs font-bold text-primary">28 gsm</td>
+<td class="p-space-md">Flexographic مائي</td>
+<td class="p-space-md">علامة مائية ناعمة بلون الخوخ المطفي 10% شفافية</td>
+<td class="p-space-md">الإسكندرية</td>
+</tr>
+<tr class="bg-surface hover:bg-surface-container-low transition-colors">
+<td class="p-space-md font-bold text-on-surface">بطاقات الشكر ودليل العناية</td>
+<td class="p-space-md">ورق قطني إيطالي فائق الملمس (Cotton Uncoated)</td>
+<td class="p-space-md font-mono text-xs font-bold text-primary">350 gsm</td>
+<td class="p-space-md">Letterpress &amp; Offset</td>
+<td class="p-space-md">حفر بارز وغائر (Deboss) + بصمة ذهب حار Kurz #385</td>
+<td class="p-space-md">الإسكندرية</td>
+</tr>
+<tr class="bg-surface-container-lowest hover:bg-surface-container-low transition-colors">
+<td class="p-space-md font-bold text-on-surface">بطاقة كبار المقيمين VIP المعدنية</td>
+<td class="p-space-md">معدن ألومنيوم مؤكسد أسود/فيروزي مدمج</td>
+<td class="p-space-md font-mono text-xs font-bold text-secondary">0.8 mm صلب</td>
+<td class="p-space-md">Laser Engraving + UV</td>
+<td class="p-space-md">حواف مذهبة مصقولة + شريحة RFID NFC مدمجة</td>
+<td class="p-space-md">دبي / الاستيراد الخاص</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Quality Assurance Callout Strip -->
+<div class="mt-space-lg p-space-lg rounded-xl bg-surface-container flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[24px]">verified</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">اعتماد ومطابقة عينات الإنتاج (QC Sign-Off)</span>
+<span class="font-body-md text-body-md text-on-surface-variant">تمت مراجعة ومطابقة اختبارات ثبات الألوان ضد الرطوبة ورذاذ مياه بحر الساحل بنسبة نجاح 100%.</span>
+</div>
+</div>
+<button class="px-space-lg py-space-sm rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-sm hover:bg-primary-container transition-all flex items-center gap-space-xs flex-shrink-0" type="button">
+<span class="material-symbols-outlined text-[18px]">download_for_offline</span>
+<span>تحميل حزمة ملفات الطباعة (Vector AI &amp; PDF)</span>
+</button>
+</div>
+</section>
+<!-- Lightweight Script for Client Interactive Filters -->
+<script>
+    (function() {
+      const btnDigital = document.getElementById('giftToggleDigital');
+      const btnVip = document.getElementById('giftToggleVip');
+      
+      if (btnDigital && btnVip) {
+        btnDigital.addEventListener('click', function() {
+          btnDigital.classList.replace('bg-surface-container', 'bg-primary');
+          btnDigital.classList.replace('text-on-surface-variant', 'text-on-primary');
+          btnVip.classList.replace('bg-primary', 'bg-surface-container');
+          btnVip.classList.replace('text-on-primary', 'text-on-surface-variant');
+        });
+        
+        btnVip.addEventListener('click', function() {
+          btnVip.classList.replace('bg-surface-container', 'bg-primary');
+          btnVip.classList.replace('text-on-surface-variant', 'text-on-primary');
+          btnDigital.classList.replace('bg-primary', 'bg-surface-container');
+          btnDigital.classList.replace('text-on-primary', 'text-on-surface-variant');
+        });
+      }
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low mt-space-xl shadow-[0_-2px_16px_rgba(164,60,18,0.03)]"><div class="max-w-[1200px] mx-auto px-margin py-space-xl"><div class="flex flex-col md:flex-row items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md"><div class="w-8 h-8 rounded-full bg-secondary flex items-center justify-center"><span class="material-symbols-outlined text-on-secondary text-[16px]">wb_sunny</span></div><div><p class="font-headline-sm text-headline-sm text-on-surface">Glow (جلو) — Resort Living &amp; High Beauty</p><p class="font-body-sm text-body-sm text-on-surface-variant">North Coast &amp; Alexandria Design Specifications • Egyptian Marketplace Architecture</p></div></div><div class="flex items-center gap-space-xl"><div class="text-right"><span class="block font-label-sm text-label-sm text-outline uppercase">Specification Mode</span><span class="font-label-md text-label-md text-secondary font-bold">Light Mediterranean Riviera</span></div><div class="text-right"><span class="block font-label-sm text-label-sm text-outline uppercase">Grid Base</span><span class="font-label-md text-label-md text-on-surface">8px / RTL Native</span></div></div></div><div class="mt-space-lg pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-sm text-on-surface-variant font-body-sm text-body-sm"><p>© 2025 Glow E-Commerce Ltd. All design tokens, assets, and specs strictly reserved.</p><p class="font-label-md text-label-md text-primary-container font-semibold">Designed for Alexandria &amp; Sahel</p></div></div></footer></body></html>

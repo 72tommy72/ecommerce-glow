@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary": "#a43c12", "on-tertiary-fixed": "#221b00", "surface-container": "#ffe9e3", "on-primary-fixed": "#380c00", "tertiary-fixed-dim": "#e9c400", "tertiary-container": "#c1a200", "inverse-primary": "#ffb59c", "on-tertiary-fixed-variant": "#544600", "tertiary": "#705d00", "secondary-fixed-dim": "#84d5cb", "on-tertiary-container": "#463900", "on-primary-container": "#6c2000", "on-surface": "#281812", "on-error": "#ffffff", "surface-container-lowest": "#ffffff", "secondary-container": "#9deee4", "error": "#ba1a1a", "secondary-fixed": "#a0f1e7", "surface-container-highest": "#fbdcd2", "on-tertiary": "#ffffff", "outline": "#8b7169", "inverse-surface": "#3f2c26", "on-secondary-container": "#0c6f66", "surface-container-high": "#ffe2d9", "outline-variant": "#dec0b6", "error-container": "#ffdad6", "surface-dim": "#f2d3ca", "primary-container": "#ff7f50", "surface-variant": "#fbdcd2", "inverse-on-surface": "#ffede8", "surface-bright": "#fff8f6", "on-primary-fixed-variant": "#822800", "on-secondary-fixed-variant": "#00504a", "surface-tint": "#a43c12", "background": "#fff8f6", "on-error-container": "#93000a", "on-secondary-fixed": "#00201d", "on-secondary": "#ffffff", "secondary": "#016a62", "surface": "#fff8f6", "tertiary-fixed": "#ffe16e", "surface-container-low": "#fff1ec", "primary-fixed-dim": "#ffb59c", "on-primary": "#ffffff", "on-surface-variant": "#57423b", "primary-fixed": "#ffdbcf", "on-background": "#281812" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "margin-mobile": "1rem", "space-xs": "0.25rem", "margin": "1.5rem", "space-lg": "1.5rem", "space-md": "1rem", "space-xl": "2rem", "gutter-mobile": "0.75rem", "gutter": "1rem" }, "fontFamily": { "label-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"] }, "fontSize": { "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "display-lg": ["34px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "headline-lg": ["26px", { "lineHeight": "38px", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "headline-md": ["20px", { "lineHeight": "30px", "fontWeight": "700" }] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed right-0 top-0 h-full w-72 bg-surface-container-low z-50 flex flex-col pt-space-lg pb-space-lg shadow-[0_1px_8px_rgba(164,60,18,0.04)]"><div class="px-space-lg pb-space-lg flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-xl bg-primary flex items-center justify-center shadow-[0_4px_16px_-2px_rgba(164,60,18,0.15)]"><span class="material-symbols-outlined text-on-primary text-[20px]">auto_awesome</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">جلو | Glow</span><span class="font-label-sm text-label-sm text-primary uppercase">Staff Back-office</span></div></div></div><nav class="flex-1 px-space-md space-y-space-xs mt-space-md" data-active-classes="bg-primary-container text-on-primary font-bold shadow-[0_4px_16px_-2px_rgba(164,60,18,0.15)]"><a aria-current="page" class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl transition-all bg-primary-container text-on-primary font-bold shadow-[0_4px_16px_-2px_rgba(164,60,18,0.15)]" data-path="orders" href="#"><span class="material-symbols-outlined text-[20px]">shopping_bag</span><span class="font-label-lg text-label-lg">الطلبات</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="returns" href="#"><span class="material-symbols-outlined text-[20px]">assignment_return</span><span class="font-label-lg text-label-lg">المرتجعات</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="products" href="#"><span class="material-symbols-outlined text-[20px]">inventory_2</span><span class="font-label-lg text-label-lg">المنتجات</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="sellers" href="#"><span class="material-symbols-outlined text-[20px]">storefront</span><span class="font-label-lg text-label-lg">البائعين</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="finance" href="#"><span class="material-symbols-outlined text-[20px]">account_balance_wallet</span><span class="font-label-lg text-label-lg">المدفوعات والمالية</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span class="font-label-lg text-label-lg">إعدادات النظام</span></a></nav><div class="px-space-md pt-space-md mt-auto"><div class="bg-surface-container rounded-xl p-space-md flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center"><span class="material-symbols-outlined text-on-secondary-container text-[18px]">support_agent</span></div><div class="flex flex-col"><span class="font-label-md text-label-md text-on-surface">بوابة الدعم الداخلي</span><span class="font-body-sm text-body-sm text-on-surface-variant">الاتصال بالفريق التقني</span></div></div></div></aside><div class="pr-72"><header class="fixed top-0 right-72 left-0 h-16 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(164,60,18,0.04)] z-40 flex items-center justify-between px-space-xl"><div class="flex items-center gap-space-md"><span class="inline-flex items-center px-space-sm py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Glow Admin</span><div class="flex items-center gap-space-sm bg-surface-container-low px-space-md py-space-xs rounded-full shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] text-on-surface-variant cursor-pointer hover:bg-surface-container hover:text-on-surface transition-all"><span class="material-symbols-outlined text-[18px]">search</span><span class="font-body-sm text-body-sm">بحث سريع...</span><kbd class="px-1.5 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-[10px]">⌘K</kbd></div></div><div class="flex items-center gap-space-lg"><button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all relative"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary"></span></button><div class="flex items-center gap-space-sm"><div class="text-left"><div class="font-label-md text-label-md text-on-surface">نورين</div><div class="font-body-sm text-body-sm text-on-surface-variant">مسؤولة العمليات</div></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative pt-16 bg-surface min-h-screen px-space-xl py-space-lg"><div class="flex flex-col w-full pb-16">
+<!-- Top Command & Status Bar -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md mb-space-lg">
+<div class="flex items-center gap-space-md">
+<a class="w-11 h-11 rounded-full bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-on-surface transition-all shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] active:scale-95" href="#">
+<span class="material-symbols-outlined text-[22px]">arrow_forward</span>
+</a>
+<div>
+<div class="flex items-center gap-space-sm flex-wrap">
+<h1 class="font-headline-lg text-headline-lg text-on-surface">طلب #GLW-89312</h1>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-tertiary-container animate-pulse"></span>
+            قيد التجهيز
+          </span>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+            بوابة Glow Express
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+          تم الإنشاء: 24 يوليو 2024 الساعة 11:45 صباحاً • معرف المعاملة: <span class="font-mono text-primary">ch_3PhG9kLkd9</span>
+</p>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-space-sm flex-wrap">
+<button class="h-11 px-space-md rounded-full border border-secondary text-secondary hover:bg-secondary-fixed/30 transition-all flex items-center gap-space-xs font-label-lg text-label-lg shadow-sm active:scale-95" onclick="downloadInvoiceMock()">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+        تحميل الفاتورة الإلكترونية PDF
+      </button>
+<div class="relative">
+<button class="h-11 px-space-lg rounded-full bg-primary-container text-on-primary hover:opacity-95 transition-all flex items-center gap-space-xs font-label-lg text-label-lg shadow-[0_4px_16px_-2px_rgba(164,60,18,0.25)] active:scale-95" id="statusMenuBtn" onclick="toggleStatusDropdown()">
+<span>تحديث حالة الطلب</span>
+<span class="material-symbols-outlined text-[20px]">expand_more</span>
+</button>
+<!-- Allowed Status Dropdown -->
+<div class="hidden absolute left-0 lg:left-auto right-0 mt-2 w-72 rounded-xl bg-surface-container-lowest shadow-[0_16px_36px_-6px_rgba(42,23,4,0.12)] p-2 z-30 transition-all" id="statusDropdown">
+<div class="px-3 py-2 text-on-surface-variant font-label-sm text-label-sm uppercase">المسارات التشغيلية المسموحة</div>
+<button class="w-full text-right px-3 py-2.5 rounded-lg hover:bg-surface-container-low flex items-center justify-between text-on-surface transition-colors" onclick="triggerTransition('جاهز للاستلام من Glow Express', 'ready_dispatch')">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-md text-label-md">جاهز للاستلام من Glow Express</span>
+</div>
+<span class="material-symbols-outlined text-secondary text-[18px]">local_shipping</span>
+</button>
+<button class="w-full text-right px-3 py-2.5 rounded-lg hover:bg-surface-container-low flex items-center justify-between text-on-surface transition-colors" onclick="triggerTransition('في انتظار تأكيد مقاس البديل', 'pending_variant')">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary"></span>
+<span class="font-label-md text-label-md">طلب تعديل من التاجر</span>
+</div>
+<span class="material-symbols-outlined text-tertiary text-[18px]">swap_horizontal_circle</span>
+</button>
+<div class="my-1.5 h-px bg-surface-container"></div>
+<button class="w-full text-right px-3 py-2.5 rounded-lg hover:bg-error-container/40 text-error flex items-center justify-between transition-colors" onclick="triggerTransition('ملغي من الإدارة', 'cancelled_admin', true)">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-error"></span>
+<span class="font-label-md text-label-md">ملغي من الإدارة (إرجاع مالي)</span>
+</div>
+<span class="material-symbols-outlined text-[18px]">cancel</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Operational Alert Banner -->
+<div class="bg-surface-container-low rounded-xl p-space-md mb-space-lg flex items-start lg:items-center justify-between gap-space-md shadow-[0_4px_16px_-2px_rgba(164,60,18,0.04)]">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">flight_takeoff</span>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-on-surface">خط سير الساحل الشمالي السريع (North Coast Rush)</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">طلب ذو أولوية فائقة مع خدمة التسليم في نفس اليوم لمناطق مارينا وهاسيندا.</p>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm flex-shrink-0">
+<span class="material-symbols-outlined text-[14px]">bolt</span> تسليم في 6 ساعات
+    </span>
+</div>
+<!-- 70% / 30% Two-Column Architecture -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- MAIN COLUMN (70% ~ 8 of 12 cols) -->
+<div class="lg:col-span-8 space-y-space-lg">
+<!-- Ordered Items Container -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)]">
+<div class="flex items-center justify-between pb-space-md border-b border-surface-container">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">checkroom</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">المنتجات المطلوبة</h2>
+<span class="mr-2 px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">عنصر واحد</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">حالة المخزون: مخصّص ومحجوز</span>
+</div>
+<div class="mt-space-md overflow-x-auto">
+<table class="w-full text-right">
+<thead>
+<tr class="text-on-surface-variant font-label-sm text-label-sm border-b border-surface-container">
+<th class="pb-space-sm font-semibold">تفاصيل المنتج</th>
+<th class="pb-space-sm font-semibold">رمز التخزين (SKU)</th>
+<th class="pb-space-sm font-semibold">سعر الوحدة</th>
+<th class="pb-space-sm font-semibold text-center">الكمية</th>
+<th class="pb-space-sm font-semibold text-left">الإجمالي الفرعي</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-low">
+<tr>
+<td class="py-space-md">
+<div class="flex items-center gap-space-md">
+<img class="w-16 h-20 object-cover rounded-[24px] flex-shrink-0 shadow-sm" data-alt="High-end Mediterranean summer linen relaxed dress in coastal sand color, styled on an editorial fashion model standing on a terrace overlooking the Alexandria Mediterranean sea, soft golden daylight, crisp warm shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfxu7l-kSu-gVSUqcgXuD9soEh_PTrrbH218oWf24P5xPuVACIqR3-dajqsf1YLzXOKnGVwJ-NyZVs__4aGjJNNBtRSDM89N60e4Y4oeSu0ujZi92hCDpfwMMCK-OJj8CqIkPXrRC04WupPc78QNIP0axBYyNKPNUN4TMAt55ANapBfDH1HEu0u-RSMRb5SJr7bvRjnrOEUKYNFVnBxSGdCtlRs9tQ1YkqIiBtapY"/>
+<div>
+<div class="font-label-lg text-label-lg text-on-surface">فستان كتان صيفي ريلاكسد</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">المواصفة: رملي ساحلي / مقاس M</div>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="inline-block w-2.5 h-2.5 rounded-full bg-[#E3CBB7]"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">مجموعة صيف كنعان 2024</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-space-md font-mono font-body-sm text-body-sm text-on-surface">GLW-DRS-01-M</td>
+<td class="py-space-md font-label-md text-label-md text-on-surface">850 ج.م</td>
+<td class="py-space-md text-center">
+<span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-surface-container text-on-surface font-label-md text-label-md">1</span>
+</td>
+<td class="py-space-md font-headline-sm text-headline-sm text-primary text-left">850 ج.م</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="mt-space-md pt-space-md border-t border-surface-container flex flex-col sm:flex-row items-center justify-between gap-space-sm bg-surface-container-low/60 rounded-xl p-space-md">
+<div class="flex items-center gap-space-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-secondary">verified</span>
+<span class="font-body-sm text-body-sm">فحص الجودة: تم اجتياز الفحص المبدئي للأقمشة في مستودع الإسكندرية</span>
+</div>
+<button class="font-label-md text-label-md text-primary hover:underline">عرض بطاقة المنتج في المتجر ←</button>
+</div>
+</div>
+<!-- Payment & Financial Breakdown Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)]">
+<div class="flex items-center justify-between pb-space-md border-b border-surface-container">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">payments</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">البيانات المالية وعملية الدفع</h2>
+</div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+            مدفوع بنجاح (Captured)
+          </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg mt-space-md">
+<!-- Financial Ledger breakdown -->
+<div class="space-y-space-sm bg-surface-container-low rounded-xl p-space-md">
+<div class="flex justify-between font-body-md text-body-md text-on-surface-variant">
+<span>المجموع الفرعي للمنتجات:</span>
+<span class="font-label-md text-label-md text-on-surface">850.00 ج.م</span>
+</div>
+<div class="flex justify-between font-body-md text-body-md text-on-surface-variant items-center">
+<span class="flex items-center gap-1">
+                خصم الكوبون الترويجي
+                <span class="px-2 py-0.2 rounded bg-tertiary-fixed text-on-tertiary-fixed font-mono text-[11px] font-bold">SUMMERGLOW20</span>
+</span>
+<span class="font-label-md text-label-md text-primary">- 245.00 ج.م</span>
+</div>
+<div class="flex justify-between font-body-md text-body-md text-on-surface-variant">
+<span>رسوم شحن Glow Express:</span>
+<span class="font-label-md text-label-md text-on-surface">45.00 ج.م</span>
+</div>
+<div class="flex justify-between font-body-md text-body-md text-on-surface-variant">
+<span>ضريبة القيمة المضافة (14% VAT):</span>
+<span class="font-label-md text-label-md text-on-surface">119.00 ج.م</span>
+</div>
+<div class="pt-space-sm border-t border-surface-container flex justify-between items-baseline">
+<div>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">المبلغ الصافي المحصل:</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">شامل الضريبة والشحن الساحلي</span>
+</div>
+<div class="text-left">
+<span class="font-display-lg text-display-lg text-primary tracking-tight font-extrabold">850.00</span>
+<span class="font-label-md text-label-md text-primary mr-1">ج.م</span>
+</div>
+</div>
+</div>
+<!-- Transaction & Gateway Details -->
+<div class="flex flex-col justify-between bg-surface-container-low rounded-xl p-space-md">
+<div class="space-y-space-sm">
+<div class="font-label-lg text-label-lg text-on-surface flex items-center justify-between">
+<span>وسيلة الدفع المعتمدة</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">Stripe Gateway</span>
+</div>
+<div class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container-lowest">
+<div class="w-10 h-7 rounded bg-secondary-fixed flex items-center justify-center font-bold text-on-secondary-fixed text-[11px] font-mono tracking-wider">
+                  VISA
+                </div>
+<div>
+<div class="font-label-md text-label-md text-on-surface font-mono">•••• 4242</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">تنتهي في 09/27 • 3D Secure مكتمل</div>
+</div>
+</div>
+<div class="space-y-1 pt-1 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex justify-between">
+<span>معرّف الإيصال:</span>
+<span class="font-mono text-on-surface text-label-sm">rcpt_1OzP6qG3</span>
+</div>
+<div class="flex justify-between">
+<span>عمولة منصة جلو (12%):</span>
+<span class="font-mono text-on-surface text-label-sm">102.00 ج.م</span>
+</div>
+<div class="flex justify-between">
+<span>مستحق التحويل للمتجر:</span>
+<span class="font-mono font-bold text-secondary text-label-md">748.00 ج.م</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm border-t border-surface-container mt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">حالة التسوية البنكية</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">مجدولة تلقائياً</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Internal Staff Notes Section -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)]">
+<div class="flex items-center justify-between pb-space-md border-b border-surface-container">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">lock</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">الملاحظات الداخلية للموظفين</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">سري تماماً • لا تظهر للعميلة أو للبائع</p>
+</div>
+</div>
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+            فريق العمليات فقط
+          </span>
+</div>
+<!-- Existing Notes -->
+<div class="mt-space-md space-y-space-sm" id="notesContainer">
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-start gap-space-md">
+<div class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center flex-shrink-0 font-label-md font-bold">
+              ن
+            </div>
+<div class="flex-1">
+<div class="flex items-center justify-between flex-wrap gap-1 mb-1">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-on-surface">نورين</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">مسؤولة العمليات</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">منذ 45 دقيقة (12:30 م)</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+                تم التنسيق مع دار كنعان لتجهيز الفستان للشحن الساحلي السريع عبر سيارة النقل المبردة لضمان وصول التغليف الملكي بحالة ممتازة قبل موعد حفل العشاء.
+              </p>
+</div>
+</div>
+</div>
+<!-- New Note Input Box -->
+<div class="mt-space-md pt-space-md border-t border-surface-container">
+<div class="flex items-center gap-2 mb-2">
+<span class="w-6 h-6 rounded-full bg-primary text-on-primary text-[12px] flex items-center justify-center">ن</span>
+<span class="font-label-sm text-label-sm text-on-surface font-medium">كتابة ملاحظة بصفتك: نورين</span>
+</div>
+<textarea class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md p-space-md rounded-xl focus:outline-none focus:ring-2 focus:ring-primary-container placeholder:text-on-surface-variant resize-none" id="newNoteInput" placeholder="أضف توجيهات الشحن، فحص المنتج، أو تفاصيل الاتصال بالعميلة..." rows="3"></textarea>
+<div class="flex items-center justify-between mt-space-sm flex-wrap gap-2">
+<div class="flex items-center gap-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px]">visibility_off</span>
+<span>تشفير تشغيلي داخلي</span>
+</div>
+<button class="h-10 px-space-md rounded-full bg-primary text-on-primary hover:opacity-95 transition-all font-label-lg text-label-lg flex items-center gap-space-xs shadow-sm active:scale-95" onclick="addStaffNote()">
+<span class="material-symbols-outlined text-[18px]">add_comment</span>
+              إضافة ملاحظة خاصة بالموظفين
+            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- SIDE COLUMN (30% ~ 4 of 12 cols) -->
+<div class="lg:col-span-4 space-y-space-lg">
+<!-- Customer Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)]">
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-container">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">بيانات العميلة</h3>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold">
+<span class="material-symbols-outlined text-[14px]">diamond</span> عميلة VIP
+          </span>
+</div>
+<div class="flex items-center gap-space-md mt-space-md">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-primary font-headline-sm font-bold shadow-sm">
+            ن.م
+          </div>
+<div>
+<div class="font-label-lg text-label-lg text-on-surface font-bold">نور مجدي</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant font-mono">14 طلب ناجح • إجمالي 34,200 ج.م</div>
+</div>
+</div>
+<div class="mt-space-md space-y-space-sm pt-space-sm border-t border-surface-container-low font-body-md text-body-md">
+<div class="flex items-center gap-space-xs text-on-surface">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">call</span>
+<span class="font-mono text-label-md" dir="ltr">+20 1012345678</span>
+<button class="mr-auto text-primary hover:underline font-label-sm">نسخ</button>
+</div>
+<div class="flex items-start gap-space-xs text-on-surface">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px] mt-0.5">pin_drop</span>
+<div>
+<span class="block font-medium">عنوان التوصيل الساحلي:</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">فيلا 42، هاسيندا باي، الكيلو 124، الساحل الشمالي، مصر</span>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-surface-container flex gap-2">
+<button class="flex-1 py-2 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high text-label-sm font-label-sm transition-colors text-center">
+            سجل طلبات العميلة
+          </button>
+<button class="px-3 py-2 rounded-full bg-secondary-fixed text-on-secondary-fixed hover:opacity-90 text-label-sm font-label-sm transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+</button>
+</div>
+</div>
+<!-- Seller / Merchant Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)]">
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-container">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">بيانات متجر البائع</h3>
+<span class="inline-flex items-center gap-1 text-secondary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">verified</span> موثق رسمياً
+          </span>
+</div>
+<div class="flex items-center gap-space-md mt-space-md">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm" data-alt="High-end fashion atelier logo and interior showcase of Dar Kanaan boutique in Alexandria, luxury Mediterranean fashion branding, warm sunlight on natural plaster walls." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMHD0newW48SgCHvc3sX9roWpvL5ID1_8LiFFkX7CnT5VdyAHWYCW1hUYODSB606dfuZYQ3YrhFN63ycLxqGgPg0L0vjOygQoCuPwVg1kbyC3mClAtjYkpjZLV6UVXs6oU_qDHO6p1gFFHcbAivi7vsJH-iofcQK37wjEg2DPJLAkS1ugLrTmIN8Zpbx6fBIMbcEJkFJKeeseenLWtSawQp61d4iSbT_D_U-CrHCg"/>
+<div class="flex-1 min-w-0">
+<div class="font-label-lg text-label-lg text-on-surface truncate">دار كنعان للأزياء</div>
+<div class="flex items-center gap-1 font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-on-surface">4.9</span>
+<span>(310 تقييم مشتري)</span>
+</div>
+</div>
+</div>
+<div class="mt-space-md space-y-space-sm pt-space-sm border-t border-surface-container-low font-body-sm text-body-sm">
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant">موقع المستودع:</span>
+<span class="font-label-md text-label-md text-on-surface">كفر عبده، الإسكندرية</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant">هاتف منسق المتجر:</span>
+<span class="font-mono text-label-md text-on-surface" dir="ltr">+20 3 5429100</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant">متوسط سرعة التجهيز:</span>
+<span class="font-label-md text-label-md text-secondary">2.4 ساعة (ممتاز)</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-surface-container">
+<button class="w-full py-2 rounded-full border border-secondary text-secondary hover:bg-secondary-fixed/20 text-label-sm font-label-sm transition-colors text-center">
+            مراسلة تاجر دار كنعان
+          </button>
+</div>
+</div>
+<!-- Audit Trail / Event Timeline -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)]">
+<div class="flex items-center justify-between pb-space-sm border-b border-surface-container">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">history</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">سجل تدقيق العمليات</h3>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">مزامنة حية</span>
+</div>
+<!-- Chronological Log -->
+<div class="mt-space-md relative pr-4 space-y-space-md before:content-[''] before:absolute before:right-[7px] before:top-2 before:bottom-2 before:w-0.5 before:bg-surface-container">
+<!-- Event 4 (Most recent) -->
+<div class="relative flex items-start gap-space-sm">
+<div class="w-4 h-4 rounded-full bg-primary ring-4 ring-surface-container-lowest z-10 mt-1 flex-shrink-0"></div>
+<div>
+<div class="flex items-center gap-1 flex-wrap">
+<span class="font-label-md text-label-md text-on-surface">فحص تفاصيل العنوان وإضافة ملاحظة</span>
+<span class="font-body-sm text-body-sm text-primary font-semibold">(نورين)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">تم التأكد من استلام مندوب الساحل الشمالي وتحديد بوابة هاسيندا الرئيسية.</p>
+<span class="font-mono text-label-sm text-on-surface-variant">اليوم • 12:30 م</span>
+</div>
+</div>
+<!-- Event 3 -->
+<div class="relative flex items-start gap-space-sm">
+<div class="w-4 h-4 rounded-full bg-secondary ring-4 ring-surface-container-lowest z-10 mt-1 flex-shrink-0"></div>
+<div>
+<div class="flex items-center gap-1 flex-wrap">
+<span class="font-label-md text-label-md text-on-surface">قبول الطلب وبدء التجهيز</span>
+<span class="font-body-sm text-body-sm text-secondary font-semibold">(التاجر: دار كنعان)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">تغليف الفستان وإرفاق كرت العناية الصيفي وتعيين باركود الشحنة.</p>
+<span class="font-mono text-label-sm text-on-surface-variant">اليوم • 12:10 م</span>
+</div>
+</div>
+<!-- Event 2 -->
+<div class="relative flex items-start gap-space-sm">
+<div class="w-4 h-4 rounded-full bg-surface-variant ring-4 ring-surface-container-lowest z-10 mt-1 flex-shrink-0"></div>
+<div>
+<div class="flex items-center gap-1 flex-wrap">
+<span class="font-label-md text-label-md text-on-surface">إشعار التاجر آلياً بتجهيز الطرد</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">(النظام)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">تم إرسال إشعار WhatsApp وتنبيه لوحة التاجر بطلب عاجل للساحل.</p>
+<span class="font-mono text-label-sm text-on-surface-variant">اليوم • 11:48 ص</span>
+</div>
+</div>
+<!-- Event 1 -->
+<div class="relative flex items-start gap-space-sm">
+<div class="w-4 h-4 rounded-full bg-surface-variant ring-4 ring-surface-container-lowest z-10 mt-1 flex-shrink-0"></div>
+<div>
+<div class="flex items-center gap-1 flex-wrap">
+<span class="font-label-md text-label-md text-on-surface">إنشاء الطلب وتأكيد الدفع عبر Stripe</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">(النظام)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">المبلغ 850 ج.م محجوز بنجاح عبر فيزا **4242.</p>
+<span class="font-mono text-label-sm text-on-surface-variant">اليوم • 11:45 ص</span>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-surface-container text-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">معرف التدقيق المشفر: GLW-LOG-9921-X</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Status Transition Warning / Confirmation Modal -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-on-surface/40 backdrop-blur-sm" id="transitionModal">
+<div class="bg-surface-container-lowest w-full max-w-lg rounded-2xl p-space-lg shadow-[0_16px_36px_-6px_rgba(42,23,4,0.2)] text-right">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center mb-space-md text-primary" id="modalIconContainer">
+<span class="material-symbols-outlined text-[26px]" id="modalIcon">warning</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface" id="modalTitle">تأكيد تحويل مسار الطلب</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 leading-relaxed" id="modalDesc">
+        أنت على وشك تحديث حالة الطلب. هذا الإجراء سيقوم بإطلاق إشعارات فورية وتحديث محرك حالة الطلب (Glow State Machine).
+      </p>
+<div class="mt-space-md p-space-md rounded-xl bg-surface-container-low border border-surface-container">
+<div class="font-label-md text-label-md text-on-surface mb-1">قيود محرك الحالات (State Machine Constraints):</div>
+<ul class="text-on-surface-variant font-body-sm text-body-sm space-y-1 list-disc list-inside">
+<li>لا يمكن العودة لحالة "قيد التجهيز" بعد التحويل للشاحن.</li>
+<li>سيتم إرسال رمز استلام OTP تلقائياً لهاتف العميلة نور مجدي.</li>
+</ul>
+</div>
+<div class="flex items-center justify-end gap-space-sm mt-space-lg">
+<button class="px-space-md py-2.5 rounded-full hover:bg-surface-container text-on-surface-variant font-label-lg text-label-lg transition-colors" onclick="closeModal()">
+          إلغاء التراجع
+        </button>
+<button class="px-space-lg py-2.5 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-sm hover:opacity-95 transition-all" id="modalConfirmBtn" onclick="confirmTransitionAction()">
+          تأكيد التحديث
+        </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  let activePendingTransition = null;
+
+  function toggleStatusDropdown() {
+    const dropdown = document.getElementById('statusDropdown');
+    dropdown.classList.toggle('hidden');
+  }
+
+  // Close dropdown on outside click
+  window.addEventListener('click', function(e) {
+    const btn = document.getElementById('statusMenuBtn');
+    const dropdown = document.getElementById('statusDropdown');
+    if (btn && dropdown && !btn.contains(e.target) && !dropdown.contains(e.target)) {
+      dropdown.classList.add('hidden');
+    }
+  });
+
+  function triggerTransition(statusLabel, statusKey, isDestructive = false) {
+    document.getElementById('statusDropdown').classList.add('hidden');
+    activePendingTransition = { statusLabel, statusKey, isDestructive };
+
+    const modal = document.getElementById('transitionModal');
+    const title = document.getElementById('modalTitle');
+    const desc = document.getElementById('modalDesc');
+    const confirmBtn = document.getElementById('modalConfirmBtn');
+    const icon = document.getElementById('modalIcon');
+    const iconContainer = document.getElementById('modalIconContainer');
+
+    title.innerText = 'تحديث الحالة إلى: ' + statusLabel;
+    
+    if (isDestructive) {
+      desc.innerText = 'تنبيه: هذا الإجراء سيقوم بإلغاء الطلب من الإدارة، إرجاع المبلغ المحجوز (850 ج.م) فورياً عبر Stripe إلى بطاقة العميلة، وإعادة حجز المخزون لدار كنعان.';
+      confirmBtn.className = 'px-space-lg py-2.5 rounded-full bg-error text-on-error font-label-lg text-label-lg shadow-sm hover:opacity-95 transition-all';
+      icon.innerText = 'gpp_maybe';
+      iconContainer.className = 'w-12 h-12 rounded-full bg-error-container text-error flex items-center justify-center mb-space-md';
+    } else {
+      desc.innerText = 'سيتم نقل الطلب إلى "' + statusLabel + '" مع تنبيه كابتن Glow Express بالتوجه لمستودع دار كنعان بالإسكندرية.';
+      confirmBtn.className = 'px-space-lg py-2.5 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-sm hover:opacity-95 transition-all';
+      icon.innerText = 'local_shipping';
+      iconContainer.className = 'w-12 h-12 rounded-full bg-surface-container text-primary flex items-center justify-center mb-space-md';
+    }
+
+    modal.classList.remove('hidden');
+  }
+
+  function closeModal() {
+    document.getElementById('transitionModal').classList.add('hidden');
+    activePendingTransition = null;
+  }
+
+  function confirmTransitionAction() {
+    if (!activePendingTransition) return;
+    
+    // Add event to audit trail DOM
+    const auditContainer = document.querySelector('.space-y-space-md.relative');
+    if (auditContainer) {
+      const newEvent = document.createElement('div');
+      newEvent.className = 'relative flex items-start gap-space-sm animate-fadeIn';
+      newEvent.innerHTML = `
+        <div class="w-4 h-4 rounded-full bg-secondary-container text-secondary ring-4 ring-surface-container-lowest z-10 mt-1 flex-shrink-0"></div>
+        <div>
+          <div class="flex items-center gap-1 flex-wrap">
+            <span class="font-label-md text-label-md text-on-surface">تم تحويل الحالة إلى: ${activePendingTransition.statusLabel}</span>
+            <span class="font-body-sm text-body-sm text-primary font-semibold">(نورين)</span>
+          </div>
+          <p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">تم التحقق من قيود محرك التشغيل وتفعيل التحديث اللحظي.</p>
+          <span class="font-mono text-label-sm text-on-surface-variant">الآن</span>
+        </div>
+      `;
+      auditContainer.insertBefore(newEvent, auditContainer.firstChild);
+    }
+
+    closeModal();
+  }
+
+  function addStaffNote() {
+    const input = document.getElementById('newNoteInput');
+    const text = input.value.trim();
+    if (!text) return;
+
+    const container = document.getElementById('notesContainer');
+    const noteEl = document.createElement('div');
+    noteEl.className = 'p-space-md rounded-xl bg-surface-container-low flex items-start gap-space-md animate-fadeIn';
+    noteEl.innerHTML = `
+      <div class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center flex-shrink-0 font-label-md font-bold">
+        ن
+      </div>
+      <div class="flex-1">
+        <div class="flex items-center justify-between flex-wrap gap-1 mb-1">
+          <div class="flex items-center gap-2">
+            <span class="font-label-lg text-label-lg text-on-surface">نورين</span>
+            <span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">مسؤولة العمليات</span>
+          </div>
+          <span class="font-body-sm text-body-sm text-on-surface-variant">الآن</span>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface leading-relaxed">
+          ${escapeHtml(text)}
+        </p>
+      </div>
+    `;
+
+    container.appendChild(noteEl);
+    input.value = '';
+  }
+
+  function downloadInvoiceMock() {
+    const btn = event.currentTarget;
+    const originalText = btn.innerHTML;
+    btn.innerHTML = `<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span> جاري التحميل...`;
+    setTimeout(() => {
+      btn.innerHTML = `<span class="material-symbols-outlined text-[18px] text-secondary">check</span> تم التحميل`;
+      setTimeout(() => { btn.innerHTML = originalText; }, 2000);
+    }, 1200);
+  }
+
+  function escapeHtml(string) {
+    const entityMap = {
+      '&': '&amp;',
+      '<': '&lt;',
+      '>': '&gt;',
+      '"': '&quot;',
+      "'": '&#39;'
+    };
+    return String(string).replace(/[&<>"']/g, function (s) {
+      return entityMap[s];
+    });
+  }
+</script></main></div></body></html>

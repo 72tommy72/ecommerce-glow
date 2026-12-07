@@ -1,0 +1,3466 @@
+{
+  "info": {
+    "name": "STUDIO Commerce API",
+    "description": "Generated from the routers, so it cannot drift from the code.\n\nSet `baseUrl` and run **Auth \u203a Sign in** first \u2014 the login request stores the token into the `token` variable automatically, and every other request inherits it through collection-level bearer auth.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "// Any response that carries a token becomes the collection's token.",
+          "if (pm.response.code < 400) {",
+          "    try {",
+          "        const body = pm.response.json();",
+          "        const token = body.token || body.data?.token || body.results?.token;",
+          "        if (token) pm.collectionVariables.set('token', token);",
+          "    } catch (e) { /* not json */ }",
+          "}",
+          "pm.test('no server error', () => pm.expect(pm.response.code).to.be.below(500));"
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "token",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Admin",
+      "item": [
+        {
+          "name": "GET /admin/stats?days=30 \u2014 everything the dashboard screen needs.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/admin/stats",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "stats"
+              ]
+            },
+            "description": "GET /admin/stats?days=30 \u2014 everything the dashboard screen needs."
+          },
+          "response": []
+        },
+        {
+          "name": "GET /admin/reviews \u2014 moderation feed across every product.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/admin/reviews",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "reviews"
+              ]
+            },
+            "description": "GET /admin/reviews \u2014 moderation feed across every product."
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /admin/reviews/:reviewId \u2014 remove a review and refresh the rating.",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/admin/reviews/:reviewId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "admin",
+                "reviews",
+                ":reviewId"
+              ],
+              "variable": [
+                {
+                  "key": "reviewId",
+                  "value": "{{reviewId}}"
+                }
+              ]
+            },
+            "description": "DELETE /admin/reviews/:reviewId \u2014 remove a review and refresh the rating."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Audit",
+      "item": [
+        {
+          "name": "GET /audit \u2014 read only, and there is no write endpoint on purpose.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/audit",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "audit"
+              ]
+            },
+            "description": "GET /audit \u2014 read only, and there is no write endpoint on purpose."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "POST /auth/register \u2014 create an account and send the activation email.",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/auth/register",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "register"
+              ]
+            },
+            "description": "POST /auth/register \u2014 create an account and send the activation email.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /auth/confirmEmail/:activationCode \u2014 activate an account.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/auth/confirmEmail/:activationCode",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "confirmEmail",
+                ":activationCode"
+              ],
+              "variable": [
+                {
+                  "key": "activationCode",
+                  "value": "{{activationCode}}"
+                }
+              ]
+            },
+            "description": "GET /auth/confirmEmail/:activationCode \u2014 activate an account.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST /auth/login \u2014 authenticate and issue a JWT.",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/auth/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            },
+            "description": "POST /auth/login \u2014 authenticate and issue a JWT.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST /auth/resend-activation \u2014 issues a new confirmation link.",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/auth/resend-activation",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "resend-activation"
+              ]
+            },
+            "description": "POST /auth/resend-activation \u2014 issues a new confirmation link.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /auth/forgetPassword \u2014 email a reset code.",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/auth/forgetPassword",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "forgetPassword"
+              ]
+            },
+            "description": "PATCH /auth/forgetPassword \u2014 email a reset code.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /auth/resetPassword \u2014 set a new password using the reset code.",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/auth/resetPassword",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "resetPassword"
+              ]
+            },
+            "description": "PATCH /auth/resetPassword \u2014 set a new password using the reset code.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /auth/me \u2014 the signed-in user, used to restore the session on refresh.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/auth/me",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "me"
+              ]
+            },
+            "description": "GET /auth/me \u2014 the signed-in user, used to restore the session on refresh."
+          },
+          "response": []
+        },
+        {
+          "name": "POST /auth/logout \u2014 kills the token of the current session.",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/auth/logout",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "logout"
+              ]
+            },
+            "description": "POST /auth/logout \u2014 kills the token of the current session.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST /auth/logout-all \u2014 kills every active session of the user.",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/auth/logout-all",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "logout-all"
+              ]
+            },
+            "description": "POST /auth/logout-all \u2014 kills every active session of the user.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Brand",
+      "item": [
+        {
+          "name": "POST /brand/createBrand \u2014 admin only, multipart field: BrandImage.",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/brand/createBrand",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "brand",
+                "createBrand"
+              ]
+            },
+            "description": "POST /brand/createBrand \u2014 admin only, multipart field: BrandImage.",
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /brand/:brandId \u2014 admin only.",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/brand/:brandId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "brand",
+                ":brandId"
+              ],
+              "variable": [
+                {
+                  "key": "brandId",
+                  "value": "{{brandId}}"
+                }
+              ]
+            },
+            "description": "PATCH /brand/:brandId \u2014 admin only.",
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /brand/:brandId \u2014 admin only.",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/brand/:brandId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "brand",
+                ":brandId"
+              ],
+              "variable": [
+                {
+                  "key": "brandId",
+                  "value": "{{brandId}}"
+                }
+              ]
+            },
+            "description": "DELETE /brand/:brandId \u2014 admin only."
+          },
+          "response": []
+        },
+        {
+          "name": "GET /brand \u2014 public.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/brand",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "brand"
+              ]
+            },
+            "description": "GET /brand \u2014 public.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Cart",
+      "item": [
+        {
+          "name": "POST /cart \u2014 add a product (or update its quantity).",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/cart",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "cart"
+              ]
+            },
+            "description": "POST /cart \u2014 add a product (or update its quantity).",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /cart \u2014 remove a product from the cart.",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/cart",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "cart"
+              ]
+            },
+            "description": "DELETE /cart \u2014 remove a product from the cart."
+          },
+          "response": []
+        },
+        {
+          "name": "GET /cart \u2014 return the current user cart.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/cart",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "cart"
+              ]
+            },
+            "description": "GET /cart \u2014 return the current user cart."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Category",
+      "item": [
+        {
+          "name": "POST /category/createCategory \u2014 admin only, multipart field: categoryImage.",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/category/createCategory",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "category",
+                "createCategory"
+              ]
+            },
+            "description": "POST /category/createCategory \u2014 admin only, multipart field: categoryImage.",
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /category/:categoryId \u2014 admin only.",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/category/:categoryId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "category",
+                ":categoryId"
+              ],
+              "variable": [
+                {
+                  "key": "categoryId",
+                  "value": "{{categoryId}}"
+                }
+              ]
+            },
+            "description": "PATCH /category/:categoryId \u2014 admin only.",
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /category/:categoryId \u2014 admin only.",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/category/:categoryId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "category",
+                ":categoryId"
+              ],
+              "variable": [
+                {
+                  "key": "categoryId",
+                  "value": "{{categoryId}}"
+                }
+              ]
+            },
+            "description": "DELETE /category/:categoryId \u2014 admin only."
+          },
+          "response": []
+        },
+        {
+          "name": "GET /category \u2014 public.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/category",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "category"
+              ]
+            },
+            "description": "GET /category \u2014 public.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "`mergeParams` exposes :categoryId when mounted under the category router. */",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/category/:categoryId/subCategory",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "category",
+                ":categoryId",
+                "subCategory"
+              ],
+              "variable": [
+                {
+                  "key": "categoryId",
+                  "value": "{{categoryId}}"
+                }
+              ]
+            },
+            "description": "`mergeParams` exposes :categoryId when mounted under the category router. */",
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /category/:categoryId/subCategory/:subCategoryId \u2014 admin only.",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/category/:categoryId/subCategory/:subCategoryId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "category",
+                ":categoryId",
+                "subCategory",
+                ":subCategoryId"
+              ],
+              "variable": [
+                {
+                  "key": "categoryId",
+                  "value": "{{categoryId}}"
+                },
+                {
+                  "key": "subCategoryId",
+                  "value": "{{subCategoryId}}"
+                }
+              ]
+            },
+            "description": "PATCH /category/:categoryId/subCategory/:subCategoryId \u2014 admin only.",
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /category/:categoryId/subCategory/:subCategoryId \u2014 admin only.",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/category/:categoryId/subCategory/:subCategoryId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "category",
+                ":categoryId",
+                "subCategory",
+                ":subCategoryId"
+              ],
+              "variable": [
+                {
+                  "key": "categoryId",
+                  "value": "{{categoryId}}"
+                },
+                {
+                  "key": "subCategoryId",
+                  "value": "{{subCategoryId}}"
+                }
+              ]
+            },
+            "description": "DELETE /category/:categoryId/subCategory/:subCategoryId \u2014 admin only."
+          },
+          "response": []
+        },
+        {
+          "name": "GET /subCategory \u2014 public.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/category/:categoryId/subCategory",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "category",
+                ":categoryId",
+                "subCategory"
+              ],
+              "variable": [
+                {
+                  "key": "categoryId",
+                  "value": "{{categoryId}}"
+                }
+              ]
+            },
+            "description": "GET /subCategory \u2014 public.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Contact",
+      "item": [
+        {
+          "name": "POST /contact \u2014 public.",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/contact",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contact"
+              ]
+            },
+            "description": "POST /contact \u2014 public.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Coupon",
+      "item": [
+        {
+          "name": "POST /coupon \u2014 admin only.",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/coupon",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "coupon"
+              ]
+            },
+            "description": "POST /coupon \u2014 admin only.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /coupon/:code \u2014 admin only.",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/coupon/:code",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "coupon",
+                ":code"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": "{{code}}"
+                }
+              ]
+            },
+            "description": "PATCH /coupon/:code \u2014 admin only.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /coupon/:code \u2014 admin only.",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/coupon/:code",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "coupon",
+                ":code"
+              ],
+              "variable": [
+                {
+                  "key": "code",
+                  "value": "{{code}}"
+                }
+              ]
+            },
+            "description": "DELETE /coupon/:code \u2014 admin only."
+          },
+          "response": []
+        },
+        {
+          "name": "GET /coupon \u2014 admin only.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/coupon",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "coupon"
+              ]
+            },
+            "description": "GET /coupon \u2014 admin only."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Giftcard",
+      "item": [
+        {
+          "name": "POST /giftcard/check",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/giftcard/check",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "giftcard",
+                "check"
+              ]
+            },
+            "description": "POST /giftcard/check",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST /giftcard/redeem",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/giftcard/redeem",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "giftcard",
+                "redeem"
+              ]
+            },
+            "description": "POST /giftcard/redeem",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /giftcard",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/giftcard",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "giftcard"
+              ]
+            },
+            "description": "GET /giftcard"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /giftcard",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/giftcard",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "giftcard"
+              ]
+            },
+            "description": "POST /giftcard",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /giftcard/:giftCardId",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/giftcard/:giftCardId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "giftcard",
+                ":giftCardId"
+              ],
+              "variable": [
+                {
+                  "key": "giftCardId",
+                  "value": "{{giftCardId}}"
+                }
+              ]
+            },
+            "description": "DELETE /giftcard/:giftCardId"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Health",
+      "item": [
+        {
+          "name": "Liveness \u2014 is the process running.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/health/live",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "health",
+                "live"
+              ]
+            },
+            "description": "Liveness \u2014 is the process running.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Readiness \u2014 should this instance receive traffic.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/health/ready",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "health",
+                "ready"
+              ]
+            },
+            "description": "Readiness \u2014 should this instance receive traffic.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Loyalty",
+      "item": [
+        {
+          "name": "GET /loyalty \u2014 the caller's own balance and ledger.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/loyalty",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "loyalty"
+              ]
+            },
+            "description": "GET /loyalty \u2014 the caller's own balance and ledger."
+          },
+          "response": []
+        },
+        {
+          "name": "POST /loyalty/adjust \u2014 a manual correction, always audited.",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/loyalty/adjust",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "loyalty",
+                "adjust"
+              ]
+            },
+            "description": "POST /loyalty/adjust \u2014 a manual correction, always audited.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /loyalty/:userId",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/loyalty/:userId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "loyalty",
+                ":userId"
+              ],
+              "variable": [
+                {
+                  "key": "userId",
+                  "value": "{{userId}}"
+                }
+              ]
+            },
+            "description": "GET /loyalty/:userId"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Notification",
+      "item": [
+        {
+          "name": "GET /notification \u2014 the caller's own in-app feed.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/notification",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "notification"
+              ]
+            },
+            "description": "GET /notification \u2014 the caller's own in-app feed."
+          },
+          "response": []
+        },
+        {
+          "name": "GET /notification/history \u2014 staff: every send, with its delivery status.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/notification/history",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "notification",
+                "history"
+              ]
+            },
+            "description": "GET /notification/history \u2014 staff: every send, with its delivery status."
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /notification/read-all",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/notification/read-all",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "notification",
+                "read-all"
+              ]
+            },
+            "description": "PATCH /notification/read-all",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /notification/:notificationId/read",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/notification/:notificationId/read",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "notification",
+                ":notificationId",
+                "read"
+              ],
+              "variable": [
+                {
+                  "key": "notificationId",
+                  "value": "{{notificationId}}"
+                }
+              ]
+            },
+            "description": "PATCH /notification/:notificationId/read",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Order",
+      "item": [
+        {
+          "name": "POST /order/webhook \u2014 stripe payment confirmation (raw body, no auth).",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/order/webhook",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "order",
+                "webhook"
+              ]
+            },
+            "description": "POST /order/webhook \u2014 stripe payment confirmation (raw body, no auth).",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST /order \u2014 place the current cart as an order.",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/order",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "order"
+              ]
+            },
+            "description": "POST /order \u2014 place the current cart as an order.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /order \u2014 order history of the signed-in user.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/order",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "order"
+              ]
+            },
+            "description": "GET /order \u2014 order history of the signed-in user."
+          },
+          "response": []
+        },
+        {
+          "name": "GET /order/all \u2014 every order (admin). Declared before /:orderId on purpose.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/order/all",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "order",
+                "all"
+              ]
+            },
+            "description": "GET /order/all \u2014 every order (admin). Declared before /:orderId on purpose."
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /order/:orderId/status \u2014 move an order to shipped / delivered (admin).",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/order/:orderId/status",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "order",
+                ":orderId",
+                "status"
+              ],
+              "variable": [
+                {
+                  "key": "orderId",
+                  "value": "{{orderId}}"
+                }
+              ]
+            },
+            "description": "PATCH /order/:orderId/status \u2014 move an order to shipped / delivered (admin).",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /order/:orderId \u2014 a single order, owner or admin only.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/order/:orderId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "order",
+                ":orderId"
+              ],
+              "variable": [
+                {
+                  "key": "orderId",
+                  "value": "{{orderId}}"
+                }
+              ]
+            },
+            "description": "GET /order/:orderId \u2014 a single order, owner or admin only."
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /order/:orderId \u2014 cancel an order and restore the stock.",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/order/:orderId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "order",
+                ":orderId"
+              ],
+              "variable": [
+                {
+                  "key": "orderId",
+                  "value": "{{orderId}}"
+                }
+              ]
+            },
+            "description": "PATCH /order/:orderId \u2014 cancel an order and restore the stock.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Post",
+      "item": [
+        {
+          "name": "GET /post \u2014 public index, published only.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/post",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "post"
+              ]
+            },
+            "description": "GET /post \u2014 public index, published only.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /post/all \u2014 admin index including drafts.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/post/all",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "post",
+                "all"
+              ]
+            },
+            "description": "GET /post/all \u2014 admin index including drafts."
+          },
+          "response": []
+        },
+        {
+          "name": "POST /post \u2014 admin only, multipart field: coverImage.",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/post",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "post"
+              ]
+            },
+            "description": "POST /post \u2014 admin only, multipart field: coverImage.",
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /post/:postId \u2014 admin only.",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/post/:postId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "post",
+                ":postId"
+              ],
+              "variable": [
+                {
+                  "key": "postId",
+                  "value": "{{postId}}"
+                }
+              ]
+            },
+            "description": "PATCH /post/:postId \u2014 admin only.",
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /post/:postId \u2014 admin only.",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/post/:postId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "post",
+                ":postId"
+              ],
+              "variable": [
+                {
+                  "key": "postId",
+                  "value": "{{postId}}"
+                }
+              ]
+            },
+            "description": "DELETE /post/:postId \u2014 admin only."
+          },
+          "response": []
+        },
+        {
+          "name": "GET /post/:slug \u2014 public.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/post/:slug",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "post",
+                ":slug"
+              ],
+              "variable": [
+                {
+                  "key": "slug",
+                  "value": "{{slug}}"
+                }
+              ]
+            },
+            "description": "GET /post/:slug \u2014 public.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Product",
+      "item": [
+        {
+          "name": "Reviews live under a product: /product/:productId/review */",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/product",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "product"
+              ]
+            },
+            "description": "Reviews live under a product: /product/:productId/review */",
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /product/:productId \u2014 admin only, images are optional.",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/product/:productId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "product",
+                ":productId"
+              ],
+              "variable": [
+                {
+                  "key": "productId",
+                  "value": "{{productId}}"
+                }
+              ]
+            },
+            "description": "PATCH /product/:productId \u2014 admin only, images are optional.",
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /product/:productId \u2014 admin only.",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/product/:productId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "product",
+                ":productId"
+              ],
+              "variable": [
+                {
+                  "key": "productId",
+                  "value": "{{productId}}"
+                }
+              ]
+            },
+            "description": "DELETE /product/:productId \u2014 admin only."
+          },
+          "response": []
+        },
+        {
+          "name": "GET /product \u2014 public, supports ?page= &sort= &fields= plus schema filters.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/product",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "product"
+              ]
+            },
+            "description": "GET /product \u2014 public, supports ?page= &sort= &fields= plus schema filters.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /product/category/:categoryId \u2014 public.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/product/category/:categoryId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "product",
+                "category",
+                ":categoryId"
+              ],
+              "variable": [
+                {
+                  "key": "categoryId",
+                  "value": "{{categoryId}}"
+                }
+              ]
+            },
+            "description": "GET /product/category/:categoryId \u2014 public.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /product/single/:productId \u2014 public.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/product/single/:productId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "product",
+                "single",
+                ":productId"
+              ],
+              "variable": [
+                {
+                  "key": "productId",
+                  "value": "{{productId}}"
+                }
+              ]
+            },
+            "description": "GET /product/single/:productId \u2014 public.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "`mergeParams` exposes :productId from the product router. */",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/product/:productId/review",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "product",
+                ":productId",
+                "review"
+              ],
+              "variable": [
+                {
+                  "key": "productId",
+                  "value": "{{productId}}"
+                }
+              ]
+            },
+            "description": "`mergeParams` exposes :productId from the product router. */",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST /product/:productId/review \u2014 one review per user per product.",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/product/:productId/review",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "product",
+                ":productId",
+                "review"
+              ],
+              "variable": [
+                {
+                  "key": "productId",
+                  "value": "{{productId}}"
+                }
+              ]
+            },
+            "description": "POST /product/:productId/review \u2014 one review per user per product.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /product/:productId/review/:reviewId \u2014 owner only.",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/product/:productId/review/:reviewId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "product",
+                ":productId",
+                "review",
+                ":reviewId"
+              ],
+              "variable": [
+                {
+                  "key": "productId",
+                  "value": "{{productId}}"
+                },
+                {
+                  "key": "reviewId",
+                  "value": "{{reviewId}}"
+                }
+              ]
+            },
+            "description": "PATCH /product/:productId/review/:reviewId \u2014 owner only.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /product/:productId/review/:reviewId \u2014 owner or admin.",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/product/:productId/review/:reviewId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "product",
+                ":productId",
+                "review",
+                ":reviewId"
+              ],
+              "variable": [
+                {
+                  "key": "productId",
+                  "value": "{{productId}}"
+                },
+                {
+                  "key": "reviewId",
+                  "value": "{{reviewId}}"
+                }
+              ]
+            },
+            "description": "DELETE /product/:productId/review/:reviewId \u2014 owner or admin."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Report",
+      "item": [
+        {
+          "name": "GET /report/also-bought/:productId \u2014 public, it drives the product page.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/report/also-bought/:productId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "report",
+                "also-bought",
+                ":productId"
+              ],
+              "variable": [
+                {
+                  "key": "productId",
+                  "value": "{{productId}}"
+                }
+              ]
+            },
+            "description": "GET /report/also-bought/:productId \u2014 public, it drives the product page.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /report/sales",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/report/sales",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "report",
+                "sales"
+              ]
+            },
+            "description": "GET /report/sales"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /report/products",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/report/products",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "report",
+                "products"
+              ]
+            },
+            "description": "GET /report/products"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /report/customers",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/report/customers",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "report",
+                "customers"
+              ]
+            },
+            "description": "GET /report/customers"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /report/categories",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/report/categories",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "report",
+                "categories"
+              ]
+            },
+            "description": "GET /report/categories"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Returns",
+      "item": [
+        {
+          "name": "POST /returns \u2014 a customer opens a request against their own order.",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/returns",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "returns"
+              ]
+            },
+            "description": "POST /returns \u2014 a customer opens a request against their own order.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /returns \u2014 scoped: own for a customer, all for staff.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/returns",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "returns"
+              ]
+            },
+            "description": "GET /returns \u2014 scoped: own for a customer, all for staff."
+          },
+          "response": []
+        },
+        {
+          "name": "GET /returns/:returnId",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/returns/:returnId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "returns",
+                ":returnId"
+              ],
+              "variable": [
+                {
+                  "key": "returnId",
+                  "value": "{{returnId}}"
+                }
+              ]
+            },
+            "description": "GET /returns/:returnId"
+          },
+          "response": []
+        },
+        {
+          "name": "The staff side of the lifecycle. Each step is a separate decision.",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/returns/:returnId/decision",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "returns",
+                ":returnId",
+                "decision"
+              ],
+              "variable": [
+                {
+                  "key": "returnId",
+                  "value": "{{returnId}}"
+                }
+              ]
+            },
+            "description": "The staff side of the lifecycle. Each step is a separate decision.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST /returns/:returnId/receipt",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/returns/:returnId/receipt",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "returns",
+                ":returnId",
+                "receipt"
+              ],
+              "variable": [
+                {
+                  "key": "returnId",
+                  "value": "{{returnId}}"
+                }
+              ]
+            },
+            "description": "POST /returns/:returnId/receipt",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST /returns/:returnId/inspection",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/returns/:returnId/inspection",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "returns",
+                ":returnId",
+                "inspection"
+              ],
+              "variable": [
+                {
+                  "key": "returnId",
+                  "value": "{{returnId}}"
+                }
+              ]
+            },
+            "description": "POST /returns/:returnId/inspection",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST /returns/:returnId/refund \u2014 finance only.",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/returns/:returnId/refund",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "returns",
+                ":returnId",
+                "refund"
+              ],
+              "variable": [
+                {
+                  "key": "returnId",
+                  "value": "{{returnId}}"
+                }
+              ]
+            },
+            "description": "POST /returns/:returnId/refund \u2014 finance only.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Search",
+      "item": [
+        {
+          "name": "GET /search",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/search",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "search"
+              ]
+            },
+            "description": "GET /search",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /search/suggest",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/search/suggest",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "search",
+                "suggest"
+              ]
+            },
+            "description": "GET /search/suggest",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Settings",
+      "item": [
+        {
+          "name": "GET /settings \u2014 the full set, defaults merged with stored overrides.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/settings",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "settings"
+              ]
+            },
+            "description": "GET /settings \u2014 the full set, defaults merged with stored overrides."
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /settings/:key",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/settings/:key",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "settings",
+                ":key"
+              ],
+              "variable": [
+                {
+                  "key": "key",
+                  "value": "{{key}}"
+                }
+              ]
+            },
+            "description": "PATCH /settings/:key",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /settings/:key \u2014 drop the override, fall back to the default.",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/settings/:key",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "settings",
+                ":key"
+              ],
+              "variable": [
+                {
+                  "key": "key",
+                  "value": "{{key}}"
+                }
+              ]
+            },
+            "description": "DELETE /settings/:key \u2014 drop the override, fall back to the default."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Shipping",
+      "item": [
+        {
+          "name": "GET /shipping/quote \u2014 public, so the cart can show delivery before sign-in.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/shipping/quote",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "shipping",
+                "quote"
+              ]
+            },
+            "description": "GET /shipping/quote \u2014 public, so the cart can show delivery before sign-in.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /shipping/zones",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/shipping/zones",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "shipping",
+                "zones"
+              ]
+            },
+            "description": "GET /shipping/zones"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /shipping/zones",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/shipping/zones",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "shipping",
+                "zones"
+              ]
+            },
+            "description": "POST /shipping/zones",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /shipping/zones/:zoneId",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/shipping/zones/:zoneId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "shipping",
+                "zones",
+                ":zoneId"
+              ],
+              "variable": [
+                {
+                  "key": "zoneId",
+                  "value": "{{zoneId}}"
+                }
+              ]
+            },
+            "description": "PATCH /shipping/zones/:zoneId",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /shipping/zones/:zoneId",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/shipping/zones/:zoneId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "shipping",
+                "zones",
+                ":zoneId"
+              ],
+              "variable": [
+                {
+                  "key": "zoneId",
+                  "value": "{{zoneId}}"
+                }
+              ]
+            },
+            "description": "DELETE /shipping/zones/:zoneId"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /shipping/methods",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/shipping/methods",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "shipping",
+                "methods"
+              ]
+            },
+            "description": "GET /shipping/methods"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /shipping/methods",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/shipping/methods",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "shipping",
+                "methods"
+              ]
+            },
+            "description": "POST /shipping/methods",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /shipping/methods/:methodId",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/shipping/methods/:methodId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "shipping",
+                "methods",
+                ":methodId"
+              ],
+              "variable": [
+                {
+                  "key": "methodId",
+                  "value": "{{methodId}}"
+                }
+              ]
+            },
+            "description": "PATCH /shipping/methods/:methodId",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /shipping/methods/:methodId",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/shipping/methods/:methodId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "shipping",
+                "methods",
+                ":methodId"
+              ],
+              "variable": [
+                {
+                  "key": "methodId",
+                  "value": "{{methodId}}"
+                }
+              ]
+            },
+            "description": "DELETE /shipping/methods/:methodId"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Subcategory",
+      "item": [
+        {
+          "name": "`mergeParams` exposes :categoryId when mounted under the category router. */",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/subCategory",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "subCategory"
+              ]
+            },
+            "description": "`mergeParams` exposes :categoryId when mounted under the category router. */",
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /category/:categoryId/subCategory/:subCategoryId \u2014 admin only.",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/subCategory/:subCategoryId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "subCategory",
+                ":subCategoryId"
+              ],
+              "variable": [
+                {
+                  "key": "subCategoryId",
+                  "value": "{{subCategoryId}}"
+                }
+              ]
+            },
+            "description": "PATCH /category/:categoryId/subCategory/:subCategoryId \u2014 admin only.",
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /category/:categoryId/subCategory/:subCategoryId \u2014 admin only.",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/subCategory/:subCategoryId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "subCategory",
+                ":subCategoryId"
+              ],
+              "variable": [
+                {
+                  "key": "subCategoryId",
+                  "value": "{{subCategoryId}}"
+                }
+              ]
+            },
+            "description": "DELETE /category/:categoryId/subCategory/:subCategoryId \u2014 admin only."
+          },
+          "response": []
+        },
+        {
+          "name": "GET /subCategory \u2014 public.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/subCategory",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "subCategory"
+              ]
+            },
+            "description": "GET /subCategory \u2014 public.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Tax",
+      "item": [
+        {
+          "name": "GET /tax/classes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/tax/classes",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tax",
+                "classes"
+              ]
+            },
+            "description": "GET /tax/classes"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /tax/classes",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/tax/classes",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tax",
+                "classes"
+              ]
+            },
+            "description": "POST /tax/classes",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /tax/classes/:taxClassId",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/tax/classes/:taxClassId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tax",
+                "classes",
+                ":taxClassId"
+              ],
+              "variable": [
+                {
+                  "key": "taxClassId",
+                  "value": "{{taxClassId}}"
+                }
+              ]
+            },
+            "description": "DELETE /tax/classes/:taxClassId"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /tax/rates",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/tax/rates",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tax",
+                "rates"
+              ]
+            },
+            "description": "GET /tax/rates"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /tax/rates",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/tax/rates",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tax",
+                "rates"
+              ]
+            },
+            "description": "POST /tax/rates",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /tax/rates/:rateId",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/tax/rates/:rateId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tax",
+                "rates",
+                ":rateId"
+              ],
+              "variable": [
+                {
+                  "key": "rateId",
+                  "value": "{{rateId}}"
+                }
+              ]
+            },
+            "description": "PATCH /tax/rates/:rateId",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /tax/rates/:rateId",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/tax/rates/:rateId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tax",
+                "rates",
+                ":rateId"
+              ],
+              "variable": [
+                {
+                  "key": "rateId",
+                  "value": "{{rateId}}"
+                }
+              ]
+            },
+            "description": "DELETE /tax/rates/:rateId"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "User",
+      "item": [
+        {
+          "name": "GET /user/profile \u2014 the signed-in user.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/user/profile",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "user",
+                "profile"
+              ]
+            },
+            "description": "GET /user/profile \u2014 the signed-in user."
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /user/profile \u2014 update name / phone / gender.",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/user/profile",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "user",
+                "profile"
+              ]
+            },
+            "description": "PATCH /user/profile \u2014 update name / phone / gender.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /user/password \u2014 requires the old password, logs out every session.",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/user/password",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "user",
+                "password"
+              ]
+            },
+            "description": "PATCH /user/password \u2014 requires the old password, logs out every session.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /user/profile-image \u2014 multipart field: profileImage.",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/user/profile-image",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "user",
+                "profile-image"
+              ]
+            },
+            "description": "PATCH /user/profile-image \u2014 multipart field: profileImage.",
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /user/profile \u2014 soft delete of the account.",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/user/profile",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "user",
+                "profile"
+              ]
+            },
+            "description": "DELETE /user/profile \u2014 soft delete of the account."
+          },
+          "response": []
+        },
+        {
+          "name": "GET /user \u2014 paginated list of users.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/user",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "user"
+              ]
+            },
+            "description": "GET /user \u2014 paginated list of users."
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH /user/:userId/role \u2014 promote or demote a user.",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/user/:userId/role",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "user",
+                ":userId",
+                "role"
+              ],
+              "variable": [
+                {
+                  "key": "userId",
+                  "value": "{{userId}}"
+                }
+              ]
+            },
+            "description": "PATCH /user/:userId/role \u2014 promote or demote a user.",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Wallet",
+      "item": [
+        {
+          "name": "GET /wallet",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/wallet",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "wallet"
+              ]
+            },
+            "description": "GET /wallet"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /wallet/adjust",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/wallet/adjust",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "wallet",
+                "adjust"
+              ]
+            },
+            "description": "POST /wallet/adjust",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /wallet/:userId",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/wallet/:userId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "wallet",
+                ":userId"
+              ],
+              "variable": [
+                {
+                  "key": "userId",
+                  "value": "{{userId}}"
+                }
+              ]
+            },
+            "description": "GET /wallet/:userId"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Wishlist",
+      "item": [
+        {
+          "name": "GET /wishlist \u2014 products saved by the signed-in user.",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/wishlist",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "wishlist"
+              ]
+            },
+            "description": "GET /wishlist \u2014 products saved by the signed-in user."
+          },
+          "response": []
+        },
+        {
+          "name": "POST /wishlist \u2014 add a product (idempotent, no duplicates).",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/wishlist",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "wishlist"
+              ]
+            },
+            "description": "POST /wishlist \u2014 add a product (idempotent, no duplicates).",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /wishlist/:productId \u2014 remove a product.",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/wishlist/:productId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "wishlist",
+                ":productId"
+              ],
+              "variable": [
+                {
+                  "key": "productId",
+                  "value": "{{productId}}"
+                }
+              ]
+            },
+            "description": "DELETE /wishlist/:productId \u2014 remove a product."
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

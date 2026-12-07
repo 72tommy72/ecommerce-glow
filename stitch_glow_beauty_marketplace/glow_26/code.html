@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;font-family:'IBM Plex Sans Arabic','Plus Jakarta Sans',sans-serif;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-background": "#281812", "surface": "#fff8f6", "on-secondary": "#ffffff", "surface-bright": "#fff8f6", "on-tertiary-fixed-variant": "#544600", "tertiary": "#705d00", "on-surface-variant": "#57423b", "inverse-primary": "#ffb59c", "inverse-on-surface": "#ffede8", "secondary-container": "#9deee4", "primary-fixed": "#ffdbcf", "surface-variant": "#fbdcd2", "error": "#ba1a1a", "primary": "#a43c12", "on-primary-fixed-variant": "#822800", "tertiary-container": "#c1a200", "primary-fixed-dim": "#ffb59c", "surface-container": "#ffe9e3", "on-secondary-fixed-variant": "#00504a", "on-error": "#ffffff", "tertiary-fixed-dim": "#e9c400", "inverse-surface": "#3f2c26", "on-error-container": "#93000a", "on-tertiary-fixed": "#221b00", "secondary": "#016a62", "on-secondary-fixed": "#00201d", "on-primary-fixed": "#380c00", "on-secondary-container": "#0c6f66", "surface-container-low": "#fff1ec", "surface-container-high": "#ffe2d9", "surface-dim": "#f2d3ca", "error-container": "#ffdad6", "secondary-fixed": "a0f1e7", "on-tertiary": "#ffffff", "outline": "#8b7169", "surface-container-highest": "#fbdcd2", "secondary-fixed-dim": "#84d5cb", "background": "#fff8f6", "tertiary-fixed": "#ffe16e", "surface-container-lowest": "#ffffff", "on-tertiary-container": "#463900", "surface-tint": "#a43c12", "on-primary-container": "#6c2000", "outline-variant": "#dec0b6", "primary-container": "#ff7f50", "on-primary": "#ffffff", "on-surface": "#281812" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xs": "0.25rem", "space-sm": "0.5rem", "margin-mobile": "1rem", "margin": "1.5rem", "space-lg": "1.5rem", "space-md": "1rem", "space-xl": "2rem", "gutter-mobile": "0.75rem", "gutter": "1rem" }, fontFamily: { "headline-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"] }, fontSize: { "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "30px", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "700" }], "display-lg": ["34px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-lg": ["26px", { "lineHeight": "38px", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface flex flex-col min-h-screen selection:bg-primary-container selection:text-on-primary"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)]"><div class="h-16 px-margin-mobile flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="رجوع" class="w-11 h-11 -mr-2 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container-low transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_forward</span></button><h1 class="font-headline-md text-headline-md text-on-surface tracking-tight truncate max-w-[200px]">Seller Public Store</h1></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="flex flex-col relative w-full pt-16 pb-safe bg-surface min-h-screen"><div class="flex flex-col w-full pb-12 overflow-hidden select-none">
+<!-- Cover Image & Floating Ambient Actions -->
+<div class="relative w-full px-margin-mobile pt-space-xs">
+<div class="relative w-full h-48 rounded-2xl overflow-hidden shadow-[0_8px_24px_-4px_rgba(164,60,18,0.08)] bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Editorial sun-drenched Mediterranean coastal boutique in Alexandria North Coast. Architectural terracotta columns, warm sunlight casting palm shadows over polished white marble, draped natural linen fabrics in sand and soft coral tones. Elegant, bright, airy, high-end resort aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaMlJBVIPiDoTRhUaw80H3p1crJZvGPnQA2K3mVQs31mwelwCkg9aN1kVblNu8lb396a59LIZPW59Ft3qz7T_r1ohY8f3dYT8F1ycmhcnR-FiJlvCCn1p_5LXAEJ-MN2y3Jn5l-VPw8EVzSTTi6OXvNr8HahxpUt2Gk_e4P9sXx1ZThMdPwtc7aMfXVnWm_LngSXPJ1yUR5juj1mDTqufYDk6yNDrUgDash5-vb-I"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 via-transparent to-black/20"></div>
+<!-- Quick Action Badges Over Cover -->
+<div class="absolute top-3 left-3 flex items-center gap-2">
+<button aria-label="مشاركة المتجر" class="w-10 h-10 rounded-full bg-surface/90 backdrop-blur-md flex items-center justify-center text-on-surface shadow-sm active:scale-95 transition-transform" id="shareBtn">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</button>
+<button aria-label="حقيبة التسوق" class="relative w-10 h-10 rounded-full bg-surface/90 backdrop-blur-md flex items-center justify-center text-on-surface shadow-sm active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[20px]">local_mall</span>
+<span class="absolute top-1 right-1 w-2.5 h-2.5 bg-primary rounded-full"></span>
+</button>
+</div>
+<!-- Location Badge -->
+<div class="absolute bottom-3 right-3 flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/85 backdrop-blur-md shadow-sm">
+<span class="material-symbols-outlined text-primary text-[15px]">location_on</span>
+<span class="font-label-sm text-label-sm text-on-surface">الإسكندرية • الساحل الشمالي</span>
+</div>
+</div>
+</div>
+<!-- Store Profile Header (Overlapping Card) -->
+<div class="relative px-margin-mobile -mt-10 z-10">
+<div class="bg-surface-container-lowest rounded-2xl p-4 shadow-[0_8px_24px_-4px_rgba(164,60,18,0.08)] flex flex-col gap-3">
+<!-- Top Row: Avatar & Brand Titles -->
+<div class="flex items-start gap-3">
+<!-- Logo Avatar with golden sun frame -->
+<div class="relative w-18 h-18 -mt-8 flex-shrink-0">
+<div class="w-16 h-16 rounded-full p-0.5 bg-gradient-to-tr from-tertiary-fixed via-tertiary to-primary shadow-md overflow-hidden bg-surface">
+<img class="w-full h-full rounded-full object-cover" data-alt="Luxury Mediterranean fashion brand logo emblem. Monogram C and K crafted in golden calligraphic strokes against a creamy warm ivory terracotta linen texture background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_pwZzxDI_Y0RQr4CdxlWPgmedulpLlCsdJZ8DTaLuXo2Wc3iS0zXAWCoAaPhKcGVkDkRuahR8X93a71f9PtNKUb2LgrsONrBcBwKOvquEwntY5OUWpCxCevv8glmmvopVty11LBWMoCTcbhXR1ewHBMfw1S5KX_SYqbY7geylMqyfWPI5Kz6Vm6DkoSzoKkhH74jMduzHrAbUVithdmZ8bkU1MB03XE9YXEip9vA"/>
+</div>
+<span class="absolute bottom-0 right-1 w-5 h-5 bg-secondary text-on-secondary rounded-full flex items-center justify-center shadow-sm text-[12px]">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</span>
+</div>
+<!-- Name & Badges -->
+<div class="flex flex-col flex-1 min-w-0 pt-0.5">
+<div class="flex items-center gap-2 flex-wrap">
+<h2 class="font-headline-md text-headline-md text-on-surface truncate">دار كنعان للأزياء</h2>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-fixed-variant font-label-sm text-label-sm">
+<span>بائع موثّق</span>
+<span class="material-symbols-outlined text-[12px]">check_circle</span>
+</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant font-medium mt-0.5">Canaan Atelier • هوت كوتور ساحلي</p>
+</div>
+</div>
+<!-- Bio Statement -->
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+        دار أزياء إسكندرانية متخصصة في خامات الكتان المصري الطبيعي وتصاميم الريفييرا الصيفية الفاخرة. استوحيت كل قطعة لتمنحكِ سحر شواطئ البحر الأبيض المتوسط.
+      </p>
+<!-- Store Stats Row -->
+<div class="grid grid-cols-3 gap-2 py-2.5 px-3 rounded-xl bg-surface-container-low text-center">
+<div class="flex flex-col items-center justify-center">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px] text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">4.9</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">1.2k تقييم</span>
+</div>
+<div class="flex flex-col items-center justify-center border-x-0">
+<span class="font-headline-sm text-headline-sm text-on-surface">18.4k</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">متابع ومتابِعة</span>
+</div>
+<div class="flex flex-col items-center justify-center">
+<span class="font-headline-sm text-headline-sm text-on-surface">48</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">تصميم صيفي</span>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="grid grid-cols-5 gap-2 pt-1">
+<button class="col-span-3 h-11 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-[0_4px_16px_-2px_rgba(164,60,18,0.15)] active:scale-98 transition-all" id="followButton" onclick="toggleFollow()">
+<span class="material-symbols-outlined text-[18px]" id="followIcon">person_add</span>
+<span id="followText">متابعة المتجر</span>
+</button>
+<button class="col-span-2 h-11 rounded-full bg-surface-container-high text-secondary font-label-lg text-label-lg flex items-center justify-center gap-1.5 active:bg-secondary-container transition-all">
+<span class="material-symbols-outlined text-[19px]">chat_bubble_outline</span>
+<span>تواصل</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Store Guarantee & Policies Bento Banner -->
+<div class="px-margin-mobile mt-3">
+<div class="bg-gradient-to-r from-surface-container via-surface-container-high to-surface-container rounded-2xl p-3.5 flex flex-col gap-2.5">
+<!-- Fast Shipping North Coast -->
+<div class="flex items-start gap-2.5">
+<div class="w-8 h-8 rounded-full bg-secondary text-on-secondary flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">شحن فوري بالساحل الشمالي (خلال 4 ساعات)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">تغطية خاصة لقرى مراسي، هاسيندا، وسيدي عبد الرحمن والعلمين الجديدة.</span>
+</div>
+</div>
+<!-- Returns Guarantee -->
+<div class="flex items-start gap-2.5 pt-1">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">published_with_changes</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">استرجاع واستبدال مجاني خلال 14 يوماً</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">معاينة الطلب عند الاستلام وتجربة المقاس فوراً عبر Glow Express.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Category & Filter Tabs -->
+<div class="mt-4 px-margin-mobile">
+<div class="flex items-center justify-between border-b-0">
+<div class="flex items-center gap-1 overflow-x-auto no-scrollbar py-1">
+<button class="tab-btn active-tab relative px-4 py-2 rounded-full font-label-md text-label-md transition-all text-on-primary bg-primary-container shadow-sm" onclick="switchTab(0)">
+<span>المنتجات (48)</span>
+</button>
+<button class="tab-btn px-4 py-2 rounded-full font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low" onclick="switchTab(1)">
+<span>التقييمات (1.2k)</span>
+</button>
+<button class="tab-btn px-4 py-2 rounded-full font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low" onclick="switchTab(2)">
+<span>عن الدار والشهادات</span>
+</button>
+</div>
+<button aria-label="تصفية" class="w-9 h-9 rounded-full bg-surface-container-low text-on-surface flex items-center justify-center flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+</div>
+</div>
+<!-- Tab 0: Products Grid -->
+<div class="tab-pane flex flex-col gap-3 px-margin-mobile mt-3" id="tabContent0">
+<!-- Sub-filter chips for products -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5">
+<span class="px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm whitespace-nowrap">الكل (48)</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap">فساتين ريفييرا</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap">أطقم كتان ملكي</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap">كيمونو وأوشحة</span>
+</div>
+<!-- 2-Column Product Grid -->
+<div class="grid grid-cols-2 gap-gutter-mobile mt-1">
+<!-- Product 1 -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] flex flex-col group relative">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Young North African model wearing an ethereal white and coral Egyptian pure linen wrap dress on a sunlit balcony overlooking the azure Mediterranean sea. Minimalist luxury fashion editorial." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAknqxzKopfLQxZDkR2j3hI95rB_7JJ8jk2umxJC4dz-5m5sOWJ4UbQn6C7rR6oq5O8o9gis51UBqMqKp7krgLT0AWPdNkckU42lUKnJe6qEQQmNiDTLnpT430enzTSvlF44Bt13j_etmCGIkQKoX8cYM42O_T6HfdfOceXI4AYw-0vctCwStOWojJZVbC0hESEKeB0RoGUgcWfwZkWzv8ssn36NH_UaPDWaSneBG4"/>
+<button aria-label="إضافة للمفضلة" class="absolute top-2 left-2 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-on-surface-variant shadow-sm active:scale-90 transition-transform" onclick="toggleWishlist(this)">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm shadow-sm">
+            الأكثر مبيعاً
+          </span>
+</div>
+<div class="p-3 flex flex-col justify-between flex-1">
+<div>
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface">4.9</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(318)</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface line-clamp-1">فستان ريفييرا كتان عاجي</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">كتان 100% منسوج يدوياً</p>
+</div>
+<div class="flex items-center justify-between mt-3 pt-2">
+<div>
+<span class="font-headline-sm text-headline-sm text-primary">3,450</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">ج.م</span>
+</div>
+<button aria-label="أضف للحقيبة" class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-sm active:scale-90 transition-transform" onclick="showAddedToast('فستان ريفييرا كتان عاجي')">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] flex flex-col group relative">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Editorial look of a woman wearing a relaxed terracotta peach linen resort suit matching shorts and oversized camp collar shirt against beige stone architecture and turquoise coastal water." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArbOzBNZFCbe08o_6bfLIEfRHO_-YofaLl_1iMO46vDUxiVW7CGo2hvBHTK4AC3lsy-0p28o2_WKSmv8hD0b4ezeKsgINmAF6EHFk6LdTln8s0eE1lplmpls9DMIMck5h3APybjl26YfDjC8B-18pcHPoJgOJpwGYCl8B8mo1tpNHujXqKWfOsnnc0vwX3iHRx-sltkV-Yr1hOOciNVo94Qxm2uDA8xV28vBwk2gg"/>
+<button aria-label="إضافة للمفضلة" class="absolute top-2 left-2 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-on-surface-variant shadow-sm active:scale-90 transition-transform" onclick="toggleWishlist(this)">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-fixed-variant font-label-sm text-label-sm shadow-sm">
+            جديد الصيف
+          </span>
+</div>
+<div class="p-3 flex flex-col justify-between flex-1">
+<div>
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface">5.0</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(92)</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface line-clamp-1">طقم منتجع الساحل التراكوتا</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">قميص وشورت أوفرسايز</p>
+</div>
+<div class="flex items-center justify-between mt-3 pt-2">
+<div>
+<span class="font-headline-sm text-headline-sm text-primary">2,890</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">ج.م</span>
+</div>
+<button aria-label="أضف للحقيبة" class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-sm active:scale-90 transition-transform" onclick="showAddedToast('طقم منتجع الساحل التراكوتا')">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] flex flex-col group relative">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Flowing turquoise silk-linen kimono kaftan dress with subtle gold thread embroidery details, captured in warm afternoon golden hour sunlight near seaside." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk4BCq-RjmuyCLNPrYUqvAOJ2iUYF-NbZPjvCl0EyohRCwopyzGdhS4vVz-JNOYTf2CmtEXq0L_jmKIGWMSMmpy-p65VeZ9cj7_i6P38qamp1wvwpwwXRrpF1WXTKmCgndl9SJ3dHQNkinPbKKR4Kkoyl5qX8wM-m08BJRKwmoD8fWPTOSvDAC3_KLZLAHMx1HQU-_1cqYlvdvJGm-nfU4Y7NIyl7tA7c2ccj3gAQ"/>
+<button aria-label="إضافة للمفضلة" class="absolute top-2 left-2 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-on-surface-variant shadow-sm active:scale-90 transition-transform" onclick="toggleWishlist(this)">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="p-3 flex flex-col justify-between flex-1">
+<div>
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface">4.8</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(144)</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface line-clamp-1">كيمونو فيروزي بتطريز ذهبي</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">مزيج حرير وكتان إسكندراني</p>
+</div>
+<div class="flex items-center justify-between mt-3 pt-2">
+<div>
+<span class="font-headline-sm text-headline-sm text-primary">4,120</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">ج.م</span>
+</div>
+<button aria-label="أضف للحقيبة" class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-sm active:scale-90 transition-transform" onclick="showAddedToast('كيمونو فيروزي بتطريز ذهبي')">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] flex flex-col group relative">
+<div class="relative w-full aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Editorial product photo of handcrafted seaside leather sandals and woven natural raffia clutch bag with coral stone accents laid gracefully on Mediterranean white stone." src="https://lh3.googleusercontent.com/aida-public/AB6AXuACtEJdk2CbIIjeDKlqo10LKOuCRVmmybDWelshqxtf8-JxchVaEFrF-C9oOxBltDcja9mt_W5OuuhbZE_jvhnOuoE4Yeb3fp-zGu1hnwSVHVFS2959r_p8S0rAG_2TULToNWLlTaHls-RcFbO6I7c3PBucr1P55Pl-DeTMrXBLp5GB07eFD2PVsv5-BOqA2PeXUW9oRQb_RqYt2floEC79TPdId1t-wMSj7FZOc38"/>
+<button aria-label="إضافة للمفضلة" class="absolute top-2 left-2 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center justify-center text-on-surface-variant shadow-sm active:scale-90 transition-transform" onclick="toggleWishlist(this)">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm shadow-sm">
+            قطعة حصرية
+          </span>
+</div>
+<div class="p-3 flex flex-col justify-between flex-1">
+<div>
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface">4.9</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(86)</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface line-clamp-1">حقيبة رافيا مع حزام مرجاني</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-0.5">نسيج طبيعي مستدام</p>
+</div>
+<div class="flex items-center justify-between mt-3 pt-2">
+<div>
+<span class="font-headline-sm text-headline-sm text-primary">1,650</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">ج.م</span>
+</div>
+<button aria-label="أضف للحقيبة" class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-sm active:scale-90 transition-transform" onclick="showAddedToast('حقيبة رافيا مع حزام مرجاني')">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Tab 1: Reviews Pane (Hidden by Default) -->
+<div class="tab-pane hidden flex-col gap-3 px-margin-mobile mt-3" id="tabContent1">
+<!-- Reviews Summary Card -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-display-lg text-display-lg text-on-surface leading-none">4.9</span>
+<div class="flex items-center gap-0.5 text-tertiary mt-1">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">مبني على 1,240 تجربة موثقة</span>
+</div>
+<div class="flex flex-col gap-1 w-1/2">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant w-4">5★</span>
+<div class="h-2 flex-1 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[92%] rounded-full"></div>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant w-4">4★</span>
+<div class="h-2 flex-1 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container w-[6%] rounded-full"></div>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant w-4">3★</span>
+<div class="h-2 flex-1 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-outline-variant w-[2%] rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Review Item 1 -->
+<div class="bg-surface-container-lowest rounded-2xl p-3.5 shadow-sm flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-label-md text-label-md">
+            ن.ع
+          </div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface">نورهان عبد الفتاح</h4>
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">verified</span>
+              مشترية مؤكدة (مراسي)
+            </span>
+</div>
+</div>
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+        "الكتان فخم جداً وأثقل من الصور ومريح في رطوبة وحر الصيف. التوصيل وصلني في شاليه هاسيندا في أقل من 3 ساعات والتغليف أنيق جداً برائحة زهر البرتقال."
+      </p>
+<span class="font-label-sm text-label-sm text-on-surface-variant">منذ يومين • فستان ريفييرا كتان عاجي</span>
+</div>
+<!-- Review Item 2 -->
+<div class="bg-surface-container-lowest rounded-2xl p-3.5 shadow-sm flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-label-md text-label-md">
+            ي.م
+          </div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface">ياسمين ممدوح</h4>
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">verified</span>
+              مشترية مؤكدة
+            </span>
+</div>
+</div>
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+        "التصميم مميز ولا يشبه الأزياء التجارية المتكررة. خدمة العملاء ساعدوني فوراً في ضبط المقاس بدقة، فخورة بوجود دار أزياء مصرية بهذا الرقي."
+      </p>
+<span class="font-label-sm text-label-sm text-on-surface-variant">منذ 5 أيام • طقم منتجع الساحل</span>
+</div>
+</div>
+<!-- Tab 2: About & Certifications Pane (Hidden by Default) -->
+<div class="tab-pane hidden flex-col gap-3 px-margin-mobile mt-3" id="tabContent2">
+<!-- Story Card -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 shadow-sm flex flex-col gap-3">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">قصة دار كنعان</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+        تأسست دار كنعان في حي جليم بالإسكندرية عام 2019 برؤية تجمع بين أصالة زراعة الكتان المصري في دلتا النيل وسحر شواطئ البحر الأبيض المتوسط. نحيك كل تصميم بأيدي خياطات مصريات ماهرات يجمعن بين القصات المعاصرة واللمسات التراثية الخالدة.
+      </p>
+</div>
+<!-- Badges & Heritage -->
+<div class="grid grid-cols-2 gap-2.5">
+<div class="p-3.5 rounded-2xl bg-surface-container-low flex flex-col items-center text-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[28px]">eco</span>
+<span class="font-label-lg text-label-lg text-on-surface">كتان مصري 100%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">ألياف طبيعية مسامية معتمدة ومستدامة بيئياً</span>
+</div>
+<div class="p-3.5 rounded-2xl bg-surface-container-low flex flex-col items-center text-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[28px]">workspace_premium</span>
+<span class="font-label-lg text-label-lg text-on-surface">علامة مسجلة موثوقة</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">مرخصة تحت إشراف وزارة التجارة المصرية</span>
+</div>
+</div>
+</div>
+<!-- Floating Toast Notification (Hidden by default) -->
+<div class="fixed bottom-6 inset-x-margin-mobile z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none" id="cartToast">
+<div class="bg-on-background text-surface px-4 py-3 rounded-full shadow-[0_16px_36px_-6px_rgba(42,23,4,0.3)] flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-container text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-md text-label-md text-surface truncate max-w-[200px]" id="toastMessage">تمت الإضافة للحقيبة</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary-fixed cursor-pointer">عرض الحقيبة ←</span>
+</div>
+</div>
+</div>
+<script>
+  // Tab Switching
+  function switchTab(index) {
+    const tabs = document.querySelectorAll('.tab-btn');
+    const panes = document.querySelectorAll('.tab-pane');
+
+    tabs.forEach((tab, i) => {
+      if (i === index) {
+        tab.className = "tab-btn active-tab relative px-4 py-2 rounded-full font-label-md text-label-md transition-all text-on-primary bg-primary-container shadow-sm";
+      } else {
+        tab.className = "tab-btn px-4 py-2 rounded-full font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low";
+      }
+    });
+
+    panes.forEach((pane, i) => {
+      if (i === index) {
+        pane.classList.remove('hidden');
+        pane.classList.add('flex');
+      } else {
+        pane.classList.add('hidden');
+        pane.classList.remove('flex');
+      }
+    });
+  }
+
+  // Follow Button Interaction
+  let isFollowing = false;
+  function toggleFollow() {
+    isFollowing = !isFollowing;
+    const btn = document.getElementById('followButton');
+    const text = document.getElementById('followText');
+    const icon = document.getElementById('followIcon');
+
+    if (isFollowing) {
+      btn.className = "col-span-3 h-11 rounded-full bg-secondary text-on-secondary font-label-lg text-label-lg flex items-center justify-center gap-2 transition-all";
+      text.innerText = "تتابعين المتجر ✓";
+      icon.innerText = "done";
+    } else {
+      btn.className = "col-span-3 h-11 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-[0_4px_16px_-2px_rgba(164,60,18,0.15)] transition-all";
+      text.innerText = "متابعة المتجر";
+      icon.innerText = "person_add";
+    }
+  }
+
+  // Wishlist Heart Toggle
+  function toggleWishlist(button) {
+    const icon = button.querySelector('span');
+    const isLiked = icon.style.fontVariationSettings?.includes("'FILL' 1");
+    if (isLiked) {
+      icon.style.fontVariationSettings = "'FILL' 0";
+      icon.classList.remove('text-primary');
+      icon.classList.add('text-on-surface-variant');
+    } else {
+      icon.style.fontVariationSettings = "'FILL' 1";
+      icon.classList.remove('text-on-surface-variant');
+      icon.classList.add('text-primary');
+    }
+  }
+
+  // Toast for Bag micro-interaction
+  let toastTimer = null;
+  function showAddedToast(title) {
+    const toast = document.getElementById('cartToast');
+    const msg = document.getElementById('toastMessage');
+    msg.innerText = `أضيف: ${title}`;
+    
+    toast.classList.remove('translate-y-24', 'opacity-0');
+    toast.classList.add('translate-y-0', 'opacity-100');
+
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      toast.classList.remove('translate-y-0', 'opacity-100');
+      toast.classList.add('translate-y-24', 'opacity-0');
+    }, 2400);
+  }
+
+  // Share Micro-interaction
+  document.getElementById('shareBtn')?.addEventListener('click', () => {
+    if (navigator.share) {
+      navigator.share({
+        title: 'دار كنعان للأزياء على Glow',
+        url: window.location.href,
+      }).catch(() => {});
+    } else {
+      showAddedToast('تم نسخ رابط المتجر بنجاح');
+    }
+  });
+</script></main></body></html>

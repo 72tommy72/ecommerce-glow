@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><title>Glow Seller App</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#fff8f6;direction:rtl;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-secondary-fixed": "#00201d", "tertiary-fixed": "#ffe16e", "background": "#fff8f6", "on-error-container": "#93000a", "surface-container-low": "#fff1ec", "error": "#ba1a1a", "on-primary-fixed-variant": "#822800", "surface-dim": "#f2d3ca", "inverse-primary": "#ffb59c", "surface-variant": "#fbdcd2", "tertiary-fixed-dim": "#e9c400", "primary-fixed-dim": "#ffb59c", "on-primary": "#ffffff", "surface-container": "#ffe9e3", "surface-tint": "#a43c12", "tertiary-container": "#c1a200", "on-secondary-fixed-variant": "#00504a", "outline": "#8b7169", "inverse-surface": "#3f2c26", "on-surface": "#281812", "surface-container-highest": "#fbdcd2", "on-surface-variant": "#57423b", "on-tertiary-fixed": "#221b00", "secondary-container": "#9deee4", "inverse-on-surface": "#ffede8", "error-container": "#ffdad6", "on-primary-container": "#6c2000", "secondary-fixed": "#a0f1e7", "surface-container-lowest": "#ffffff", "surface-bright": "#fff8f6", "surface-container-high": "#ffe2d9", "on-secondary-container": "#0c6f66", "on-error": "#ffffff", "outline-variant": "#dec0b6", "on-tertiary-container": "#463900", "primary-container": "#ff7f50", "on-primary-fixed": "#380c00", "secondary-fixed-dim": "#84d5cb", "surface": "#fff8f6", "primary": "#a43c12", "tertiary": "#705d00", "on-secondary": "#ffffff", "on-tertiary": "#ffffff", "primary-fixed": "#ffdbcf", "on-tertiary-fixed-variant": "#544600", "on-background": "#281812", "secondary": "#016a62" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "gutter": "1rem", "margin-mobile": "1rem", "space-xl": "2rem", "space-lg": "1.5rem", "margin": "1.5rem", "space-md": "1rem", "gutter-mobile": "0.75rem", "space-sm": "0.5rem", "space-xs": "0.25rem" }, fontFamily: { "label-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"] }, fontSize: { "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "display-lg": ["34px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "30px", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-lg": ["26px", { "lineHeight": "38px", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_4px_20px_-2px_rgba(164,60,18,0.06)]"><div class="h-16 px-margin-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container"><span class="material-symbols-outlined text-[20px]">storefront</span></div><div class="flex flex-col text-right"><div class="flex items-center gap-1"><span class="font-label-sm text-label-sm text-secondary font-bold">متجر جلو</span><span class="w-1.5 h-1.5 rounded-full bg-secondary inline-block"></span></div><h1 class="font-headline-sm text-headline-sm text-on-surface leading-tight">Seller More Menu</h1></div></div><div class="flex items-center gap-space-xs"><button aria-label="التنبيهات" class="relative w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-primary-container ring-2 ring-surface"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 w-full pt-16 pb-24 bg-surface"><div class="flex flex-col w-full pb-10 space-y-space-lg px-margin-mobile">
+<!-- Live Store Preview Card -->
+<section class="w-full bg-surface-container-lowest rounded-xl shadow-[0_8px_24px_-4px_rgba(164,60,18,0.06)] overflow-hidden">
+<div class="relative h-32 w-full bg-cover bg-center" data-alt="High-end fashion editorial shoot on Alexandria North Coast white sand beach during golden hour. Soft sun flare, beige linen fabrics fluttering gently in the breeze, warm pastel sky tones with coral reflections on calm sea water, Mediterranean luxury mood." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCkeQRTbirB-TOauRIDbfoSziwVgMke0V8DjASEbuLIlSjHg5WlDbwqnrksRDqgo9_G9yYCuoE4CqT7OJU9c6i6plySsCtsDVmGVz39ExgdDTO_gkuQUv6q5RIGRETVk2Ft1zfsBG90SBBQMkamUbmbQH0Bmk_kTf0n07eSDDUbOO_7oCwzd6FdViUV7ZdvA7zgs7mGJB2LqqPRByILKoGlvqX4ClvnejgUzOWQOjw')">
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/70 via-transparent to-black/20"></div>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/80 backdrop-blur-md px-2.5 py-1 rounded-full flex items-center gap-1 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-secondary">مظهر المتجر المباشر</span>
+</div>
+</div>
+<div class="px-space-md pt-0 pb-space-md relative">
+<div class="flex items-end justify-between -mt-10 mb-3">
+<div class="relative">
+<div class="w-20 h-20 rounded-full p-1 bg-surface-container-lowest shadow-md">
+<img class="w-full h-full object-cover rounded-full" data-alt="Close-up luxury minimalist brand logo mockup for high-end linen boutique in warm sand and terracotta tones, organic serif typography, soft natural light, Mediterranean studio aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6eM3ZDQ5LCZzn0Ze402BaUv_vNvlCFxF24zQ5q3v19wHPBS5VqunATDahMQek0fOjRixQB6FZOQTJI7P7SZV-5fp125TseB4mwRKWhdH6LBO2TI_x64C9sGVpiEWsriXz0okVjhxwUgwq8IUlVqjusmrX-xeunl-O-hkqF6NmQ-bFhQIAVTL2LLxSOWkUc5AMiiyRfva34pcQy2BR1Te_S4M0bUUKhoitpGSj8Rg"/>
+</div>
+<span class="absolute bottom-1 left-1 bg-secondary text-on-secondary w-6 h-6 rounded-full flex items-center justify-center shadow-sm" title="موثق">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</span>
+</div>
+<div class="flex items-center gap-1.5 bg-surface-container-low px-3 py-1 rounded-full text-on-surface">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md font-bold">4.9</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">(124 تقييم)</span>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">دار كنعان للأزياء</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dar Kanaan</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span>
+          الإسكندرية • الساحل الشمالي
+        </p>
+</div>
+<div class="mt-4 pt-3 border-t-0">
+<button class="w-full py-2.5 px-4 rounded-full bg-secondary/10 hover:bg-secondary/15 active:scale-[0.98] text-secondary font-label-md text-label-md flex items-center justify-center gap-2 transition-all" type="button">
+<span>معاينة متجرك كما يراه العملاء</span>
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Store Profile Form -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] space-y-space-md">
+<div class="flex items-center gap-2 pb-2">
+<span class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">storefront</span>
+</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">بيانات وهوية المتجر</h3>
+</div>
+<!-- Banner & Logo Uploders -->
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="bg-surface-container-low rounded-xl p-3 flex flex-col items-center justify-center text-center cursor-pointer hover:bg-surface-container transition-colors relative group">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary-container mb-1 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">panorama</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">غلاف المتجر</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">تغيير الصورة</span>
+</div>
+<div class="bg-surface-container-low rounded-xl p-3 flex flex-col items-center justify-center text-center cursor-pointer hover:bg-surface-container transition-colors relative group">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary-container mb-1 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">photo_camera</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">شعار البراند</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">تحديث اللوجو</span>
+</div>
+</div>
+<!-- Store Name -->
+<div class="space-y-1">
+<label class="block font-label-md text-label-md text-on-surface">اسم المتجر بالعربية والإنجليزية</label>
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-xl px-4 py-3 outline-none focus:bg-surface-container transition-all" type="text" value="دار كنعان للأزياء (Dar Kanaan)"/>
+</div>
+<!-- Bio / Tagline -->
+<div class="space-y-1">
+<div class="flex items-center justify-between">
+<label class="block font-label-md text-label-md text-on-surface">نبذة عن البراند (Bio)</label>
+<span class="font-label-sm text-label-sm text-on-surface-variant">78/140</span>
+</div>
+<textarea class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-xl p-3 outline-none focus:bg-surface-container transition-all resize-none" rows="3">أزياء الكتان الطبيعي والتصاميم الصيفية الراقية المستوحاة من سحر شواطئ الإسكندرية والساحل.</textarea>
+</div>
+<!-- Working Hours -->
+<div class="space-y-1">
+<label class="block font-label-md text-label-md text-on-surface">ساعات العمل وتجهيز الشحنات</label>
+<div class="flex items-center gap-2 bg-surface-container-low rounded-xl px-4 py-3">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">schedule</span>
+<input class="w-full bg-transparent text-on-surface font-body-md text-body-md outline-none" type="text" value="يومياً 10:00 ص - 10:00 م"/>
+</div>
+</div>
+</section>
+<!-- Vacation Mode Toggle -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="w-9 h-9 rounded-full bg-primary-fixed/50 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">beach_access</span>
+</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">وضع الإجازة</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">إيقاف استلام الطلبات مؤقتاً</p>
+</div>
+</div>
+<!-- Toggle Switch -->
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" id="vacationToggle" onchange="document.getElementById('vacationDates').classList.toggle('hidden', !this.checked)" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-container-highest rounded-full peer peer-checked:bg-primary-container peer-checked:after:translate-x-[-24px] after:content-[''] after:absolute after:top-[2px] after:right-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all"></div>
+</label>
+</div>
+<div class="p-3 bg-surface-container-low rounded-xl text-on-surface-variant font-body-sm text-body-sm leading-relaxed">
+      عند تفعيل وضع الإجازة، سيتم إخفاء منتجاتك تلقائياً من نتائج البحث ومنع الطلبات الجديدة لضمان عدم تأخر مواعيد التسليم.
+    </div>
+<!-- Expandable Date Picker Section -->
+<div class="hidden space-y-3 pt-1" id="vacationDates">
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface">من تاريخ</label>
+<div class="flex items-center gap-2 bg-surface-container-low rounded-xl px-3 py-2.5">
+<span class="material-symbols-outlined text-primary text-[18px]">calendar_today</span>
+<input class="w-full bg-transparent font-body-sm text-body-sm text-on-surface outline-none" placeholder="15 أغسطس" type="text"/>
+</div>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface">إلى تاريخ</label>
+<div class="flex items-center gap-2 bg-surface-container-low rounded-xl px-3 py-2.5">
+<span class="material-symbols-outlined text-primary text-[18px]">event</span>
+<input class="w-full bg-transparent font-body-sm text-body-sm text-on-surface outline-none" placeholder="22 أغسطس" type="text"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Shipping Settings -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] space-y-space-md">
+<div class="flex items-center gap-2 pb-1">
+<span class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-[18px]">local_shipping</span>
+</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">إعدادات الشحن والتجهيز</h3>
+</div>
+<!-- Handling Time Options -->
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-on-surface">متوسط مدة تجهيز الطلب</label>
+<div class="grid grid-cols-2 gap-space-sm">
+<label class="flex flex-col p-3 rounded-xl bg-surface-container-low cursor-pointer transition-colors has-[:checked]:bg-secondary-container/40 has-[:checked]:text-on-secondary-container">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-md text-label-md font-bold">نفس اليوم</span>
+<input class="accent-secondary" name="handling_time" type="radio"/>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">خلال 3 ساعات</span>
+</label>
+<label class="flex flex-col p-3 rounded-xl bg-surface-container-low cursor-pointer transition-colors has-[:checked]:bg-secondary-container/40 has-[:checked]:text-on-secondary-container">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-md text-label-md font-bold">خلال 24 ساعة</span>
+<input checked="" class="accent-secondary" name="handling_time" type="radio"/>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">الخيار الموصى به</span>
+</label>
+</div>
+</div>
+<!-- Free Shipping Threshold -->
+<div class="space-y-1">
+<label class="block font-label-md text-label-md text-on-surface">الحد الأدنى للشحن المجاني</label>
+<div class="relative flex items-center bg-surface-container-low rounded-xl px-4 py-3">
+<input class="w-full bg-transparent text-on-surface font-headline-sm text-headline-sm outline-none font-bold" type="number" value="1500"/>
+<span class="font-label-md text-label-md text-on-surface-variant mr-2">ج.م فأكثر</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary pt-0.5">تتحمل Glow نسبة 25% من تكاليف عروض الشحن المجاني الترويجية.</p>
+</div>
+<!-- North Coast Express Delivery Toggle -->
+<div class="bg-surface-container-low rounded-xl p-3.5 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+</span>
+<div>
+<span class="font-label-md text-label-md text-on-surface font-bold block">شحن الساحل السريع (Glow Express)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">توصيل في نفس الليلة لمنطقة الساحل</span>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-surface-container-highest rounded-full peer peer-checked:bg-primary-container peer-checked:after:translate-x-[-20px] after:content-[''] after:absolute after:top-[2px] after:right-[2px] after:bg-surface-container-lowest after:rounded-full after:h-4 after:w-4 after:transition-all"></div>
+</label>
+</div>
+</section>
+<!-- Return & Exchange Policy -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] space-y-space-md">
+<div class="flex items-center gap-2 pb-1">
+<span class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">published_with_changes</span>
+</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">سياسة الاسترجاع والاستبدال</h3>
+</div>
+<!-- Return Window Selector -->
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-on-surface">المهلة الممنوحة للعميلة</label>
+<div class="space-y-2">
+<label class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low cursor-pointer">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">verified_user</span>
+<span class="font-body-md text-body-md text-on-surface">14 يوماً (الافتراضي القانوني القياسي)</span>
+</div>
+<input checked="" class="accent-primary" name="return_window" type="radio"/>
+</label>
+<label class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low cursor-pointer">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px]">diamond</span>
+<div>
+<span class="font-body-md text-body-md text-on-surface block">30 يوماً لعميلات النخبة (VIP)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">يزيد من ثقة العميلات وفرص الشراء بنسبة 35%</span>
+</div>
+</div>
+<input class="accent-primary" name="return_window" type="radio"/>
+</label>
+</div>
+</div>
+<!-- Conditions Checkboxes -->
+<div class="space-y-2 pt-1">
+<span class="font-label-md text-label-md text-on-surface block">شروط قبول القطع المرتجعة</span>
+<div class="space-y-2">
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="w-5 h-5 rounded accent-primary-container" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">سلامة التغليف الأصلي والحقيبة القماشية للبراند</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="w-5 h-5 rounded accent-primary-container" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">وجود تيكت السعر الأصلي وعدم نزعه</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="w-5 h-5 rounded accent-primary-container" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">خلو القطعة من أي آثار عطور أو مساحيق تجميل</span>
+</label>
+</div>
+</div>
+</section>
+<!-- Notification Preferences -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] space-y-space-md">
+<div class="flex items-center gap-2 pb-1">
+<span class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-[18px]">notifications_active</span>
+</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">تفضيلات الإشعارات</h3>
+</div>
+<div class="space-y-3">
+<!-- Item 1 -->
+<div class="flex items-center justify-between py-1">
+<div>
+<span class="font-label-md text-label-md text-on-surface block">إشعار فوري بالطلبات الجديدة</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">عبر تطبيق واتساب وإشعارات التطبيق (Push)</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-surface-container-highest rounded-full peer peer-checked:bg-primary-container peer-checked:after:translate-x-[-20px] after:content-[''] after:absolute after:top-[2px] after:right-[2px] after:bg-surface-container-lowest after:rounded-full after:h-4 after:w-4 after:transition-all"></div>
+</label>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center justify-between py-1">
+<div>
+<span class="font-label-md text-label-md text-on-surface block">تنبيه انخفاض المخزون</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">عند بقاء قطعتين أو أقل في أي مقاس</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-surface-container-highest rounded-full peer peer-checked:bg-primary-container peer-checked:after:translate-x-[-20px] after:content-[''] after:absolute after:top-[2px] after:right-[2px] after:bg-surface-container-lowest after:rounded-full after:h-4 after:w-4 after:transition-all"></div>
+</label>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center justify-between py-1">
+<div>
+<span class="font-label-md text-label-md text-on-surface block">تقرير المبيعات الأسبوعي</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">ملخص الأرباح والأكثر مبيعاً كل صباح أحد</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-surface-container-highest rounded-full peer peer-checked:bg-primary-container peer-checked:after:translate-x-[-20px] after:content-[''] after:absolute after:top-[2px] after:right-[2px] after:bg-surface-container-lowest after:rounded-full after:h-4 after:w-4 after:transition-all"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Sticky Bottom Actions -->
+<div class="sticky bottom-20 z-40 bg-surface/90 backdrop-blur-xl p-3 rounded-2xl shadow-[0_12px_32px_-4px_rgba(42,23,4,0.15)] flex items-center gap-space-sm">
+<button class="flex-1 py-3.5 px-6 rounded-full bg-primary-container hover:bg-[#e06336] active:scale-[0.98] text-on-primary font-label-lg text-label-lg shadow-[0_8px_20px_-2px_rgba(255,127,80,0.35)] flex items-center justify-center gap-2 transition-all" id="saveBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+<span>حفظ التعديلات</span>
+</button>
+<button class="py-3.5 px-5 rounded-full bg-surface-container-low hover:bg-surface-container active:scale-[0.98] text-on-surface-variant font-label-md text-label-md transition-all" type="button">
+      إلغاء
+    </button>
+</div>
+</div>
+<script>
+  // Simple toast feedback micro-interaction
+  const saveBtn = document.getElementById('saveBtn');
+  if (saveBtn) {
+    saveBtn.addEventListener('click', () => {
+      const originalText = saveBtn.innerHTML;
+      saveBtn.disabled = true;
+      saveBtn.innerHTML = '<span class="material-symbols-outlined text-[20px] animate-spin">sync</span><span>جاري الحفظ...</span>';
+      
+      setTimeout(() => {
+        saveBtn.innerHTML = '<span class="material-symbols-outlined text-[20px]">done_all</span><span>تم الحفظ بنجاح!</span>';
+        saveBtn.classList.replace('bg-primary-container', 'bg-secondary');
+        
+        setTimeout(() => {
+          saveBtn.innerHTML = originalText;
+          saveBtn.classList.replace('bg-secondary', 'bg-primary-container');
+          saveBtn.disabled = false;
+        }, 2000);
+      }, 700);
+    });
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-4px_24px_-4px_rgba(164,60,18,0.08)]" data-active-classes="text-primary-container font-semibold"><div class="h-16 px-space-xs flex items-center justify-around"><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="seller-dashboard" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-label-sm">الرئيسية</span></a><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="products-catalog" href="#"><span class="material-symbols-outlined text-[24px]">inventory_2</span><span class="font-label-sm text-label-sm">المنتجات</span></a><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="orders-management" href="#"><span class="material-symbols-outlined text-[24px]">shopping_bag</span><span class="font-label-sm text-label-sm">الطلبات</span></a><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="earnings-wallet" href="#"><span class="material-symbols-outlined text-[24px]">account_balance_wallet</span><span class="font-label-sm text-label-sm">الأرباح</span></a><a aria-current="page" class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 transition-colors text-primary-container font-semibold" data-path="seller-more-menu" href="#"><span class="material-symbols-outlined text-[24px]">more_horiz</span><span class="font-label-sm text-label-sm">المزيد</span></a></div></nav></body></html>

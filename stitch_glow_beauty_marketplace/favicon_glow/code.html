@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "surface-container": "#ffe9e3",
+          "background": "#fff8f6",
+          "on-tertiary": "#ffffff",
+          "surface-container-lowest": "#ffffff",
+          "on-surface-variant": "#57423b",
+          "surface": "#fff8f6",
+          "on-tertiary-container": "#463900",
+          "on-primary": "#ffffff",
+          "on-tertiary-fixed-variant": "#544600",
+          "surface-container-low": "#fff1ec",
+          "surface-bright": "#fff8f6",
+          "surface-dim": "#f2d3ca",
+          "outline-variant": "#dec0b6",
+          "tertiary-fixed-dim": "#e9c400",
+          "tertiary-fixed": "#ffe16e",
+          "on-error": "#ffffff",
+          "on-secondary-fixed": "#00201d",
+          "secondary-fixed": "#a0f1e7",
+          "on-tertiary-fixed": "#221b00",
+          "on-primary-fixed-variant": "#822800",
+          "secondary": "#016a62",
+          "secondary-fixed-dim": "#84d5cb",
+          "tertiary": "#705d00",
+          "primary-fixed": "#ffdbcf",
+          "on-secondary-fixed-variant": "#00504a",
+          "on-surface": "#281812",
+          "inverse-surface": "#3f2c26",
+          "inverse-on-surface": "#ffede8",
+          "on-secondary": "#ffffff",
+          "inverse-primary": "#ffb59c",
+          "surface-variant": "#fbdcd2",
+          "secondary-container": "#9deee4",
+          "on-secondary-container": "#0c6f66",
+          "on-primary-fixed": "#380c00",
+          "primary": "#a43c12",
+          "on-background": "#281812",
+          "surface-tint": "#a43c12",
+          "on-error-container": "#93000a",
+          "error-container": "#ffdad6",
+          "on-primary-container": "#6c2000",
+          "surface-container-highest": "#fbdcd2",
+          "outline": "#8b7169",
+          "surface-container-high": "#ffe2d9",
+          "tertiary-container": "#c1a200",
+          "primary-container": "#ff7f50",
+          "primary-fixed-dim": "#ffb59c",
+          "error": "#ba1a1a"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "margin": "1.5rem",
+          "gutter": "1rem",
+          "margin-mobile": "1rem",
+          "space-sm": "0.5rem",
+          "space-md": "1rem",
+          "space-xs": "0.25rem",
+          "space-xl": "2rem",
+          "space-lg": "1.5rem",
+          "gutter-mobile": "0.75rem"
+        },
+        "fontFamily": {
+          "label-sm": ["Plus Jakarta Sans"],
+          "body-md": ["Plus Jakarta Sans"],
+          "headline-lg": ["Plus Jakarta Sans"],
+          "label-md": ["Plus Jakarta Sans"],
+          "label-lg": ["Plus Jakarta Sans"],
+          "headline-md": ["Plus Jakarta Sans"],
+          "headline-sm": ["Plus Jakarta Sans"],
+          "display-lg": ["Plus Jakarta Sans"],
+          "body-sm": ["Plus Jakarta Sans"],
+          "body-lg": ["Plus Jakarta Sans"]
+        },
+        "fontSize": {
+          "label-sm": ["10px", {"lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "700"}],
+          "body-md": ["14px", {"lineHeight": "22px", "fontWeight": "400"}],
+          "headline-lg": ["26px", {"lineHeight": "38px", "fontWeight": "700"}],
+          "label-md": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+          "label-lg": ["14px", {"lineHeight": "20px", "fontWeight": "700"}],
+          "headline-md": ["20px", {"lineHeight": "30px", "fontWeight": "700"}],
+          "headline-sm": ["18px", {"lineHeight": "26px", "fontWeight": "600"}],
+          "display-lg": ["34px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+          "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}],
+          "body-lg": ["16px", {"lineHeight": "26px", "fontWeight": "400"}]
+        }
+      }
+    }
+  }</script></head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_4px_20px_-2px_rgba(164,60,18,0.06)]"><div class="h-20 max-w-[1200px] mx-auto px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center shadow-[0_2px_8px_rgba(255,127,80,0.3)]"><span class="material-symbols-outlined text-on-primary text-[22px]">flare</span></div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-md text-headline-md text-primary tracking-tight leading-none">GLOW</span><span class="font-headline-sm text-headline-sm text-on-surface leading-none font-bold">(جلو)</span></div><span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Design System 1.0</span></div></div><nav class="hidden lg:flex items-center gap-space-xs" data-active-classes="bg-surface-container-high text-primary font-bold rounded-full px-space-md py-space-xs shadow-[0_2px_8px_rgba(164,60,18,0.04)]"><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" data-path="brand-identity" href="#">Brand Identity</a><a aria-current="page" class="transition-colors bg-surface-container-high text-primary font-bold rounded-full px-space-md py-space-xs shadow-[0_2px_8px_rgba(164,60,18,0.04)]" data-path="app-icons" href="#">App Icons</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" data-path="ui-style-guide" href="#">UI Style Guide</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" data-path="social-packaging" href="#">Social &amp; Packaging</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" data-path="design-tokens-summary" href="#">Design Tokens</a></nav></div><div class="flex items-center gap-space-md"><button class="inline-flex items-center gap-space-xs px-space-lg py-space-sm rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-[0_4px_16px_-2px_rgba(164,60,18,0.25)] hover:bg-primary transition-all active:scale-95" type="button"><span class="material-symbols-outlined text-[18px]">download</span><span>Export PDF</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-background min-h-screen"><div class="flex flex-col w-full">
+<!-- Subtle Mediterranean Sun Ambient Orbs -->
+<div class="relative w-full overflow-hidden pb-space-xl">
+<div class="absolute -top-32 right-10 w-96 h-96 bg-primary-container/15 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-80 -left-20 w-[420px] h-[420px] bg-secondary-container/20 rounded-full blur-3xl pointer-events-none"></div>
+<div class="max-w-[1200px] mx-auto px-margin">
+<!-- Top Meta Breadcrumb / Overline -->
+<div class="pt-space-lg pb-space-md flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md">
+<span class="inline-flex items-center gap-1 text-primary font-bold">
+<span class="material-symbols-outlined text-[16px]">token</span>
+            نظام الهوية المرئية 1.0
+          </span>
+<span>/</span>
+<span>حزمة الأيقونات والرموز التفاعلية</span>
+<span>/</span>
+<span class="text-secondary font-bold">iOS 18 • Android 15 • Web PWA</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center px-space-md py-space-xs rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary ml-1 animate-pulse"></span>
+            معتمدة للإنتاج الرقمي
+          </span>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">REV 4.2-EGY</span>
+</div>
+</div>
+<!-- Main Section Editorial Header -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-end mb-space-xl">
+<div class="lg:col-span-8 space-y-space-xs">
+<div class="inline-flex items-center gap-space-xs text-primary font-label-lg text-label-lg">
+<span class="material-symbols-outlined text-[20px]">palette</span>
+<span>دليل تصميم الشعار المصغر ومواصفات Favicon</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight leading-tight">
+            أيقونة التطبيق والـ Favicon <span class="text-primary-container">| Glow App Icon Suite</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl leading-relaxed">
+            منظومة أيقونات متطورة تحاكي بريق الشمس وانعكاس مياه الساحل الشمالي والإسكندرية. صُممت هندسياً لتتوافق بدقة متناهية مع معايير شبكة آبل <span class="font-bold text-on-surface">iOS 18 Squircle</span>، ونظام <span class="font-bold text-on-surface">Material You Adaptive Icons</span> للأندرويد، مع ضبط وضوح استثنائي لأصغر مقاسات المتصفح <span class="font-bold text-secondary">16px Favicon</span>.
+          </p>
+</div>
+<div class="lg:col-span-4 flex lg:justify-end">
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-sm flex items-center gap-space-md w-full sm:w-auto">
+<div class="w-12 h-12 rounded-xl bg-primary-container text-on-primary flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[28px]">devices</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-outline block">أنظمة التشغيل المستهدفة</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">iOS • Android • Web</span>
+<span class="font-body-sm text-body-sm text-secondary block">Master SVG • ICNS • WebP</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 1: Three Master App Icon Variants -->
+<div class="mb-space-xl">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs mb-space-lg">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">النماذج الأساسية للأيقونة (Icon Variants)</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">ثلاث تدرجات ألوان مختارة بعناية تعبر عن روح المنتجع الصيفي ومناخ البحر المتوسط.</p>
+</div>
+<div class="flex items-center gap-space-xs self-start sm:self-auto">
+<span class="font-label-sm text-label-sm text-outline">مقياس المحاكاة:</span>
+<span class="font-label-md text-label-md px-space-sm py-1 bg-surface-container rounded-full text-primary font-bold">180 × 180 dp</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Variant A: Signature Sunset Coral -->
+<div class="group relative bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_4px_20px_-2px_rgba(164,60,18,0.06)] hover:shadow-[0_12px_28px_-4px_rgba(164,60,18,0.12)] transition-all duration-300 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-md">
+<span class="inline-flex items-center px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-bold">
+                النموذج القياسي A
+              </span>
+<span class="font-label-sm text-label-sm text-outline">Official App Store</span>
+</div>
+<!-- Icon Visual (Squircle) -->
+<div class="my-space-md flex flex-col items-center">
+<div class="relative w-36 h-36 rounded-[34px] bg-primary-container p-1 shadow-[0_12px_32px_-6px_rgba(255,127,80,0.45)] group-hover:scale-105 transition-transform duration-300 flex items-center justify-center overflow-hidden">
+<!-- Inner Bevel Simulation -->
+<div class="absolute inset-0 rounded-[34px] bg-gradient-to-b from-white/40 via-transparent to-black/15 pointer-events-none"></div>
+<!-- Radial Sunburst Glow -->
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_35%,rgba(255,255,255,0.4)_0%,transparent_70%)]"></div>
+<!-- Sunburst Icon Emblem -->
+<svg class="w-20 h-20 text-on-primary relative z-10 drop-shadow-[0_4px_8px_rgba(164,60,18,0.3)]" fill="none" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="currentColor" r="18"></circle>
+<!-- Rays -->
+<path d="M50 14V24M50 76V86M14 50H24M76 50H86M24.5 24.5L31.5 31.5M68.5 68.5L75.5 75.5M24.5 75.5L31.5 68.5M68.5 31.5L75.5 24.5" stroke="currentColor" stroke-linecap="round" stroke-width="5"></path>
+<!-- Subtle Arabic Letter 'ج' Flourish Accent -->
+<path d="M43 45C45 42 55 42 57 48C58 53 52 57 47 57C42 57 40 52 40 52" stroke="#FFE16E" stroke-linecap="round" stroke-width="2.5"></path>
+<circle cx="49" cy="52" fill="#FFE16E" r="1.5"></circle>
+</svg>
+</div>
+<span class="mt-space-sm font-label-md text-label-md text-on-surface font-bold">Signature Sunset Coral</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-mono">#FF7F50 • Warm Coral</span>
+</div>
+<!-- Specs Grid -->
+<div class="pt-space-md mt-space-sm bg-surface-container-low rounded-lg p-space-sm space-y-1 font-body-sm text-body-sm">
+<div class="flex justify-between text-on-surface-variant">
+<span>تدرج الضوء الداخلي:</span>
+<span class="font-bold text-on-surface">Golden Bevel 1.5px</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>التباين اللوني (WCAG):</span>
+<span class="font-bold text-secondary">4.8:1 AAA Pass</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>الاستخدام:</span>
+<span class="font-bold text-primary">تطبيق المستهلك (iOS/Android)</span>
+</div>
+</div>
+</div>
+<!-- Variant B: Peach-to-Coral Radiant Gradient -->
+<div class="group relative bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_4px_20px_-2px_rgba(164,60,18,0.06)] hover:shadow-[0_12px_28px_-4px_rgba(164,60,18,0.12)] transition-all duration-300 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-md">
+<span class="inline-flex items-center px-space-sm py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-bold">
+                النموذج المتدرج B
+              </span>
+<span class="font-label-sm text-label-sm text-outline">Editorial &amp; Luxury</span>
+</div>
+<!-- Icon Visual (Squircle) -->
+<div class="my-space-md flex flex-col items-center">
+<div class="relative w-36 h-36 rounded-[34px] bg-gradient-to-br from-[#FFE2D9] via-[#FF7F50] to-[#A43C12] p-1 shadow-[0_12px_32px_-6px_rgba(164,60,18,0.35)] group-hover:scale-105 transition-transform duration-300 flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 rounded-[34px] bg-gradient-to-t from-black/20 via-transparent to-white/50 pointer-events-none"></div>
+<!-- Shimmer highlight -->
+<div class="absolute -top-10 -right-10 w-24 h-24 bg-white/40 rounded-full blur-xl"></div>
+<!-- Modern Monoline Sunburst & Wave -->
+<svg class="w-20 h-20 text-on-primary relative z-10 drop-shadow-[0_4px_10px_rgba(40,24,18,0.3)]" fill="none" viewbox="0 0 100 100">
+<path d="M50 20C66.5685 20 80 33.4315 80 50C80 66.5685 66.5685 80 50 80C33.4315 80 20 66.5685 20 50C20 33.4315 33.4315 20 50 20Z" fill="url(#b_grad_inner)" fill-opacity="0.25"></path>
+<circle cx="50" cy="46" fill="#FFFFFF" r="14"></circle>
+<path d="M30 68C38 62 44 64 50 68C56 72 62 70 70 65" stroke="#FFFFFF" stroke-linecap="round" stroke-width="4.5"></path>
+<path d="M50 14V22M26 28L32 34M74 28L68 34" stroke="#FFFFFF" stroke-linecap="round" stroke-width="4"></path>
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="b_grad_inner" x1="20" x2="80" y1="20" y2="80">
+<stop stop-color="#FFFFFF"></stop>
+<stop offset="1" stop-color="#FFE2D9" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+</svg>
+</div>
+<span class="mt-space-sm font-label-md text-label-md text-on-surface font-bold">Peach Radiant Sunset</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-mono">#FFE2D9 → #FF7F50 → #A43C12</span>
+</div>
+<!-- Specs Grid -->
+<div class="pt-space-md mt-space-sm bg-surface-container-low rounded-lg p-space-sm space-y-1 font-body-sm text-body-sm">
+<div class="flex justify-between text-on-surface-variant">
+<span>زاوية التدرج اللوني:</span>
+<span class="font-bold text-on-surface">135° Linear Riviera</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>الوضوح في الوضع المظلم:</span>
+<span class="font-bold text-secondary">ممتاز (حافة مشعة تلقائية)</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>الاستخدام:</span>
+<span class="font-bold text-primary">المناسبات وحملات الصيف الخاصة</span>
+</div>
+</div>
+</div>
+<!-- Variant C: Resort Turquoise Accent -->
+<div class="group relative bg-surface-container-lowest p-space-lg rounded-xl shadow-[0_4px_20px_-2px_rgba(164,60,18,0.06)] hover:shadow-[0_12px_28px_-4px_rgba(164,60,18,0.12)] transition-all duration-300 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-md">
+<span class="inline-flex items-center px-space-sm py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">
+                النموذج البحري C
+              </span>
+<span class="font-label-sm text-label-sm text-outline">Merchant &amp; VIP</span>
+</div>
+<!-- Icon Visual (Squircle) -->
+<div class="my-space-md flex flex-col items-center">
+<div class="relative w-36 h-36 rounded-[34px] bg-secondary p-1 shadow-[0_12px_32px_-6px_rgba(1,106,98,0.4)] group-hover:scale-105 transition-transform duration-300 flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 rounded-[34px] bg-gradient-to-br from-white/30 via-transparent to-black/30 pointer-events-none"></div>
+<!-- Shimmer Golden Ring -->
+<div class="absolute -bottom-6 -left-6 w-24 h-24 bg-tertiary-fixed/30 rounded-full blur-xl"></div>
+<!-- Golden Sunburst inside Turquoise -->
+<svg class="w-20 h-20 text-on-secondary relative z-10 drop-shadow-[0_4px_10px_rgba(0,32,29,0.35)]" fill="none" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="#FFE16E" r="16"></circle>
+<circle cx="50" cy="50" r="24" stroke="#A0F1E7" stroke-dasharray="3 3" stroke-width="2.5"></circle>
+<path d="M50 15V22M50 78V85M15 50H22M78 50H85M25 25L30 30M70 70L75 75M25 75L30 70M70 30L75 25" stroke="#FFFFFF" stroke-linecap="round" stroke-width="4"></path>
+<path d="M46 54L54 46" stroke="#00201D" stroke-linecap="round" stroke-width="2.5"></path>
+</svg>
+</div>
+<span class="mt-space-sm font-label-md text-label-md text-on-surface font-bold">Resort Turquoise Horizon</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-mono">#016A62 • Mediterranean Teal</span>
+</div>
+<!-- Specs Grid -->
+<div class="pt-space-md mt-space-sm bg-surface-container-low rounded-lg p-space-sm space-y-1 font-body-sm text-body-sm">
+<div class="flex justify-between text-on-surface-variant">
+<span>التشبع البصري:</span>
+<span class="font-bold text-on-surface">عمق بحري منتعش (Alexandria Teal)</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>تطبيق الشركاء (B2B):</span>
+<span class="font-bold text-secondary">Glow Business • التجار</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>التباين اللوني:</span>
+<span class="font-bold text-primary">7.2:1 AAA Max Contrast</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 2: Multi-Scale Showcase Grid (Master 1024px, iPhone Dock, Android Adaptive, Favicon) -->
+<div class="mb-space-xl">
+<div class="flex items-center gap-space-xs mb-space-md">
+<span class="w-2.5 h-6 rounded-full bg-primary-container"></span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">منظومة المقاييس وشبكة الهندسة الرقمية (Scale Grid)</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- 1024px App Store Master Icon (Asymmetric large showcase) -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider">Master Production Asset</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">1024×1024px Master App Store Icon</h3>
+</div>
+<span class="font-mono text-body-sm text-on-surface-variant bg-surface-container px-space-sm py-1 rounded-full">SVG / PNG-24 Alpha-Free</span>
+</div>
+<!-- Geometric Grid Overlay Container -->
+<div class="relative my-space-lg flex items-center justify-center p-space-xl bg-surface-container-low rounded-xl overflow-hidden">
+<!-- Golden Ratio & Alignment Guide Lines -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-40">
+<div class="w-72 h-72 rounded-full border border-primary/40"></div>
+<div class="w-56 h-56 rounded-full border border-secondary/40"></div>
+<div class="w-40 h-40 rounded-full border border-primary/30"></div>
+<div class="w-full h-px bg-outline/25 absolute"></div>
+<div class="h-full w-px bg-outline/25 absolute"></div>
+<div class="w-72 h-72 border border-outline/30 absolute"></div>
+<!-- Diagonal X rays -->
+<div class="w-96 h-px bg-outline/20 transform rotate-45 absolute"></div>
+<div class="w-96 h-px bg-outline/20 transform -rotate-45 absolute"></div>
+</div>
+<!-- Master Scaled Squircle -->
+<div class="relative z-10 w-64 h-64 rounded-[58px] bg-primary-container p-2 shadow-[0_20px_50px_-10px_rgba(164,60,18,0.35)] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-b from-white/35 via-transparent to-black/20 pointer-events-none"></div>
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_35%,rgba(255,255,255,0.45)_0%,transparent_75%)]"></div>
+<!-- Sunburst Icon Master -->
+<svg class="w-36 h-36 text-on-primary relative z-10 drop-shadow-[0_6px_12px_rgba(164,60,18,0.3)]" fill="none" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="currentColor" r="18"></circle>
+<path d="M50 12V24M50 76V88M12 50H24M76 50H88M23 23L31.5 31.5M68.5 68.5L77 77M23 77L31.5 68.5M68.5 31.5L77 23" stroke="currentColor" stroke-linecap="round" stroke-width="5"></path>
+<path d="M43 45C45 42 55 42 57 48C58 53 52 57 47 57C42 57 40 52 40 52" stroke="#FFE16E" stroke-linecap="round" stroke-width="2.5"></path>
+<circle cx="49" cy="52" fill="#FFE16E" r="1.5"></circle>
+</svg>
+<!-- Measure Tag -->
+<div class="absolute bottom-2 right-2 bg-on-surface/80 backdrop-blur-md px-2 py-0.5 rounded text-[10px] text-white font-mono">
+                  R: 22.37% (229px)
+                </div>
+</div>
+<!-- Safe Zone Badge -->
+<div class="absolute top-4 right-4 bg-surface-container-lowest/90 backdrop-blur-sm px-space-sm py-1 rounded-md text-label-sm font-label-sm text-on-surface shadow-sm">
+                Safe Zone: 824 × 824 px (80%)
+              </div>
+</div>
+<!-- Master Spec Metadata Strip -->
+<div class="grid grid-cols-3 gap-space-sm text-center pt-space-xs font-body-sm text-body-sm">
+<div class="bg-surface-container-low p-space-sm rounded-lg">
+<span class="block text-outline text-label-sm font-label-sm">منطقة الأمان</span>
+<span class="font-bold text-on-surface font-mono">80% Inner Circle</span>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg">
+<span class="block text-outline text-label-sm font-label-sm">فضاء الألوان</span>
+<span class="font-bold text-on-surface font-mono">Display P3 • sRGB</span>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg">
+<span class="block text-outline text-label-sm font-label-sm">الشفافية</span>
+<span class="font-bold text-error font-mono">غير مسموحة (0% Alpha)</span>
+</div>
+</div>
+</div>
+<!-- Secondary Scales & In-Context iOS Dock Simulation -->
+<div class="lg:col-span-5 flex flex-col gap-space-lg">
+<!-- Simulated iOS Home Screen Dock (180px context) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">iOS 18 Context</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">180×180px شاشة الآيفون وحاوية الـ Dock</h4>
+</div>
+<span class="font-label-sm text-label-sm text-outline">iPhone 16 Pro Max</span>
+</div>
+<!-- Realistic Dock Graphic -->
+<div class="relative w-full rounded-2xl bg-gradient-to-b from-stone-800 to-stone-950 p-space-md overflow-hidden text-white my-space-xs">
+<!-- Ambient Beach Wallpaper Blur -->
+<div class="absolute inset-0 bg-cover bg-center opacity-40 blur-sm" data-alt="Warm Mediterranean sunset over golden calm sea waters in North Coast Egypt with pastel pink and turquoise clouds and soft ambient glow" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCVOC54H1NCBrH0M5iOok_1MrYoma4ci3Qkh4OKW1c38j7_jBZubIHfawTz0N8wh-EAWsEADFeokVauBvdR3eD3EjzayvYqkV-iX_of28uvvx9tF7uadROjDNwIgy8D2cqL2npMWe63B599G1LMI9FMK63lSkKTJpLDqFtSgdXhHGQBKdRQeJB0eVHrowPViHuDp9WKaw_a-2bDhN2-Pjw5rPhBD4DWvv46nj5m4MU')"></div>
+<div class="relative z-10 flex flex-col items-center">
+<!-- Dock Tray (Frosted Glass) -->
+<div class="w-full bg-white/20 backdrop-blur-xl rounded-[28px] p-space-sm px-space-md flex items-center justify-around shadow-[0_10px_30px_rgba(0,0,0,0.5)]">
+<!-- App 1: Glow (Hero) -->
+<div class="flex flex-col items-center">
+<div class="w-14 h-14 rounded-[14px] bg-primary-container p-1 shadow-[0_6px_16px_rgba(0,0,0,0.4)] flex items-center justify-center relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-b from-white/30 to-black/10"></div>
+<svg class="w-8 h-8 text-white relative z-10" fill="none" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="currentColor" r="18"></circle>
+<path d="M50 14V24M50 76V86M14 50H24M76 50H86M24.5 24.5L31.5 31.5M68.5 68.5L75.5 75.5M24.5 75.5L31.5 68.5M68.5 31.5L75.5 24.5" stroke="currentColor" stroke-linecap="round" stroke-width="6"></path>
+</svg>
+</div>
+<span class="text-[11px] font-bold mt-1 text-white tracking-tight drop-shadow">جلو Glow</span>
+</div>
+<!-- App 2: Safari -->
+<div class="flex flex-col items-center opacity-85">
+<div class="w-14 h-14 rounded-[14px] bg-white flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[32px] text-blue-500">explore</span>
+</div>
+<span class="text-[11px] font-medium mt-1 text-white/90 drop-shadow">Safari</span>
+</div>
+<!-- App 3: Instagram -->
+<div class="flex flex-col items-center opacity-85">
+<div class="w-14 h-14 rounded-[14px] bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[28px] text-white">photo_camera</span>
+</div>
+<span class="text-[11px] font-medium mt-1 text-white/90 drop-shadow">Instagram</span>
+</div>
+<!-- App 4: Messages -->
+<div class="flex flex-col items-center opacity-85">
+<div class="w-14 h-14 rounded-[14px] bg-emerald-500 flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[28px] text-white">chat_bubble</span>
+</div>
+<span class="text-[11px] font-medium mt-1 text-white/90 drop-shadow">رسائل</span>
+</div>
+</div>
+</div>
+</div>
+<div class="text-on-surface-variant font-body-sm text-body-sm mt-space-xs">
+                تطبيق تأثيرات الظل الطبيعية <span class="font-mono text-on-surface font-semibold">ambient tinted shadow</span> يمنح الأيقونة بروزاً فورياً بين أشهر التطبيقات العالمية على خلفيات الشاطئ الفاتحة والداكنة.
+              </div>
+</div>
+<!-- 48px Android Adaptive & 16px Favicon Mini-Grid -->
+<div class="grid grid-cols-2 gap-space-md">
+<!-- Android Adaptive 48px/Notification -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-sm text-label-sm text-secondary font-bold">Android 15</span>
+<span class="font-mono text-[11px] text-outline">48×48 dp</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface block">Adaptive Circular</span>
+</div>
+<div class="my-space-sm flex items-center gap-space-md bg-surface-container-low p-space-sm rounded-lg">
+<!-- Circular Adaptive -->
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center shadow-sm shrink-0">
+<span class="material-symbols-outlined text-on-primary text-[22px]">flare</span>
+</div>
+<!-- Notification Mono Badge -->
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[18px]">flare</span>
+</div>
+<div class="text-[11px] text-on-surface-variant leading-tight">
+<span>قناع الدائرة الكاملة</span>
+<span class="block text-outline">مع رمز أحادي للإشعارات</span>
+</div>
+</div>
+<span class="font-body-sm text-body-sm text-outline">طبقات منفصلة: Foreground + Background</span>
+</div>
+<!-- 16px / 32px Favicon Precision -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-sm text-label-sm text-primary font-bold">Web Micro</span>
+<span class="font-mono text-[11px] text-outline">16×16 • 32×32</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface block">Pixel Favicon</span>
+</div>
+<div class="my-space-sm flex items-center gap-space-md bg-surface-container-low p-space-sm rounded-lg">
+<!-- 32px -->
+<div class="w-8 h-8 rounded bg-primary-container flex items-center justify-center shrink-0 shadow-xs">
+<span class="material-symbols-outlined text-white text-[16px]">flare</span>
+</div>
+<!-- 16px exact scale demonstration -->
+<div class="w-4 h-4 rounded-sm bg-primary-container flex items-center justify-center shrink-0">
+<div class="w-2 h-2 rounded-full bg-white"></div>
+</div>
+<div class="text-[11px] text-on-surface-variant leading-tight">
+<span class="font-bold text-on-surface">تبسيط هندسي</span>
+<span class="block text-outline">تفريغ الخطوط لمنع التعتيم</span>
+</div>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Pixel-Snapping لتفادي تشوه الشاشات العادية</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 3: Browser Tab & Safari Web Experience Simulation -->
+<div class="mb-space-xl">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs mb-space-md">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">محاكاة المتصفح وتجربة الويب (Browser &amp; PWA Simulation)</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">اختبار فوري لأداء الـ Favicon وشريط العنوان وتبويبات Safari / Chrome عالية الدقة.</p>
+</div>
+<span class="inline-flex items-center gap-1 text-secondary font-label-md text-label-md bg-secondary-container/40 px-space-md py-1 rounded-full">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+            SSL 256-bit Secure
+          </span>
+</div>
+<!-- Realistic Safari Chrome Window Mockup -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-[0_16px_40px_-8px_rgba(40,24,18,0.12)] overflow-hidden">
+<!-- Window Header / Tabs Bar -->
+<div class="bg-surface-container-high px-space-md pt-3 pb-0 flex flex-col gap-2">
+<!-- Window Traffic Light Buttons (Ltr on left, but within Arabic app we position standard Mac window dots) -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-[#FF5F56] shadow-inner"></div>
+<div class="w-3 h-3 rounded-full bg-[#FFBD2E] shadow-inner"></div>
+<div class="w-3 h-3 rounded-full bg-[#27C93F] shadow-inner"></div>
+</div>
+<div class="text-[11px] font-mono text-outline">Safari • macOS Sequoia Retina</div>
+<div class="w-12"></div>
+</div>
+<!-- Tab Row -->
+<div class="flex items-end gap-1 overflow-x-auto text-sm pt-1">
+<!-- Active Glow Tab -->
+<div class="bg-surface-container-lowest text-on-surface rounded-t-lg px-space-md py-2 flex items-center gap-space-sm min-w-[240px] shadow-sm relative -mb-px z-10">
+<!-- 16px Favicon in Tab -->
+<div class="w-4 h-4 rounded bg-primary-container flex items-center justify-center shrink-0 shadow-xs">
+<span class="material-symbols-outlined text-white text-[12px]">flare</span>
+</div>
+<span class="font-label-md text-label-md font-bold truncate">Glow | متجر أزياء الصيف والريزورت</span>
+<span class="material-symbols-outlined text-[14px] text-outline hover:text-on-surface mr-auto cursor-pointer">close</span>
+</div>
+<!-- Inactive Tab 1 -->
+<div class="bg-surface-container/60 hover:bg-surface-container text-on-surface-variant rounded-t-lg px-space-md py-2 flex items-center gap-space-sm min-w-[180px] transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[16px] text-outline">shopping_bag</span>
+<span class="font-body-sm text-body-sm truncate">حقيبة التسوق (3 قطع)</span>
+<span class="material-symbols-outlined text-[14px] text-outline hover:text-on-surface mr-auto">close</span>
+</div>
+<!-- Inactive Tab 2 -->
+<div class="bg-surface-container/60 hover:bg-surface-container text-on-surface-variant rounded-t-lg px-space-md py-2 flex items-center gap-space-sm min-w-[160px] transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[16px] text-secondary">explore</span>
+<span class="font-body-sm text-body-sm truncate">دليل منتجعات الساحل</span>
+<span class="material-symbols-outlined text-[14px] text-outline hover:text-on-surface mr-auto">close</span>
+</div>
+<div class="px-2 py-2 text-outline hover:text-on-surface cursor-pointer">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</div>
+</div>
+</div>
+<!-- URL Navigation Address Bar -->
+<div class="bg-surface-container-lowest px-space-md py-space-sm flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] cursor-pointer hover:text-on-surface">arrow_forward</span>
+<span class="material-symbols-outlined text-[18px] cursor-pointer hover:text-on-surface opacity-40">arrow_back</span>
+<span class="material-symbols-outlined text-[18px] cursor-pointer hover:text-on-surface ml-2">refresh</span>
+</div>
+<!-- Address Pill -->
+<div class="flex-1 max-w-2xl bg-surface-container-low rounded-full px-space-md py-1.5 flex items-center justify-center gap-space-xs text-body-sm text-on-surface-variant shadow-inner">
+<span class="material-symbols-outlined text-[16px] text-secondary">lock</span>
+<span class="font-mono text-on-surface font-semibold">glow.eg</span>
+<span class="text-outline font-mono">/ar/resort-summer-collection-2025</span>
+<span class="mr-auto material-symbols-outlined text-[16px] text-outline cursor-pointer hover:text-primary">bookmark</span>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] cursor-pointer hover:text-on-surface">share</span>
+<span class="material-symbols-outlined text-[18px] cursor-pointer hover:text-on-surface">tabs</span>
+</div>
+</div>
+<!-- Simulated Web Page Content Slice -->
+<div class="bg-surface p-space-lg flex flex-col md:flex-row items-center justify-between gap-space-lg">
+<div class="space-y-space-xs max-w-lg">
+<div class="inline-flex items-center gap-1 text-primary font-label-sm text-label-sm uppercase font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                تشكيلة صيف 2025 الحصرية
+              </div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">أناقة شواطئ مراسي والجونة بين يديك</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                تصفح أرقى علامات الموضة ومستحضرات التجميل العضوية المختارة بعناية للمرأة المصرية العصرية مع توصيل سريع في نفس اليوم للساحل والإسكندرية والقاهرة.
+              </p>
+<div class="flex items-center gap-space-sm pt-space-xs">
+<button class="px-space-lg py-space-sm rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-md hover:bg-primary transition-all" type="button">
+                  تسوقِ المجموعة
+                </button>
+<div class="flex items-center gap-1 text-body-sm text-secondary font-bold">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+                  توصيل فوري خلال 3 ساعات
+                </div>
+</div>
+</div>
+<!-- Mini Product Card Preview -->
+<div class="w-full md:w-80 bg-surface-container-lowest p-space-md rounded-xl shadow-md flex items-center gap-space-md">
+<div class="w-20 h-24 rounded-lg bg-cover bg-center shrink-0" data-alt="High end luxury woven beach straw hat with gold coral ribbon next to shimmering body mist bottle on clean white marble surface" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDxy9kq1URqkSyhX51YVGue3j_fCjEfTo2oeFGMg5qC_WlA-lO83Gi5H4dB5SRCWUC90iN0qtNKmE4DtqqzCe2BYzXKq-VIIh-YJjA_ORiO9IcplhWcUPHwwcbhpnF6clrh3FjjJOBpS0JPG4THLF7TfgooUemZqxRprC7KAS-DRmGHgpaf0g9dOgRK3paob-eF2GWR6jupUUjGq4XSkmHKkkgwOiVB5qsi5pazEVo')"></div>
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm bg-surface-container-high px-1.5 py-0.5 rounded text-primary font-bold">الأكثر طلباً</span>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold leading-tight">قبعة ريفيرا المصنوعة يدوياً</h4>
+<div class="flex items-baseline gap-1 text-primary font-headline-sm font-bold">
+<span>1,450</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">ج.م</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- PWA Splash Screen & iOS Bookmark Strip -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg mt-space-lg">
+<!-- PWA Splash Screen Card -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex items-center gap-space-lg">
+<div class="w-28 h-48 rounded-2xl bg-surface-container-high flex flex-col items-center justify-center p-space-sm shadow-inner shrink-0 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/10 via-transparent to-transparent"></div>
+<!-- Splash Logo -->
+<div class="w-14 h-14 rounded-2xl bg-primary-container flex items-center justify-center shadow-lg mb-2">
+<span class="material-symbols-outlined text-white text-[28px]">flare</span>
+</div>
+<span class="font-headline-sm text-[13px] text-primary font-bold tracking-wider">GLOW</span>
+<span class="text-[9px] text-on-surface-variant mt-0.5 font-bold">جلو • ريزورت لايف</span>
+<!-- Spinner -->
+<div class="w-3.5 h-3.5 border-2 border-primary border-t-transparent rounded-full animate-spin mt-4"></div>
+</div>
+<div class="space-y-space-xs">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Web App Manifest</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">شاشة البدء التلقائية (PWA Splash)</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                مجهزة لجميع أبعاد الشاشات عبر <span class="font-mono text-on-surface font-semibold">apple-touch-startup-image</span> بخلفية <span class="font-mono text-on-surface">#FFF8F6</span> لمنع وميض الشاشة الأبيض عند فتح التطبيق المثبت على سطح المكتب.
+              </p>
+</div>
+</div>
+<!-- iOS Add to Home Bookmark Preview -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex items-center gap-space-lg">
+<div class="w-20 h-20 rounded-[20px] bg-primary-container flex items-center justify-center shadow-[0_8px_20px_-4px_rgba(255,127,80,0.4)] shrink-0">
+<span class="material-symbols-outlined text-white text-[38px]">flare</span>
+</div>
+<div class="space-y-space-xs">
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase">Apple Touch Icon</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">إضافة لمفضلة سفاري (Bookmark)</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                مقاس <span class="font-mono text-on-surface font-semibold">180×180px PNG</span> مع زوايا حادة مسبقاً، حيث يطبق نظام iOS الانحناء الزجاجي الديناميكي تلقائياً بدون حواف داكنة.
+              </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 4: App Icon Design Guidelines & Contrast Stress Matrix -->
+<div class="mb-space-xl">
+<div class="flex items-center gap-space-xs mb-space-md">
+<span class="w-2.5 h-6 rounded-full bg-secondary"></span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">المعايير الهندسية واختبارات التباين (Design Spec &amp; Stress Tests)</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Geometric Formula Card -->
+<div class="lg:col-span-6 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase">Mathematical Formulas</span>
+<span class="font-mono text-body-sm text-outline">Apple vs Google Spec</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs">معادلات انحناء الزوايا والمساحات الآمنة</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+                تلتزم الأيقونة بالمعايير الرياضية الدقيقة لتجنب أي قص أو تشويه للرمز الأساسي عبر مختلف واجهات المستخدم واللانشرات المخصصة.
+              </p>
+<!-- Formulas Comparison Table -->
+<div class="space-y-space-sm">
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">phone_iphone</span>
+<div>
+<span class="font-label-md text-label-md text-on-surface block font-bold">iOS Superellipse (Squircle)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">معادلة الزاوية الدائرية المستمرة</span>
+</div>
+</div>
+<div class="text-left font-mono font-bold text-on-surface text-label-lg">
+                    R = Size × 0.2237
+                  </div>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[20px]">android</span>
+<div>
+<span class="font-label-md text-label-md text-on-surface block font-bold">Android Adaptive Outer Mask</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">القطر الدائري ومساحة الأمان</span>
+</div>
+</div>
+<div class="text-left font-mono font-bold text-secondary text-label-lg">
+                    R = 50% (Circle) / Safe 66dp
+                  </div>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-outline text-[20px]">language</span>
+<div>
+<span class="font-label-md text-label-md text-on-surface block font-bold">Web PWA Core Safe Zone</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">منطقة تمركز الرمز في المتصفح</span>
+</div>
+</div>
+<div class="text-left font-mono font-bold text-on-surface text-label-lg">
+                    Padding = Size × 0.15
+                  </div>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center gap-space-xs text-body-sm text-outline">
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span>
+<span>تم اختبار جميع المتجهات عبر مكتبة Sharp و Xcode Asset Catalog بدون أي تشوهات.</span>
+</div>
+</div>
+<!-- Contrast Matrix on Diverse Wallpapers -->
+<div class="lg:col-span-6 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Stress Test Matrix</span>
+<span class="font-label-md text-label-md text-secondary font-bold">4/4 ناجحة بتفوق</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs">اختبار التباين على خلفيات الأجهزة الحقيقية</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+                فحص بصري دقيق يضمن بقاء أيقونة Glow بارزة، واضحة ومريحة للعين سواء وضعها المستخدم فوق سماء شاطئية بيضاء، أو خلفية سوداء خالصة.
+              </p>
+<!-- 4 Stress Test Scenarios -->
+<div class="grid grid-cols-2 gap-space-md">
+<!-- Test 1: Light Beach Wallpaper -->
+<div class="relative rounded-xl p-space-md overflow-hidden flex flex-col items-center justify-center text-center shadow-inner h-32">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Very light sunlit white sand and crystal clear pale turquoise coastal water in North Coast Egypt high key lighting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDCi4GIljFpbq0nPfQB8ykdEgAD2x5i_pLU3D3bYz1X1NbGLrmRXr8roWrND9v5xT9E2MK4mwsX_FBpTX5HFjL_pfqdy6p_eFUer7sW5pPwStmH4etk9sbfopuxVf3dIoZ92-Nc6GZx6--ckxfej9y6nWk3MNUkfmOgQ7-_kKw053pU7it8mT7z7vx5UFk4eYVEyDlH1KDDTtqPncVBJNh9h9bD5lMhrF0smO3kI3k')"></div>
+<div class="absolute inset-0 bg-white/20"></div>
+<!-- Mini Squircle -->
+<div class="relative z-10 w-12 h-12 rounded-[12px] bg-primary-container p-0.5 shadow-md flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-[20px]">flare</span>
+</div>
+<span class="relative z-10 text-[11px] font-bold text-on-surface mt-1 drop-shadow-sm">خلفية شاطئ ناصعة</span>
+</div>
+<!-- Test 2: OLED Pure Dark Wallpaper -->
+<div class="relative rounded-xl p-space-md overflow-hidden flex flex-col items-center justify-center text-center shadow-inner h-32 bg-stone-950">
+<!-- Mini Squircle -->
+<div class="relative z-10 w-12 h-12 rounded-[12px] bg-primary-container p-0.5 shadow-[0_4px_16px_rgba(255,127,80,0.4)] flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-[20px]">flare</span>
+</div>
+<span class="relative z-10 text-[11px] font-bold text-white mt-1">خلفية OLED داكنة</span>
+</div>
+<!-- Test 3: Vibrant Coral Pattern -->
+<div class="relative rounded-xl p-space-md overflow-hidden flex flex-col items-center justify-center text-center shadow-inner h-32 bg-primary">
+<div class="absolute inset-0 bg-gradient-to-tr from-primary to-primary-container opacity-80"></div>
+<!-- Mini Squircle with White Contrast Shield -->
+<div class="relative z-10 w-12 h-12 rounded-[12px] bg-surface-container-lowest p-0.5 shadow-md flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[20px]">flare</span>
+</div>
+<span class="relative z-10 text-[11px] font-bold text-white mt-1 drop-shadow-sm">خلفية برتقالية مماثلة</span>
+</div>
+<!-- Test 4: Deep Mediterranean Blue -->
+<div class="relative rounded-xl p-space-md overflow-hidden flex flex-col items-center justify-center text-center shadow-inner h-32 bg-[#003833]">
+<!-- Mini Squircle -->
+<div class="relative z-10 w-12 h-12 rounded-[12px] bg-primary-container p-0.5 shadow-md flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-[20px]">flare</span>
+</div>
+<span class="relative z-10 text-[11px] font-bold text-white mt-1 drop-shadow-sm">أزرق متوسطي عميق</span>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between text-body-sm text-on-surface-variant">
+<span>معدل التعرف السريع (Visual Pop):</span>
+<span class="font-bold text-primary font-mono">&lt; 0.18 ثانية في المسح البصري</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Action Floating Bar / Export Drawer Anchor -->
+<div class="p-space-lg rounded-2xl bg-surface-container-high flex flex-col md:flex-row items-center justify-between gap-space-md shadow-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-sm shrink-0">
+<span class="material-symbols-outlined text-[24px]">folder_zip</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">تحميل حزمة ملفات الرموز البرمجية (Asset Export Package)</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">تتضمن ملفات SVG المتجهة، وأيقونات AppIcon.appiconset، وملف favicon.ico متعدد الطبقات.</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm w-full md:w-auto">
+<button class="w-full sm:w-auto inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-full bg-surface-container-lowest text-primary font-label-lg text-label-lg shadow-sm hover:bg-surface-container transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">code</span>
+<span>نسخ وسم HTML Favicon</span>
+</button>
+<button class="w-full sm:w-auto inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-md hover:bg-primary transition-all active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px]">cloud_download</span>
+<span>تحميل ZIP (28.4 MB)</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div></main><footer class="w-full bg-surface-container-low mt-space-xl shadow-[0_-2px_16px_rgba(164,60,18,0.03)]"><div class="max-w-[1200px] mx-auto px-margin py-space-xl"><div class="flex flex-col md:flex-row items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md"><div class="w-8 h-8 rounded-full bg-secondary flex items-center justify-center"><span class="material-symbols-outlined text-on-secondary text-[16px]">wb_sunny</span></div><div><p class="font-headline-sm text-headline-sm text-on-surface">Glow (جلو) — Resort Living &amp; High Beauty</p><p class="font-body-sm text-body-sm text-on-surface-variant">North Coast &amp; Alexandria Design Specifications • Egyptian Marketplace Architecture</p></div></div><div class="flex items-center gap-space-xl"><div class="text-right"><span class="block font-label-sm text-label-sm text-outline uppercase">Specification Mode</span><span class="font-label-md text-label-md text-secondary font-bold">Light Mediterranean Riviera</span></div><div class="text-right"><span class="block font-label-sm text-label-sm text-outline uppercase">Grid Base</span><span class="font-label-md text-label-md text-on-surface">8px / RTL Native</span></div></div></div><div class="mt-space-lg pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-sm text-on-surface-variant font-body-sm text-body-sm"><p>© 2025 Glow E-Commerce Ltd. All design tokens, assets, and specs strictly reserved.</p><p class="font-label-md text-label-md text-primary-container font-semibold">Designed for Alexandria &amp; Sahel</p></div></div></footer></body></html>

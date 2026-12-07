@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;font-family:'IBM Plex Sans Arabic','Plus Jakarta Sans',sans-serif;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'on-secondary-container': '#0c6f66', 'on-secondary-fixed-variant': '#00504a', 'on-tertiary-container': '#463900', 'on-tertiary': '#ffffff', 'on-secondary': '#ffffff', 'primary': '#a43c12', 'secondary-container': '#9deee4', 'on-primary-container': '#6c2000', 'surface-container': '#ffe9e3', 'tertiary': '#705d00', 'on-surface': '#281812', 'tertiary-container': '#c1a200', 'surface': '#fff8f6', 'on-background': '#281812', 'surface-bright': '#fff8f6', 'surface-container-lowest': '#ffffff', 'surface-container-low': '#fff1ec', 'primary-fixed-dim': '#ffb59c', 'secondary-fixed-dim': '#84d5cb', 'surface-container-high': '#ffe2d9', 'on-error-container': '#93000a', 'on-primary': '#ffffff', 'on-error': '#ffffff', 'outline': '#8b7169', 'on-primary-fixed-variant': '#822800', 'error': '#ba1a1a', 'surface-container-highest': '#fbdcd2', 'tertiary-fixed': '#ffe16e', 'inverse-surface': '#3f2c26', 'on-surface-variant': '#57423b', 'tertiary-fixed-dim': '#e9c400', 'secondary-fixed': '#a0f1e7', 'error-container': '#ffdad6', 'inverse-on-surface': '#ffede8', 'on-tertiary-fixed-variant': '#544600', 'on-secondary-fixed': '#00201d', 'on-tertiary-fixed': '#221b00', 'inverse-primary': '#ffb59c', 'surface-variant': '#fbdcd2', 'on-primary-fixed': '#380c00', 'background': '#fff8f6', 'surface-dim': '#f2d3ca', 'outline-variant': '#dec0b6', 'secondary': '#016a62', 'surface-tint': '#a43c12', 'primary-container': '#ff7f50', 'primary-fixed': '#ffdbcf' }, borderRadius: { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, spacing: { 'margin-mobile': '1rem', 'space-lg': '1.5rem', 'space-xs': '0.25rem', 'margin': '1.5rem', 'gutter-mobile': '0.75rem', 'space-xl': '2rem', 'space-md': '1rem', 'space-sm': '0.5rem', 'gutter': '1rem' }, fontFamily: { 'label-lg': ['Plus Jakarta Sans'], 'body-md': ['Plus Jakarta Sans'], 'display-lg': ['Plus Jakarta Sans'], 'headline-lg': ['Plus Jakarta Sans'], 'headline-sm': ['Plus Jakarta Sans'], 'label-sm': ['Plus Jakarta Sans'], 'body-lg': ['Plus Jakarta Sans'], 'label-md': ['Plus Jakarta Sans'], 'body-sm': ['Plus Jakarta Sans'], 'headline-md': ['Plus Jakarta Sans'] }, fontSize: { 'label-lg': ['14px', { lineHeight: '20px', fontWeight: '700' }], 'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }], 'display-lg': ['34px', { lineHeight: '48px', letterSpacing: '-0.02em', fontWeight: '800' }], 'headline-lg': ['26px', { lineHeight: '38px', fontWeight: '700' }], 'headline-sm': ['18px', { lineHeight: '26px', fontWeight: '600' }], 'label-sm': ['10px', { lineHeight: '14px', letterSpacing: '0.02em', fontWeight: '700' }], 'body-lg': ['16px', { lineHeight: '26px', fontWeight: '400' }], 'label-md': ['12px', { lineHeight: '16px', fontWeight: '600' }], 'body-sm': ['12px', { lineHeight: '18px', fontWeight: '400' }], 'headline-md': ['20px', { lineHeight: '30px', fontWeight: '700' }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_4px_20px_-4px_rgba(164,60,18,0.06)]"><div class="h-16 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-1"><button aria-label="رجوع" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface bg-surface-container-low/60 hover:bg-surface-container-low active:scale-95 transition-all" onclick="history.back()"><span class="material-symbols-outlined text-[22px]">arrow_forward</span></button><h1 class="text-headline-sm font-headline-sm text-on-surface truncate pr-space-xs">إدارة المرتجعات واستلام القطع | Glow Partners</h1></div><div class="flex items-center gap-space-xs flex-shrink-0"><button aria-label="إشعارات وتنبيهات الشركاء" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface bg-surface-container-low/60 hover:bg-surface-container-low transition-all"><span class="material-symbols-outlined text-[20px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full px-margin-mobile pt-16 pb-safe bg-surface min-h-screen"><div class="flex flex-col w-full pb-8">
+<!-- Status Overview Metric Header -->
+<div class="grid grid-cols-3 gap-gutter-mobile mb-4">
+<div class="bg-surface-container-lowest p-3 rounded-xl flex flex-col items-center justify-center text-center shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)]">
+<span class="text-label-sm font-label-sm text-on-surface-variant mb-0.5">في الفحص</span>
+<span class="text-headline-md font-headline-md text-primary">02</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-xl flex flex-col items-center justify-center text-center shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)]">
+<span class="text-label-sm font-label-sm text-on-surface-variant mb-0.5">بانتظار شحنها</span>
+<span class="text-headline-md font-headline-md text-tertiary">01</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-xl flex flex-col items-center justify-center text-center shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)]">
+<span class="text-label-sm font-label-sm text-on-surface-variant mb-0.5">مكتملة هذا الأسبوع</span>
+<span class="text-headline-md font-headline-md text-secondary">05</span>
+</div>
+</div>
+<!-- Horizontal Filter / Status Tabs -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-2 -mx-margin-mobile px-margin-mobile scroll-smooth no-scrollbar mb-4">
+<button class="px-3.5 py-2 rounded-full whitespace-nowrap text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant shadow-[0_2px_8px_rgba(164,60,18,0.04)] active:scale-95 transition-all">
+      الكل (8)
+    </button>
+<button class="px-3.5 py-2 rounded-full whitespace-nowrap text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant shadow-[0_2px_8px_rgba(164,60,18,0.04)] active:scale-95 transition-all flex items-center gap-1.5">
+<span>بانتظار استلام المندوب</span>
+<span class="w-5 h-5 rounded-full bg-surface-container-high text-tertiary text-label-sm font-label-sm flex items-center justify-center">1</span>
+</button>
+<button class="px-3.5 py-2 rounded-full whitespace-nowrap text-label-md font-label-md bg-primary-container text-on-primary shadow-[0_4px_14px_rgba(255,127,80,0.3)] active:scale-95 transition-all flex items-center gap-1.5">
+<span>قيد الفحص الفني</span>
+<span class="w-5 h-5 rounded-full bg-surface-container-lowest text-primary text-label-sm font-label-sm flex items-center justify-center">2</span>
+</button>
+<button class="px-3.5 py-2 rounded-full whitespace-nowrap text-label-md font-label-md bg-surface-container-lowest text-on-surface-variant shadow-[0_2px_8px_rgba(164,60,18,0.04)] active:scale-95 transition-all flex items-center gap-1.5">
+<span>تم الاسترداد والاعتماد</span>
+<span class="w-5 h-5 rounded-full bg-surface-container-low text-secondary text-label-sm font-label-sm flex items-center justify-center">5</span>
+</button>
+</div>
+<!-- Active Primary Focus: Return Detailed Card -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 shadow-[0_8px_24px_-4px_rgba(164,60,18,0.08)] mb-5">
+<!-- Card Header / Metadata -->
+<div class="flex items-start justify-between gap-space-sm mb-3">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="text-headline-sm font-headline-sm text-on-surface">طلب استرجاع #RET-84920</span>
+<span class="px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-surface-container-high text-on-primary-container">
+            قيد الفحص
+          </span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">receipt_long</span>
+          مرتبط بالطلب: <span class="font-label-md text-on-surface">#GLW-92841-EG</span>
+</p>
+</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-low px-2 py-1 rounded-lg">
+        اليوم، 11:30 ص
+      </span>
+</div>
+<!-- Product Details Pill Block -->
+<div class="flex items-center gap-3 p-2.5 rounded-xl bg-surface-container-low mb-3">
+<img class="w-16 h-20 rounded-lg object-cover flex-shrink-0" data-alt="Close up photography of an exquisite Mediterranean white embroidered resort dress made of sheer breathable organic cotton lying gracefully on sunlit marble" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaZbf3u-_NsKHJ7R78UVCOzQpF9uU3KKTHgLsVCZBSf1ZtYV9A3tNYAm0j1kwaDYZTzwcRV7Hx8yvQZrGwlC8Qur_BbfGwzbkUtiv1yroIPzknDH3VLpE3hLRw42iTI6xKb1daP7oCpR3uFuABSTKOxac_VMDKU7uHa1zTUn5BLFI360KjyUrLnlN6kXIF13ORHwlRRmPFX8c33jtHHIyI231q6L1lLJK5k3u2YoQ"/>
+<div class="flex flex-col flex-1 min-w-0">
+<h4 class="text-label-lg font-label-lg text-on-surface truncate">فستان ريفييرا مطرز يدوياً</h4>
+<div class="flex items-center gap-2 my-1 text-body-sm font-body-sm text-on-surface-variant">
+<span>أبيض ناصع</span>
+<span>•</span>
+<span>مقاس M</span>
+<span>•</span>
+<span>الكمية: 1</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-headline-sm font-headline-sm text-primary">1,850 <span class="text-label-sm font-label-sm text-on-surface-variant">ج.م</span></span>
+<span class="text-label-sm font-label-sm text-secondary bg-secondary-container/40 px-2 py-0.5 rounded-full">استبدال أو استرداد</span>
+</div>
+</div>
+</div>
+<!-- Reason Callout -->
+<div class="p-3 rounded-xl bg-surface-container mb-3">
+<div class="flex items-center gap-1.5 text-on-surface mb-1">
+<span class="material-symbols-outlined text-[18px] text-primary">help</span>
+<span class="text-label-md font-label-md">سبب الاسترجاع من العميلة:</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
+        “المقاس واسع قليلاً عند منطقة الخصر وأرغب باستبداله بمقاس S إن توفر، أو استرداد المبلغ بالكامل للمحفظة.”
+      </p>
+</div>
+<!-- Customer Verification Photos -->
+<div class="mb-4">
+<div class="flex items-center justify-between mb-2">
+<span class="text-label-md font-label-md text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px] text-secondary">verified</span>
+          صور العميلة المرفقة قبل التسليم (2)
+        </span>
+<span class="text-label-sm font-label-sm text-primary font-medium">تكبير الصور</span>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<div class="relative group rounded-xl overflow-hidden bg-surface-container-high h-32">
+<img class="w-full h-full object-cover" data-alt="Overhead flat lay photo of a luxury white summer dress with intact branded retail hangtag attached cleanly to the inner neckline" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGAqDnNxE88Iybb7PTSlsQfTrUhBxuH22PqopiiEafMVRIRePEpEPmTHswiJEFbokUa_OW1ObKVd_WThihyrqwp8kUiW_RUDIncdNyQkS60rDQCrcxZuZvepRaBTz9yAY7ql_Eyee7dxl86qOYB_8DbvwB1YRFb4aG2xrDF1vSWz6etSC4zVPjjYPBd-mTzb4xuJ-ztre7S1-HMLWTsBWjvB11FKYDQZ6aLYUBUBg"/>
+<div class="absolute bottom-1 right-1 bg-on-surface/70 backdrop-blur-md px-1.5 py-0.5 rounded text-[10px] text-surface font-label-sm">
+            التيكت الأصلي سليم
+          </div>
+</div>
+<div class="relative group rounded-xl overflow-hidden bg-surface-container-high h-32">
+<img class="w-full h-full object-cover" data-alt="Macro detailed photo of clean pristine white linen fabric stitching showing zero stains or makeup marks on the dress seam" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB16LbklpXQyS8SRH3DS1lo15ZBNQI0K5FhOTHEL9V-gID1JfhixV6aiYeX1XWsVvrBGA0vhnIm3uhQJcy8V11JcShpcdGzyBdwu240iwVEYWBD2WrvghyJGF5LsUsEBlDOy3oEsh1au_kzSC6rWn3DgKh2N3utHDx_u_mAwhhlhyQcLuBwBt56mzLzkblq_Kn82AE1DuZc5oY2qoovY20oEaLNMF8CLbjqrF-c15A"/>
+<div class="absolute bottom-1 right-1 bg-on-surface/70 backdrop-blur-md px-1.5 py-0.5 rounded text-[10px] text-surface font-label-sm">
+            معاينة النسيج
+          </div>
+</div>
+</div>
+</div>
+<!-- Handover & Logistics Status -->
+<div class="flex items-start gap-2.5 p-3 rounded-xl bg-surface-container-lowest shadow-[0_2px_10px_rgba(0,106,98,0.06)] mb-4">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center flex-shrink-0 text-on-secondary-fixed mt-0.5">
+<span class="material-symbols-outlined text-[18px]">local_shipping</span>
+</div>
+<div class="flex-1 min-w-0">
+<span class="text-label-md font-label-md text-on-surface block mb-0.5">سجل التتبع اللوجستي المباشر</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant leading-normal">
+          تم استلام القطعة عبر مندوب <span class="font-label-md text-on-surface">Glow Express</span> من هاسيندا باي، ووصلت مخزن فحص الإسكندرية اليوم الساعة 11:30 ص.
+        </p>
+</div>
+</div>
+<!-- Read-Only Stepper Section -->
+<div class="p-3.5 rounded-xl bg-surface-container-low mb-4">
+<h5 class="text-label-md font-label-md text-on-surface mb-3 flex items-center justify-between">
+<span>مسار دورة الاسترجاع الرسمية</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">مرحلة 4 من 5</span>
+</h5>
+<div class="relative flex flex-col gap-3">
+<!-- Step 1 -->
+<div class="flex items-center gap-3">
+<div class="w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+<div class="flex-1 flex justify-between items-center">
+<span class="text-label-md font-label-md text-on-surface">تم طلب الاسترجاع من العميلة</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">الأمس</span>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex items-center gap-3">
+<div class="w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+<div class="flex-1 flex justify-between items-center">
+<span class="text-label-md font-label-md text-on-surface">الموافقة المبدئية للشحن</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">الأمس</span>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex items-center gap-3">
+<div class="w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+<div class="flex-1 flex justify-between items-center">
+<span class="text-label-md font-label-md text-on-surface">وصول القطعة لمركز فحص الإسكندرية</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">11:30 ص</span>
+</div>
+</div>
+<!-- Step 4 (Current) -->
+<div class="flex items-center gap-3">
+<div class="w-6 h-6 rounded-full bg-primary-container text-on-primary flex items-center justify-center flex-shrink-0 ring-4 ring-primary-container/20">
+<span class="material-symbols-outlined text-[14px]">search</span>
+</div>
+<div class="flex-1 flex justify-between items-center">
+<div class="flex items-center gap-1.5">
+<span class="text-label-md font-label-md text-primary">الفحص الفني للجودة (مستمر الآن)</span>
+</div>
+<span class="px-1.5 py-0.5 rounded text-[10px] font-label-sm bg-primary text-on-primary">جاري</span>
+</div>
+</div>
+<!-- Step 5 -->
+<div class="flex items-center gap-3 opacity-60">
+<div class="w-6 h-6 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+</div>
+<div class="flex-1 flex justify-between items-center">
+<span class="text-label-md font-label-md text-on-surface-variant">اعتماد الاسترداد المالي للعميلة</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">بانتظار التأكيد</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Seller Inspection Input Box -->
+<div class="p-3.5 rounded-xl bg-surface-container mb-3">
+<label class="text-label-md font-label-md text-on-surface block mb-1.5 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-primary">rate_review</span>
+        ملاحظة المتجر لفريق فحص Glow:
+      </label>
+<textarea class="w-full bg-surface-container-lowest text-on-surface text-body-sm font-body-sm p-2.5 rounded-lg outline-none focus:ring-2 focus:ring-primary-container placeholder:text-on-surface-variant/60 resize-none mb-2" id="sellerNoteInput" rows="2">تمت معاينة صور العميلة، التيكت الأصلي ظاهر، نرجو مطابقة عدم وجود أي بقع مكياج أو عطور لإتمام الاستبدال فوراً.</textarea>
+<div class="flex justify-between items-center">
+<span class="text-label-sm font-label-sm text-secondary hidden flex items-center gap-1" id="saveStatus">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+          تم حفظ الملاحظة للمفتش
+        </span>
+<button class="mr-auto px-4 py-2 rounded-full bg-primary text-on-primary text-label-sm font-label-sm active:scale-95 transition-transform flex items-center gap-1 shadow-sm" onclick="saveInspectionNote()">
+<span>حفظ الملاحظة</span>
+<span class="material-symbols-outlined text-[14px]">send</span>
+</button>
+</div>
+</div>
+<!-- Governance Callout Notice -->
+<div class="p-3 rounded-xl bg-surface-container-high flex items-start gap-2.5">
+<span class="material-symbols-outlined text-primary text-[20px] flex-shrink-0 mt-0.5">verified_user</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
+<strong class="text-on-surface font-label-md">ملاحظة تشغيلية للحماية:</strong> اعتماد الاسترداد المالي وإغلاق المرتجع يقع حصرياً تحت مسؤولية مفتشي جودة Glow Staff لضمان حماية المتجر والتأكد من سلامة التيكت وخلو القطعة تماماً من أي استخدام.
+      </p>
+</div>
+</div>
+<!-- Other Returns Section Title -->
+<div class="flex items-center justify-between mb-3 px-1">
+<h3 class="text-headline-sm font-headline-sm text-on-surface">طلبات مرتجعة أخرى</h3>
+<span class="text-label-sm font-label-sm text-on-surface-variant">محدث تلقائياً</span>
+</div>
+<!-- Other Returns List -->
+<div class="flex flex-col gap-3">
+<!-- Item 2 -->
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] flex items-center justify-between gap-3 active:scale-[0.99] transition-transform">
+<div class="flex items-center gap-3 min-w-0">
+<img class="w-12 h-14 rounded-lg object-cover flex-shrink-0 bg-surface-container" data-alt="Mediterranean handcrafted seaside crochet shawl beige tone with sun patterns folded neatly on light table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHvFkTi3H8qCce27jy801OntYSCahgu9PscQw1tVRc05cQD9sTux3R8bDIYHKAVCQqnvOwwsQNDq5_LGWsnlItyR5JIfURi5SgT8Ai2Ep-d2eaWKcwpOg9n9_vBVttq3crvB4QPLxnyUUwMI-3kF4uglDmJ3wM525alpUoMTyT7G9j17znfdGhEiab-lW4qGZCMq8y7FkMJs9KUIpDmV-L-GWPmdIU4dmJT2KHzSY"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5 mb-0.5">
+<span class="text-label-md font-label-md text-on-surface">#RET-84918</span>
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+<span class="text-body-sm font-body-sm text-on-surface-variant truncate">شال كروشيه شاطئي</span>
+</div>
+<span class="text-label-sm font-label-sm text-tertiary bg-tertiary-fixed/30 px-2 py-0.5 rounded-full self-start">
+            بانتظار وصول المندوب
+          </span>
+</div>
+</div>
+<div class="flex flex-col items-end flex-shrink-0">
+<span class="text-label-md font-label-md text-on-surface">820 ج.م</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">arrow_back_ios</span>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] flex items-center justify-between gap-3 active:scale-[0.99] transition-transform">
+<div class="flex items-center gap-3 min-w-0">
+<img class="w-12 h-14 rounded-lg object-cover flex-shrink-0 bg-surface-container" data-alt="Tailored off-white pure Egyptian linen wide leg summer trousers presented on a natural light hanger" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1Fw_iWGUQwZiWQJYL_0FxIruVkZssXJtIS_N86LPD_IugIpw59d-emdnAREf4MLK6oVFX2yvwVVMJKGqIh2MDMy5qOD54E2W3k0RVXLNPVva5x5Q6sBLrb_rmwMcEAvVrkTY2sdHvBq8ZIi4PThDwvvqZ2kVzz1qckfJB8Ic2bHysmuIPU4VI4WeOtBpOMopz_EgvgVl2hKYP3B5cLnNrJ_5_p7Ks75d9itPT_H8"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5 mb-0.5">
+<span class="text-label-md font-label-md text-on-surface">#RET-84890</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="text-body-sm font-body-sm text-on-surface-variant truncate">بنطال كتان أوف وايت</span>
+</div>
+<span class="text-label-sm font-label-sm text-secondary bg-secondary-container/40 px-2 py-0.5 rounded-full self-start">
+            تم الاعتماد والاسترداد
+          </span>
+</div>
+</div>
+<div class="flex flex-col items-end flex-shrink-0">
+<span class="text-label-md font-label-md text-on-surface">1,450 ج.م</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">arrow_back_ios</span>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function saveInspectionNote() {
+    const statusMsg = document.getElementById('saveStatus');
+    if (!statusMsg) return;
+    statusMsg.classList.remove('hidden');
+    setTimeout(() => {
+      statusMsg.classList.add('hidden');
+    }, 3500);
+  }
+</script></main></body></html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html class="scroll-smooth" data-theme="dark" dir="ltr" lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <meta content="#131313" name="theme-color" />
+        <script>
+            // Applied before first paint: reading the preference from React
+            // would let one light frame through on every load.
+            (function () {
+                try {
+                    var stored = localStorage.getItem("theme");
+                    if (stored === "light" || stored === "dark") {
+                        document.documentElement.dataset.theme = stored;
+                    }
+                    var locale = localStorage.getItem("locale");
+                    if (locale === "ar" || locale === "en") {
+                        document.documentElement.lang = locale;
+                        document.documentElement.dir = locale === "ar" ? "rtl" : "ltr";
+                    }
+                } catch (error) {
+                    /* private mode blocks storage; the default stands */
+                }
+            })();
+        </script>
+        <title>STUDIO | High-End Minimalist Editorial</title>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+        <!-- Inter has almost no Arabic coverage; without this the RTL build
+             falls back to a system font and loses the editorial voice. -->
+        <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    </head>
+    <body>
+        <div id="root"></div>
+        <script type="module" src="/src/main.tsx"></script>
+    </body>
+</html>

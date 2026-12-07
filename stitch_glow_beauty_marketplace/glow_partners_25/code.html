@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;min-height:100vh;}body{overscroll-behavior:none;font-family:'Plus Jakarta Sans',sans-serif;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary-fixed": "#ffdbcf", "error": "#ba1a1a", "surface-bright": "#fff8f6", "tertiary-container": "#c1a200", "on-surface": "#281812", "surface-container": "#ffe9e3", "surface-container-lowest": "#ffffff", "surface-dim": "#f2d3ca", "surface": "#fff8f6", "on-tertiary": "#ffffff", "inverse-primary": "#ffb59c", "on-primary-fixed-variant": "#822800", "on-primary-container": "#6c2000", "surface-container-low": "#fff1ec", "primary-container": "#ff7f50", "on-surface-variant": "#57423b", "primary-fixed-dim": "#ffb59c", "on-error-container": "#93000a", "surface-tint": "#a43c12", "on-secondary-fixed-variant": "#00504a", "on-primary-fixed": "#380c00", "secondary": "#016a62", "on-background": "#281812", "background": "#fff8f6", "secondary-container": "#9deee4", "on-tertiary-container": "#463900", "primary": "#a43c12", "tertiary-fixed-dim": "#e9c400", "outline": "#8b7169", "on-tertiary-fixed-variant": "#544600", "tertiary-fixed": "#ffe16e", "error-container": "#ffdad6", "tertiary": "#705d00", "on-secondary-fixed": "#00201d", "on-primary": "#ffffff", "outline-variant": "#dec0b6", "on-error": "#ffffff", "secondary-fixed": "#a0f1e7", "surface-container-high": "#ffe2d9", "on-secondary": "#ffffff", "inverse-on-surface": "#ffede8", "surface-variant": "#fbdcd2", "on-secondary-container": "#0c6f66", "on-tertiary-fixed": "#221b00", "secondary-fixed-dim": "#84d5cb", "surface-container-highest": "#fbdcd2", "inverse-surface": "#3f2c26" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "gutter": "1rem", "margin": "1.5rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "gutter-mobile": "0.75rem", "space-xl": "2rem", "margin-mobile": "1rem" }, "fontFamily": { "headline-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"] }, "fontSize": { "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "30px", "fontWeight": "700" }], "display-lg": ["34px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "headline-lg": ["26px", { "lineHeight": "38px", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "700" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen selection:bg-primary-fixed selection:text-on-primary-fixed"><header class="fixed top-0 w-full z-50 pt-safe bg-surface-container-low/80 backdrop-blur-xl shadow-[0_4px_16px_-2px_rgba(164,60,18,0.06)]"><div class="h-16 px-gutter-mobile flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="رجوع" class="w-11 h-11 rounded-full flex items-center justify-center bg-surface-bright/70 text-on-surface hover:bg-surface-container transition-all active:scale-95" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[24px]">arrow_forward</span></button><div class="flex flex-col pr-space-xs"><span class="text-label-sm font-label-sm text-primary uppercase tracking-wide">شركاء جلو</span><h1 class="text-headline-sm font-headline-sm text-on-surface">Onboarding Status</h1></div></div><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-safe bg-surface min-h-screen"><div class="flex flex-col w-full pb-10 px-gutter-mobile space-y-space-md">
+<!-- Interactive State Switcher Preview Pills -->
+<div class="w-full bg-surface-container-low p-space-xs rounded-full flex items-center justify-between shadow-sm">
+<button class="flex-1 py-2 px-space-xs rounded-full text-center transition-all flex items-center justify-center gap-1 bg-primary text-on-primary shadow-sm font-label-md text-label-md" id="tab-review" onclick="switchState('review')" type="button">
+<span>قيد المراجعة</span>
+<span class="text-[14px]">⏳</span>
+</button>
+<button class="flex-1 py-2 px-space-xs rounded-full text-center transition-all flex items-center justify-center gap-1 text-on-surface-variant font-label-md text-label-md" id="tab-approved" onclick="switchState('approved')" type="button">
+<span>تم القبول</span>
+<span class="text-[14px]">🎉</span>
+</button>
+<button class="flex-1 py-2 px-space-xs rounded-full text-center transition-all flex items-center justify-center gap-1 text-on-surface-variant font-label-md text-label-md" id="tab-revision" onclick="switchState('revision')" type="button">
+<span>ملاحظات</span>
+<span class="text-[14px]">⚠️</span>
+</button>
+</div>
+<!-- State A: Under Review (Default) -->
+<section class="flex flex-col space-y-space-md transition-all duration-300" id="state-review">
+<div class="relative overflow-hidden bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_4px_16px_-2px_rgba(164,60,18,0.06)] flex flex-col items-center text-center">
+<!-- Decorative Mediterranean Sun & Sand Soft Glow -->
+<div class="absolute -top-12 -right-12 w-32 h-32 rounded-full bg-tertiary-fixed/30 blur-2xl pointer-events-none"></div>
+<div class="absolute -bottom-10 -left-10 w-28 h-28 rounded-full bg-secondary-fixed/30 blur-2xl pointer-events-none"></div>
+<!-- Icon Badge -->
+<div class="relative w-16 h-16 rounded-full bg-tertiary-fixed flex items-center justify-center mb-space-sm shadow-sm">
+<span class="material-symbols-outlined text-tertiary text-[32px]">hourglass_top</span>
+<span class="absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-xs">
+<span class="material-symbols-outlined text-tertiary-container text-[16px]">wb_sunny</span>
+</span>
+</div>
+<!-- Header Copy -->
+<span class="px-space-sm py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm mb-space-xs">
+        مرحلة التحقق والتدقيق
+      </span>
+<h2 class="text-headline-md font-headline-md text-on-surface mb- space-xs">طلبكِ قيد المراجعة والتدقيق ⏳</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant max-w-[320px] leading-relaxed">
+        فريق جلو يراجع بيانات متجركِ ومستنداتكِ بدقة للتأكد من استيفاء معايير الجودة الساحلية وتقديم أفضل تجربة لعميلاتنا.
+      </p>
+<!-- Reference ID Tag -->
+<div class="mt-space-md w-full bg-surface-container-low rounded-xl p-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">tag</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">رقم طلب الانضمام:</span>
+<span class="text-label-lg font-label-lg text-primary tracking-wide dir-ltr font-mono" id="app-code">#GLW-APP-9821</span>
+</div>
+<button aria-label="نسخ رقم الطلب" class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-90" onclick="copyAppId()" type="button">
+<span class="material-symbols-outlined text-[16px]" id="copy-icon">content_copy</span>
+</button>
+</div>
+<!-- Live Stepper Flow -->
+<div class="w-full mt-space-md pt-space-xs text-right">
+<h3 class="text-label-md font-label-md text-on-surface mb-space-sm">مراحل الاعتماد المباشرة:</h3>
+<div class="space-y-space-sm relative pr-2">
+<!-- Step 1 (Done) -->
+<div class="flex items-start gap-space-sm relative">
+<div class="w-7 h-7 rounded-full bg-secondary text-on-secondary flex items-center justify-center shrink-0 z-10">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<div class="flex-1 pt-0.5">
+<div class="flex items-center justify-between">
+<p class="text-label-md font-label-md text-on-surface">تم استلام الطلب والملفات</p>
+<span class="text-label-sm font-label-sm text-secondary">18 يوليو - 02:30 م</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">تم تسليم السجل والهوية بنجاح عبر النظام</p>
+</div>
+</div>
+<!-- Vertical Connector Line -->
+<div class="absolute right-[19px] top-6 bottom-7 w-0.5 bg-secondary-fixed-dim"></div>
+<!-- Step 2 (Active Current) -->
+<div class="flex items-start gap-space-sm relative">
+<div class="w-7 h-7 rounded-full bg-tertiary-fixed text-tertiary flex items-center justify-center shrink-0 z-10 ring-4 ring-tertiary-fixed/30 animate-pulse">
+<span class="material-symbols-outlined text-[16px]">sync</span>
+</div>
+<div class="flex-1 pt-0.5">
+<div class="flex items-center justify-between">
+<p class="text-label-md font-label-md text-primary font-bold">فحص المستندات والتحقق البنكي</p>
+<span class="text-label-sm font-label-sm text-primary bg-primary-fixed px-2 py-0.5 rounded-full font-bold">جاري الآن ⏳</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">مطابقة بيانات حساب الدفع التجاري والوثائق</p>
+</div>
+</div>
+<!-- Step 3 (Pending) -->
+<div class="flex items-start gap-space-sm relative">
+<div class="w-7 h-7 rounded-full bg-surface-container text-outline flex items-center justify-center shrink-0 z-10">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+</div>
+<div class="flex-1 pt-0.5">
+<div class="flex items-center justify-between">
+<p class="text-label-md font-label-md text-outline">تفعيل المتجر والاعتماد النهائي</p>
+<span class="text-label-sm font-label-sm text-outline">متبقي 12 ساعة تقريباً</span>
+</div>
+<p class="text-body-sm font-body-sm text-outline">إتاحة لوحة البيع وعرض المنتجات للعملاء</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Seller Support WhatsApp Button -->
+<a class="w-full mt-space-md py-3 px-space-md bg-surface-container rounded-full flex items-center justify-center gap-space-xs text-on-primary-container font-label-md hover:bg-surface-container-high transition-transform active:scale-98" href="https://wa.me/#" target="_blank">
+<span class="material-symbols-outlined text-[20px] text-secondary">chat</span>
+<span>تحتاجين مساعدة سريعة؟ تحدثي مع مسؤول الاعتماد</span>
+</a>
+</div>
+</section>
+<!-- State B: Approved (Celebration) -->
+<section class="hidden flex-col space-y-space-md transition-all duration-300" id="state-approved">
+<div class="relative overflow-hidden bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_4px_16px_-2px_rgba(1,106,98,0.08)] flex flex-col items-center text-center">
+<!-- Mediterranean Turquoise & Coral festive radial glow -->
+<div class="absolute -top-16 inset-x-0 mx-auto w-48 h-48 rounded-full bg-secondary-fixed/40 blur-3xl pointer-events-none"></div>
+<!-- Celebration Sparkle Badge -->
+<div class="relative w-20 h-20 rounded-full bg-secondary-container flex items-center justify-center mb-space-sm">
+<span class="material-symbols-outlined text-secondary text-[40px]" style="font-variation-settings: 'FILL' 1;">celebration</span>
+<span class="absolute top-0 right-0 text-[18px]">✨</span>
+<span class="absolute bottom-1 left-0 text-[16px]">🌴</span>
+</div>
+<span class="px-space-md py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm mb-space-xs">
+        متجر معتمد رسمياً ✓
+      </span>
+<h2 class="text-headline-md font-headline-md text-on-surface mb-space-xs">مبروك! تم اعتماد متجركِ في Glow 🎉</h2>
+<p class="text-body-md font-body-md text-on-surface-variant max-w-[320px] leading-relaxed mb-space-md">
+        أهلاً بكِ في مجتمع شركاء جلو المميزين! أصبحت واجهة متجركِ جاهزة الآن لاستقبال طلبات صيف الساحل والإسكندرية.
+      </p>
+<!-- Coral Hero CTA Button -->
+<button class="w-full py-3.5 px-space-lg rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-xs shadow-[0_8px_24px_-4px_rgba(164,60,18,0.3)] hover:opacity-95 active:scale-98 transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">add_photo_alternate</span>
+<span>ارفعي أول منتج لمتجركِ الآن 🛍️</span>
+</button>
+<!-- Key Launch Metrics Mini Strip -->
+<div class="w-full grid grid-cols-2 gap-space-xs mt-space-md">
+<div class="bg-surface-container-low p-space-sm rounded-xl text-right">
+<span class="text-label-sm font-label-sm text-on-surface-variant block">معدل العمولة المبدئية:</span>
+<span class="text-headline-sm font-headline-sm text-secondary">0% أول 14 يوم</span>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-xl text-right">
+<span class="text-label-sm font-label-sm text-on-surface-variant block">التوصيل السريع:</span>
+<span class="text-headline-sm font-headline-sm text-primary">مفعل للساحل 🚚</span>
+</div>
+</div>
+</div>
+</section>
+<!-- State C: Needs Revision / Rejected -->
+<section class="hidden flex-col space-y-space-md transition-all duration-300" id="state-revision">
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-[0_4px_16px_-2px_rgba(186,26,26,0.08)] flex flex-col text-right">
+<div class="flex items-center gap-space-sm mb-space-sm">
+<div class="w-12 h-12 rounded-full bg-error-container text-on-error-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">warning</span>
+</div>
+<div>
+<span class="px-2 py-0.5 rounded-full bg-error-container text-error font-label-sm text-label-sm font-bold">
+            مستند يحتاج لإعادة الرفع
+          </span>
+<h2 class="text-headline-sm font-headline-sm text-on-surface mt-0.5">ملاحظات تتطلب تعديلاً بسيطاً</h2>
+</div>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mb-space-md">
+        راجع فريق الجودة ملف المتجر، ونحتاج لتحديث المستند التالي للاستمرار في تفعيل الحساب فوراً:
+      </p>
+<!-- Detailed Issue Box -->
+<div class="bg-error-container/30 rounded-xl p-space-sm flex items-start gap-space-sm mb-space-md">
+<span class="material-symbols-outlined text-error text-[20px] shrink-0 mt-0.5">report_problem</span>
+<div class="flex-1">
+<p class="text-label-md font-label-md text-error">صورة الوجه الخلفي لبطاقة الرقم القومي</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5">
+            الصورة المرفوعة غير واضحة المعالم، أو يوجد وميض ضوئي يحجب كود التحقق. يرجى التقاط صورة ساطعة بإضاءة نهارية.
+          </p>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full py-3.5 px-space-md rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-xs shadow-md active:scale-98 transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">upload_file</span>
+<span>تعديل المستند وإعادة التقديم 🔄</span>
+</button>
+</div>
+</section>
+<!-- Section 3: Getting-Started Checklist (قائمة انطلاق المتجر) -->
+<section class="flex flex-col space-y-space-sm">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">قائمة انطلاق المتجر الناجح</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">خطوات سريعة تضاعف مبيعاتكِ مع الإطلاق</p>
+</div>
+<span class="px-space-sm py-1 rounded-full bg-surface-container font-label-sm text-label-sm text-primary font-bold">
+        1 من 4 مكتمل
+      </span>
+</div>
+<!-- Checklist Items -->
+<div class="space-y-space-xs">
+<!-- Item 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm flex items-center justify-between shadow-xs">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center shrink-0 text-on-primary-fixed">
+<span class="material-symbols-outlined text-[20px]">styler</span>
+</div>
+<div class="min-w-0 pr-1">
+<h4 class="text-label-md font-label-md text-on-surface truncate">إضافة أول 3 منتجات بمتجركِ</h4>
+<p class="text-body-sm font-body-sm text-on-surface-variant truncate">صور عالية الجودة ووصف ساحلي مميز</p>
+</div>
+</div>
+<button class="shrink-0 py-1.5 px-space-sm rounded-full bg-primary text-on-primary font-label-sm text-label-sm active:scale-95 transition-all" type="button">
+          أضيفي منتج
+        </button>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm flex items-center justify-between shadow-xs">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center shrink-0 text-on-secondary-fixed-variant">
+<span class="material-symbols-outlined text-[20px]">local_shipping</span>
+</div>
+<div class="min-w-0 pr-1">
+<h4 class="text-label-md font-label-md text-on-surface truncate">تأكيد نطاق الشحن الساحلي</h4>
+<p class="text-body-sm font-body-sm text-on-surface-variant truncate">قرى الساحل الشمالي وأحياء الإسكندرية</p>
+</div>
+</div>
+<button class="shrink-0 py-1.5 px-space-sm rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm active:scale-95 transition-all" type="button">
+          إعداد الشحن
+        </button>
+</div>
+<!-- Item 3 (Completed) -->
+<div class="bg-surface-container-low/70 rounded-xl p-space-sm flex items-center justify-between shadow-xs opacity-90">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-full bg-secondary text-on-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">check</span>
+</div>
+<div class="min-w-0 pr-1">
+<h4 class="text-label-md font-label-md text-on-surface line-through truncate">تفعيل خيارات الدفع والتحويل</h4>
+<p class="text-body-sm font-body-sm text-on-surface-variant truncate">الحساب البنكي وإنستاباي معتمدان</p>
+</div>
+</div>
+<span class="shrink-0 py-1 px-space-sm rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span>مكتمل</span>
+<span class="material-symbols-outlined text-[14px]">done_all</span>
+</span>
+</div>
+<!-- Item 4 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm flex items-center justify-between shadow-xs">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center shrink-0 text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[20px]">loyalty</span>
+</div>
+<div class="min-w-0 pr-1">
+<h4 class="text-label-md font-label-md text-on-surface truncate">تجهيز أول كود خصم ترويجي</h4>
+<p class="text-body-sm font-body-sm text-on-surface-variant truncate">تشجيع أول 50 عميلة ساحلية بالمتجر</p>
+</div>
+</div>
+<button class="shrink-0 py-1.5 px-space-sm rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm active:scale-95 transition-all" type="button">
+          إنشاء كوبون
+        </button>
+</div>
+</div>
+</section>
+<!-- Section 4: Dedicated Seller Support & Onboarding Advisor Card -->
+<section class="w-full bg-gradient-to-br from-surface-container-low to-surface-container rounded-2xl p-space-md shadow-sm flex flex-col space-y-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="relative w-14 h-14 rounded-full overflow-hidden shrink-0 shadow-sm bg-surface-bright">
+<img class="w-full h-full object-cover" data-alt="Portrait of a friendly Egyptian female onboarding consultant named Riham in light linen attire smiling warmly against an airy Mediterranean coastal studio background with sunlit soft corals and turquoise hues" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTFy3erqT4FhR9PWdHDSMc3Oxn5povs1ICDza8IgPYDyUR0qe39ONvCG9phYPLVg_R7YAB3TTGoRXyfbypXDazQhUdz4kXO8TOchiOfB_qSvx5vrZl3UDmnn0_13aE7xOoO020RcM6RfGVkThi8sWJqYuzCWlHEE2h26fczR4MfITwLNyVVfAXeFaRwxdgKGiz5G3IexXQdvPaIRvByeTQJX-F3V4ytIX7Y6BPkW8"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 rounded-full bg-secondary ring-2 ring-surface-container-lowest"></span>
+</div>
+<div class="flex-1 min-w-0">
+<span class="text-label-sm font-label-sm text-secondary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">support_agent</span>
+          مستشارتكِ الخاصة في جلو
+        </span>
+<h4 class="text-label-lg font-label-lg text-on-surface truncate">ريهام الشاذلي</h4>
+<p class="text-body-sm font-body-sm text-on-surface-variant truncate">فريق Onboarding شركاء الإسكندرية والساحل</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest/80 backdrop-blur-sm rounded-xl p-space-sm text-body-sm font-body-sm text-on-surface leading-snug">
+      "أنا هنا لمساعدتكِ خطوة بخطوة في اختيار أنسب المنتجات وكتابة الأوصاف الجذابة لتحقيق أول طلب بيع خلال أول 48 ساعة."
+    </div>
+<a class="w-full py-3 px-space-md rounded-full bg-secondary text-on-secondary font-label-md text-label-md flex items-center justify-center gap-space-xs shadow-sm hover:opacity-95 active:scale-98 transition-all" href="https://wa.me/#" target="_blank">
+<span class="material-symbols-outlined text-[18px]">forum</span>
+<span>محادثة استشارية عبر واتساب</span>
+<span class="text-label-sm opacity-80">(متواجدة الآن)</span>
+</a>
+</section>
+<!-- Mediterranean Vendor Community Note -->
+<div class="w-full rounded-xl bg-surface-container-lowest/60 p-space-sm flex items-center justify-between text-on-surface-variant text-body-sm font-body-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">verified_user</span>
+<span>ضمان جلو لمدفوعات الشركاء 100%</span>
+</div>
+<span class="text-label-sm font-label-sm text-secondary">شروط الشراكة الساحلية</span>
+</div>
+</div>
+<script>
+  function switchState(stateName) {
+    const states = ['review', 'approved', 'revision'];
+    states.forEach(s => {
+      const el = document.getElementById('state-' + s);
+      const tab = document.getElementById('tab-' + s);
+      if (s === stateName) {
+        el.classList.remove('hidden');
+        el.classList.add('flex');
+        tab.className = 'flex-1 py-2 px-space-xs rounded-full text-center transition-all flex items-center justify-center gap-1 bg-primary text-on-primary shadow-sm font-label-md text-label-md';
+      } else {
+        el.classList.add('hidden');
+        el.classList.remove('flex');
+        tab.className = 'flex-1 py-2 px-space-xs rounded-full text-center transition-all flex items-center justify-center gap-1 text-on-surface-variant font-label-md text-label-md';
+      }
+    });
+  }
+
+  function copyAppId() {
+    const code = document.getElementById('app-code').innerText;
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(code).then(() => {
+        showCopyFeedback();
+      }).catch(() => {
+        showCopyFeedback();
+      });
+    } else {
+      showCopyFeedback();
+    }
+  }
+
+  function showCopyFeedback() {
+    const icon = document.getElementById('copy-icon');
+    const oldIcon = icon.innerText;
+    icon.innerText = 'check';
+    icon.classList.add('text-secondary');
+    setTimeout(() => {
+      icon.innerText = oldIcon;
+      icon.classList.remove('text-secondary');
+    }, 2000);
+  }
+</script></main></body></html>

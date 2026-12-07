@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><title>Glow Seller App</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#fff8f6;direction:rtl;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-secondary-fixed": "#00201d", "tertiary-fixed": "#ffe16e", "background": "#fff8f6", "on-error-container": "#93000a", "surface-container-low": "#fff1ec", "error": "#ba1a1a", "on-primary-fixed-variant": "#822800", "surface-dim": "#f2d3ca", "inverse-primary": "#ffb59c", "surface-variant": "#fbdcd2", "tertiary-fixed-dim": "#e9c400", "primary-fixed-dim": "#ffb59c", "on-primary": "#ffffff", "surface-container": "#ffe9e3", "surface-tint": "#a43c12", "tertiary-container": "#c1a200", "on-secondary-fixed-variant": "#00504a", "outline": "#8b7169", "inverse-surface": "#3f2c26", "on-surface": "#281812", "surface-container-highest": "#fbdcd2", "on-surface-variant": "#57423b", "on-tertiary-fixed": "#221b00", "secondary-container": "#9deee4", "inverse-on-surface": "#ffede8", "error-container": "#ffdad6", "on-primary-container": "#6c2000", "secondary-fixed": "#a0f1e7", "surface-container-lowest": "#ffffff", "surface-bright": "#fff8f6", "surface-container-high": "#ffe2d9", "on-secondary-container": "#0c6f66", "on-error": "#ffffff", "outline-variant": "#dec0b6", "on-tertiary-container": "#463900", "primary-container": "#ff7f50", "on-primary-fixed": "#380c00", "secondary-fixed-dim": "#84d5cb", "surface": "#fff8f6", "primary": "#a43c12", "tertiary": "#705d00", "on-secondary": "#ffffff", "on-tertiary": "#ffffff", "primary-fixed": "#ffdbcf", "on-tertiary-fixed-variant": "#544600", "on-background": "#281812", "secondary": "#016a62" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "gutter": "1rem", "margin-mobile": "1rem", "space-xl": "2rem", "space-lg": "1.5rem", "margin": "1.5rem", "space-md": "1rem", "gutter-mobile": "0.75rem", "space-sm": "0.5rem", "space-xs": "0.25rem" }, fontFamily: { "label-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"] }, fontSize: { "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "display-lg": ["34px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "30px", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-lg": ["26px", { "lineHeight": "38px", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_4px_20px_-2px_rgba(164,60,18,0.06)]"><div class="h-16 px-margin-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container"><span class="material-symbols-outlined text-[20px]">storefront</span></div><div class="flex flex-col text-right"><div class="flex items-center gap-1"><span class="font-label-sm text-label-sm text-secondary font-bold">متجر جلو</span><span class="w-1.5 h-1.5 rounded-full bg-secondary inline-block"></span></div><h1 class="font-headline-sm text-headline-sm text-on-surface leading-tight">Products Catalog</h1></div></div><div class="flex items-center gap-space-xs"><button aria-label="التنبيهات" class="relative w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-primary-container ring-2 ring-surface"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 w-full pt-16 pb-24 bg-surface"><div class="flex flex-col w-full pb-8">
+<!-- Sub-Header / Context & Quick Scan Header Bar -->
+<div class="px-margin-mobile pt-3 pb-2 flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary inline-block animate-pulse"></span>
+<span class="font-label-md text-label-md text-on-surface-variant">مزامنة المخزون المباشرة</span>
+</div>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container active:scale-95 transition-all shadow-sm" id="open-scan-btn">
+<span class="material-symbols-outlined text-[18px]">barcode_scanner</span>
+<span class="font-label-sm text-label-sm font-bold">مسح باركود</span>
+</button>
+</div>
+<!-- 1. Inventory Summary Cards (3 KPI Cards in a Row) -->
+<div class="px-margin-mobile py-space-xs">
+<div class="grid grid-cols-3 gap-2">
+<!-- KPI 1: إجمالي القطع -->
+<div class="bg-surface-container-lowest rounded-xl p-3 flex flex-col justify-between shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] relative overflow-hidden">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">إجمالي القطع</span>
+<div class="w-6 h-6 rounded-full bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[15px]">inventory_2</span>
+</div>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">428</div>
+<span class="font-body-sm text-body-sm text-secondary font-medium">قطعة نشطة</span>
+</div>
+<div class="absolute -bottom-2 -left-2 w-8 h-8 rounded-full bg-surface-container/40 pointer-events-none"></div>
+</div>
+<!-- KPI 2: مخزون منخفض -->
+<div class="bg-surface-container-lowest rounded-xl p-3 flex flex-col justify-between shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] relative overflow-hidden">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm text-tertiary font-bold">مخزون منخفض</span>
+<div class="w-6 h-6 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[15px]">warning</span>
+</div>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-tertiary font-bold leading-tight">7</div>
+<span class="font-body-sm text-body-sm text-on-tertiary-container">يحتاج متابعة</span>
+</div>
+<div class="absolute -bottom-2 -left-2 w-8 h-8 rounded-full bg-tertiary-fixed/30 pointer-events-none"></div>
+</div>
+<!-- KPI 3: نفد المخزون -->
+<div class="bg-surface-container-lowest rounded-xl p-3 flex flex-col justify-between shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] relative overflow-hidden">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm text-error font-bold">نفد المخزون</span>
+<div class="w-6 h-6 rounded-full bg-error-container flex items-center justify-center text-error">
+<span class="material-symbols-outlined text-[15px]">production_quantity_limits</span>
+</div>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-error font-bold leading-tight">3</div>
+<span class="font-body-sm text-body-sm text-error font-medium">قطع غير متاحة</span>
+</div>
+<div class="absolute -bottom-2 -left-2 w-8 h-8 rounded-full bg-error-container/40 pointer-events-none"></div>
+</div>
+</div>
+</div>
+<!-- 2. Action Bar & Filters -->
+<div class="px-margin-mobile pt-3 pb-2 flex flex-col gap-2.5">
+<!-- Search Bar with Integrated Quick Scan Icon -->
+<div class="relative w-full flex items-center">
+<div class="absolute inset-y-0 right-0 pr-3.5 flex items-center pointer-events-none text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="w-full h-11 pr-10 pl-11 rounded-full bg-surface-container-low text-on-surface placeholder:text-on-surface-variant text-body-md focus:bg-surface-container-lowest focus:outline-none transition-all shadow-[inset_0_1px_3px_rgba(0,0,0,0.03)]" id="search-input" placeholder="ابحث بالاسم، SKU أو الباركود..." type="text"/>
+<button class="hidden absolute inset-y-0 left-0 pl-3 flex items-center text-on-surface-variant hover:text-on-surface" id="clear-search-btn">
+<span class="material-symbols-outlined text-[18px]">cancel</span>
+</button>
+</div>
+<!-- Filter Chips Scrollable Row -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5">
+<button class="filter-chip active flex-shrink-0 px-3.5 py-1.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-sm transition-transform active:scale-95" data-filter="all">
+        الكل (42)
+      </button>
+<button class="filter-chip flex-shrink-0 px-3.5 py-1.5 rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high font-label-md text-label-md transition-colors active:scale-95 flex items-center gap-1" data-filter="low">
+<span>منخفض المخزون</span>
+<span class="w-4 h-4 rounded-full bg-tertiary-fixed text-on-tertiary-fixed text-[10px] flex items-center justify-center font-bold">7</span>
+</button>
+<button class="filter-chip flex-shrink-0 px-3.5 py-1.5 rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high font-label-md text-label-md transition-colors active:scale-95 flex items-center gap-1" data-filter="out">
+<span>نافد</span>
+<span class="w-4 h-4 rounded-full bg-error-container text-on-error-container text-[10px] flex items-center justify-center font-bold">3</span>
+</button>
+<button class="filter-chip flex-shrink-0 px-3.5 py-1.5 rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high font-label-md text-label-md transition-colors active:scale-95 flex items-center gap-1" data-filter="available">
+<span>متوفر</span>
+<span class="w-4 h-4 rounded-full bg-secondary-container text-on-secondary-container text-[10px] flex items-center justify-center font-bold">32</span>
+</button>
+</div>
+</div>
+<!-- 3. Variant List with Inline Stock Stepper -->
+<div class="px-margin-mobile flex flex-col gap-3 mt-1" id="variants-container">
+<!-- Row 1: Low-stock warning (Riviera dress, White M) -->
+<div class="variant-item bg-surface-container-lowest rounded-xl p-3 flex flex-col gap-2.5 shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] transition-all" data-sku="GLW-DRS-041-M" data-status="low">
+<div class="flex items-start gap-3">
+<div class="w-16 h-20 rounded-lg overflow-hidden bg-surface-container-high flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="An ethereal white embroidered Riviera summer linen dress laid out gracefully on sun-kissed terracotta tiles with soft Mediterranean daylight, editorial fashion flat-lay style, high resolution product photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLLlLGaWuUaYNM2IsfK04a03zgIC73RgDSdOfRaaZV-bn_a1HRcik2G7O0rHPWk9IoJqR2qEF-GJn13gPSAPHkCtSb1vGjgRi3eDqhyOPCvWYGZuWLQI_gT2w-KkbimZzWEddLBId5WdKXxJ2smeRkchpDWhcTvyUtz5p2nG80gsE1f9HXsfQ2AcuaYhttEGOxBmtcunsJeetmXYKIIgBKU4lZXTNBcK0pAvdIGek"/>
+<span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-tertiary"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">فستان ريفييرا مطرز</h3>
+<span class="font-headline-sm text-headline-sm text-primary font-bold whitespace-nowrap">1,850 <span class="font-label-sm text-label-sm">ج.م</span></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate mt-0.5">أبيض كلاسيكي / مقاس M</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-label-sm text-label-sm text-outline font-mono bg-surface-container-low px-1.5 py-0.5 rounded">SKU: GLW-DRS-041-M</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1 border-t-0">
+<!-- Status Pill: Low Stock -->
+<div class="status-badge inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[14px]">error_outline</span>
+<span class="font-label-sm text-label-sm">متبقي 2 فقط ⚠️</span>
+</div>
+<!-- Inline Stock Stepper -->
+<div class="flex items-center gap-2 bg-surface-container-low px-2 py-1 rounded-full">
+<button aria-label="تقليل القطع" class="stepper-btn stepper-dec w-7 h-7 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface active:scale-90 transition-transform shadow-xs">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="stepper-val font-headline-sm text-headline-sm font-bold text-on-surface min-w-[20px] text-center" data-min="0">2</span>
+<button aria-label="زيادة القطع" class="stepper-btn stepper-inc w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center active:scale-90 transition-transform shadow-xs">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Row 2: Out of Stock (Linen relaxed pants, Sandy Beige S) -->
+<div class="variant-item bg-surface-container-lowest rounded-xl p-3 flex flex-col gap-2.5 shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] transition-all" data-sku="GLW-PNT-109-S" data-status="out">
+<div class="flex items-start gap-3">
+<div class="w-16 h-20 rounded-lg overflow-hidden bg-surface-container-high flex-shrink-0 relative opacity-75">
+<img class="w-full h-full object-cover" data-alt="Relaxed sandy beige linen summer trousers for women folded gently against warm neutral stone background, soft morning resort shadow, clean minimal aesthetic, fashion catalogue shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvRq2b8aN91Z3tsHNGoOfQ78pWWH_0hc7DJCLbQGfR0rJbJPHJHtEmBbo8jUdV93gbnd_A-2JnwM_7-yz0OlzMsy1mKtQMRR7fpK4YU9LXdRxIcbv9uvTpMeHUy3YWt8onEVXbAr9FQbvr8b5iKsQIZ3WU5M98v1L88LHMyV7vw7ImeY83h9712cGn4AgwVjVDmNMJ_cRtzwYwKSfmsUqIV0bZABTD4yhEe3SPBFU"/>
+<div class="absolute inset-0 bg-inverse-surface/15"></div>
+<span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">بنطال كتان مريح صيفي</h3>
+<span class="font-headline-sm text-headline-sm text-primary font-bold whitespace-nowrap">1,200 <span class="font-label-sm text-label-sm">ج.م</span></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate mt-0.5">بيج رملي / مقاس S</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-label-sm text-label-sm text-outline font-mono bg-surface-container-low px-1.5 py-0.5 rounded">SKU: GLW-PNT-109-S</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<!-- Status Pill: Out of Stock -->
+<div class="status-badge inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error-container text-on-error-container">
+<span class="material-symbols-outlined text-[14px]">cancel</span>
+<span class="font-label-sm text-label-sm">نفد من المتجر ❌</span>
+</div>
+<div class="flex items-center gap-2">
+<!-- Quick Restock Action Button -->
+<button class="quick-restock-btn px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold flex items-center gap-1 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[14px]">add_box</span>
+<span>إعادة التموين</span>
+</button>
+<!-- Stepper at 0 -->
+<div class="flex items-center gap-2 bg-surface-container-low px-2 py-1 rounded-full">
+<button aria-label="تقليل القطع" class="stepper-btn stepper-dec w-7 h-7 rounded-full bg-surface-container-lowest flex items-center justify-center text-outline opacity-40 cursor-not-allowed" disabled="">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="stepper-val font-headline-sm text-headline-sm font-bold text-error min-w-[20px] text-center" data-min="0">0</span>
+<button aria-label="زيادة القطع" class="stepper-btn stepper-inc w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center active:scale-90 transition-transform shadow-xs">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Row 3: Well stocked (Mediterranean Sun Serum 50ml) -->
+<div class="variant-item bg-surface-container-lowest rounded-xl p-3 flex flex-col gap-2.5 shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] transition-all" data-sku="GLW-SRM-008-50" data-status="available">
+<div class="flex items-start gap-3">
+<div class="w-16 h-20 rounded-lg overflow-hidden bg-surface-container-high flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="Luxurious golden vitamin C glowing sun serum bottle with dropper, reflecting water ripples and bright warm golden sunlight, premium beauty cosmetic packaging aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiJ9NMJ0svnP3GwLMnf6_i1IoVqdd4HBs0BNSPkaYPZav82UmXgAIolhVHu2tZ9W8lE6G9rHmXGoXsWIbHJpOJMsmjnH9u5ty7-1yNdGndNZjO1MJ1alhFzJwgk3g-mY3x6Vt0cAuB9f-qxLlk7SeNldkVHf2MyFNyS5LJVwUxkl0I800jZol-a7njRTz-JesZLV-FTweb2SCDpq1-X2w1EjP1hYeyiWy_TY19dtM"/>
+<span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">سيروم التوهج الشمسي</h3>
+<span class="font-headline-sm text-headline-sm text-primary font-bold whitespace-nowrap">890 <span class="font-label-sm text-label-sm">ج.م</span></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate mt-0.5">عبوة 50 مل / حماية وإشراقة</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-label-sm text-label-sm text-outline font-mono bg-surface-container-low px-1.5 py-0.5 rounded">SKU: GLW-SRM-008-50</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<!-- Status Pill: Well stocked -->
+<div class="status-badge inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span class="font-label-sm text-label-sm">متوفر (24 قطعة)</span>
+</div>
+<!-- Inline Stock Stepper -->
+<div class="flex items-center gap-2 bg-surface-container-low px-2 py-1 rounded-full">
+<button aria-label="تقليل القطع" class="stepper-btn stepper-dec w-7 h-7 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface active:scale-90 transition-transform shadow-xs">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="stepper-val font-headline-sm text-headline-sm font-bold text-on-surface min-w-[20px] text-center" data-min="0">24</span>
+<button aria-label="زيادة القطع" class="stepper-btn stepper-inc w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center active:scale-90 transition-transform shadow-xs">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Row 4: Low stock (Riviera embroidered dress - Blue / L) -->
+<div class="variant-item bg-surface-container-lowest rounded-xl p-3 flex flex-col gap-2.5 shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] transition-all" data-sku="GLW-DRS-042-L" data-status="low">
+<div class="flex items-start gap-3">
+<div class="w-16 h-20 rounded-lg overflow-hidden bg-surface-container-high flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="Mediterranean cyan turquoise embroidered resort kaftan dress folded neatly on natural rattan surface with warm coastal sunbeams, boutique fashion item photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrzVAuBBe3T1xnaepyCcFxCLCetj06ujHH_l3q-VQNogLYw0VwCqedSwYZPnHsw959HstC8dgx-Cm3Lesfqp5JLcFWDliBsfBl8qBkS2ROSvIu5_WQwucN7o2S8cSj2XuE1IH5nkbGBTG8Ynhf8iXKIIXRrZmMO4L9qFIXComGdHD-YEu1AVKxSwlTgRgMDNUHY998yuQ_wXGlj3l1aze7oOBZlZnixT6B5sC_4A0"/>
+<span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-tertiary"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">قفطان بحري أزرق شاطئي</h3>
+<span class="font-headline-sm text-headline-sm text-primary font-bold whitespace-nowrap">2,100 <span class="font-label-sm text-label-sm">ج.م</span></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate mt-0.5">أزرق فيروزي / مقاس L</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-label-sm text-label-sm text-outline font-mono bg-surface-container-low px-1.5 py-0.5 rounded">SKU: GLW-DRS-042-L</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<!-- Status Pill: Low Stock -->
+<div class="status-badge inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[14px]">error_outline</span>
+<span class="font-label-sm text-label-sm">متبقي 3 قطع ⚠️</span>
+</div>
+<!-- Inline Stock Stepper -->
+<div class="flex items-center gap-2 bg-surface-container-low px-2 py-1 rounded-full">
+<button aria-label="تقليل القطع" class="stepper-btn stepper-dec w-7 h-7 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface active:scale-90 transition-transform shadow-xs">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="stepper-val font-headline-sm text-headline-sm font-bold text-on-surface min-w-[20px] text-center" data-min="0">3</span>
+<button aria-label="زيادة القطع" class="stepper-btn stepper-inc w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center active:scale-90 transition-transform shadow-xs">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Row 5: Well stocked (Summer Glow Body Mist 100ml) -->
+<div class="variant-item bg-surface-container-lowest rounded-xl p-3 flex flex-col gap-2.5 shadow-[0_4px_16px_-2px_rgba(164,60,18,0.05)] transition-all" data-sku="GLW-MST-330-100" data-status="available">
+<div class="flex items-start gap-3">
+<div class="w-16 h-20 rounded-lg overflow-hidden bg-surface-container-high flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="Elegant frosted glass mist spray bottle with delicate coral and golden fluid droplets around, warm coastal spa light, luxury fragrance product shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQP3qoN7kJ-ks37v76rBISW0PInuWzti3INVBmntHYyiE8qOaLVnji4laRI17rtFUMPel-beIhyUu52k6XKXaLRpBSRm-APONLSTxpBQNF60ls9LNlz-Mw6RTAFFP1G8bdHp8LQK8docIp9hQYdAavrA9bfDaqNk5oltEFodyDsPSSL1PYnmdjKem1aupKv-QSSBhIxcnJFXuZr9FsE7NdEm59BaJEJRBlqwn_dpo"/>
+<span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">معطر الجسم شمس الساحل</h3>
+<span class="font-headline-sm text-headline-sm text-primary font-bold whitespace-nowrap">640 <span class="font-label-sm text-label-sm">ج.م</span></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate mt-0.5">100 مل / بخاخ رذاذ الذهب</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-label-sm text-label-sm text-outline font-mono bg-surface-container-low px-1.5 py-0.5 rounded">SKU: GLW-MST-330-100</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<!-- Status Pill: Well stocked -->
+<div class="status-badge inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span class="font-label-sm text-label-sm">متوفر (18 قطعة)</span>
+</div>
+<!-- Inline Stock Stepper -->
+<div class="flex items-center gap-2 bg-surface-container-low px-2 py-1 rounded-full">
+<button aria-label="تقليل القطع" class="stepper-btn stepper-dec w-7 h-7 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface active:scale-90 transition-transform shadow-xs">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="stepper-val font-headline-sm text-headline-sm font-bold text-on-surface min-w-[20px] text-center" data-min="0">18</span>
+<button aria-label="زيادة القطع" class="stepper-btn stepper-inc w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center active:scale-90 transition-transform shadow-xs">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- 4. Stock History Bottom Sheet trigger & Mini Card -->
+<div class="px-margin-mobile mt-4">
+<div class="w-full bg-surface-container rounded-xl p-3.5 flex items-center justify-between shadow-[0_4px_16px_-2px_rgba(164,60,18,0.06)] active:scale-[0.99] transition-all cursor-pointer" id="trigger-history-btn" role="button" tabindex="0">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">history_toggle_off</span>
+</div>
+<div class="flex flex-col min-w-0 text-right">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold truncate">سجل حركات المخزون الأخيرة</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-bold">تدقيق</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate mt-0.5">
+            آخر تعديل: إضافة 10 قطع فستان ريفييرا بواسطة دار كنعان
+          </p>
+</div>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-lowest/80 flex items-center justify-center text-on-surface-variant flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">keyboard_arrow_left</span>
+</div>
+</div>
+</div>
+<!-- Barcode Scanner Modal Sheet (Hidden by default) -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/60 backdrop-blur-sm hidden items-end justify-center transition-opacity duration-300" id="barcode-modal">
+<div class="w-full max-w-md bg-surface rounded-t-[28px] p-5 flex flex-col gap-4 shadow-[0_-8px_32px_rgba(0,0,0,0.2)] animate-in slide-in-from-bottom duration-200">
+<div class="w-12 h-1 bg-outline-variant/60 rounded-full mx-auto"></div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-[20px]">qr_code_scanner</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">كاميرا مسح الباركود</h2>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-on-surface" id="close-scan-btn">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Simulated Camera Viewport -->
+<div class="relative w-full h-56 bg-inverse-surface rounded-2xl overflow-hidden flex flex-col items-center justify-center text-center p-4">
+<div class="absolute inset-8 rounded-xl border-2 border-dashed border-primary-container/80 flex items-center justify-center">
+<div class="w-full h-0.5 bg-primary-container shadow-[0_0_12px_#ff7f50] animate-pulse"></div>
+</div>
+<span class="material-symbols-outlined text-surface-container-lowest text-[36px] mb-2 opacity-80">photo_camera</span>
+<p class="font-body-sm text-body-sm text-surface-container-low max-w-[200px]">قم بتوجيه الكاميرا نحو باركود القطعة للبحث والتعديل الفوري</p>
+</div>
+<div class="flex items-center justify-between gap-3 pt-1">
+<button class="flex-1 py-3 px-4 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg font-bold text-center active:scale-95 transition-transform shadow-md" id="sim-scan-success">
+          محاكاة مسح (GLW-DRS-041-M)
+        </button>
+</div>
+</div>
+</div>
+<!-- Stock History Bottom Sheet (Hidden by default) -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/60 backdrop-blur-sm hidden items-end justify-center transition-opacity duration-300" id="history-sheet">
+<div class="w-full max-w-md bg-surface rounded-t-[28px] p-5 flex flex-col gap-3 shadow-[0_-8px_32px_rgba(0,0,0,0.2)] max-h-[751px] overflow-y-auto">
+<div class="w-12 h-1 bg-outline-variant/60 rounded-full mx-auto mb-1"></div>
+<div class="flex items-center justify-between pb-1">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">سجل حركات المخزون</h2>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant hover:text-on-surface" id="close-history-btn">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        سجل موثق بالوقت لجميع المبيعات، الإضافات الميدانية، والمرتجعات
+      </p>
+<!-- Logs Timeline List -->
+<div class="flex flex-col gap-2.5 mt-2">
+<!-- Log Item 1: Sale order -->
+<div class="p-3 rounded-xl bg-surface-container-lowest shadow-sm flex items-start justify-between gap-2">
+<div class="flex items-start gap-2.5">
+<div class="w-8 h-8 rounded-full bg-error-container text-on-error-container flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">sell</span>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md text-on-surface font-bold">مبيعات طلب #GLW-92841</span>
+<span class="font-label-sm text-label-sm text-error font-bold">-1</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">فستان ريفييرا مطرز (أبيض/M)</p>
+<span class="font-label-sm text-label-sm text-outline mt-1 block">منذ 14 دقيقة • تطبيق جلو</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">طلب مؤكد</span>
+</div>
+<!-- Log Item 2: Manual Stock Addition -->
+<div class="p-3 rounded-xl bg-surface-container-lowest shadow-sm flex items-start justify-between gap-2">
+<div class="flex items-start gap-2.5">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">add_circle</span>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md text-on-surface font-bold">تعديل يدوي في المتجر</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">+5</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">سيروم التوهج الشمسي (50 مل)</p>
+<span class="font-label-sm text-label-sm text-outline mt-1 block">منذ ساعتين • الموظفة سارة كمال</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container">استلام شحنة</span>
+</div>
+<!-- Log Item 3: Return Received -->
+<div class="p-3 rounded-xl bg-surface-container-lowest shadow-sm flex items-start justify-between gap-2">
+<div class="flex items-start gap-2.5">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">keyboard_return</span>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md text-on-surface font-bold">مرتجع مستلم ومفحوص</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">+1</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">قفطان بحري أزرق شاطئي (L)</p>
+<span class="font-label-sm text-label-sm text-outline mt-1 block">أمس 04:30 م • شحنة بوسطة</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">حالة ممتازة</span>
+</div>
+<!-- Log Item 4: Major batch restock -->
+<div class="p-3 rounded-xl bg-surface-container-lowest shadow-sm flex items-start justify-between gap-2">
+<div class="flex items-start gap-2.5">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">local_shipping</span>
+</div>
+<div>
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md text-on-surface font-bold">توريد دفعة صيف الإسكندرية</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">+10</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">فستان ريفييرا مطرز بواسطة دار كنعان</p>
+<span class="font-label-sm text-label-sm text-outline mt-1 block">أمس 11:15 ص • المشرف الإداري</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container">تأكيد ورشة</span>
+</div>
+</div>
+<button class="w-full mt-2 py-3 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md font-bold text-center active:scale-98 transition-transform" id="close-history-action">
+        إغلاق السجل
+      </button>
+</div>
+</div>
+<!-- Toast Notification Bar for Stock Updates -->
+<div class="fixed bottom-20 left-4 right-4 z-40 bg-inverse-surface text-inverse-on-surface px-4 py-3 rounded-2xl shadow-xl flex items-center justify-between opacity-0 pointer-events-none transition-all duration-300 translate-y-4" id="toast-notification">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary-container text-[20px]">check_circle</span>
+<span class="font-label-md text-label-md" id="toast-text">تم تحديث كمية المخزون بنجاح</span>
+</div>
+<span class="font-label-sm text-label-sm text-inverse-primary">فوري</span>
+</div>
+</div>
+<script>
+  (function() {
+    // Stepper interactive logic
+    const stepperContainers = document.querySelectorAll('.variant-item');
+    
+    function showToast(msg) {
+      const toast = document.getElementById('toast-notification');
+      const text = document.getElementById('toast-text');
+      if (!toast || !text) return;
+      text.textContent = msg;
+      toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2200);
+    }
+
+    function updatePill(variantCard, val) {
+      const badge = variantCard.querySelector('.status-badge');
+      if (!badge) return;
+
+      if (val === 0) {
+        variantCard.setAttribute('data-status', 'out');
+        badge.className = 'status-badge inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-error-container text-on-error-container';
+        badge.innerHTML = '<span class="material-symbols-outlined text-[14px]">cancel</span><span class="font-label-sm text-label-sm">نفد من المتجر ❌</span>';
+      } else if (val <= 3) {
+        variantCard.setAttribute('data-status', 'low');
+        badge.className = 'status-badge inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed';
+        badge.innerHTML = `<span class="material-symbols-outlined text-[14px]">error_outline</span><span class="font-label-sm text-label-sm">متبقي ${val} فقط ⚠️</span>`;
+      } else {
+        variantCard.setAttribute('data-status', 'available');
+        badge.className = 'status-badge inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container';
+        badge.innerHTML = `<span class="material-symbols-outlined text-[14px]">check_circle</span><span class="font-label-sm text-label-sm">متوفر (${val} قطعة)</span>`;
+      }
+    }
+
+    stepperContainers.forEach(card => {
+      const decBtn = card.querySelector('.stepper-dec');
+      const incBtn = card.querySelector('.stepper-inc');
+      const valEl = card.querySelector('.stepper-val');
+      const restockBtn = card.querySelector('.quick-restock-btn');
+
+      if (!valEl) return;
+
+      const refreshDisabledState = (current) => {
+        if (current <= 0) {
+          decBtn.setAttribute('disabled', 'true');
+          decBtn.classList.add('opacity-40', 'cursor-not-allowed');
+          valEl.classList.add('text-error');
+        } else {
+          decBtn.removeAttribute('disabled');
+          decBtn.classList.remove('opacity-40', 'cursor-not-allowed');
+          valEl.classList.remove('text-error');
+        }
+      };
+
+      if (decBtn) {
+        decBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          let current = parseInt(valEl.textContent.trim(), 10) || 0;
+          if (current > 0) {
+            current -= 1;
+            valEl.textContent = current;
+            refreshDisabledState(current);
+            updatePill(card, current);
+            showToast(`تم تعديل المخزون إلى ${current} قطعة`);
+          }
+        });
+      }
+
+      if (incBtn) {
+        incBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          let current = parseInt(valEl.textContent.trim(), 10) || 0;
+          current += 1;
+          valEl.textContent = current;
+          refreshDisabledState(current);
+          updatePill(card, current);
+          showToast(`تم زيادة المخزون إلى ${current} قطعة`);
+        });
+      }
+
+      if (restockBtn) {
+        restockBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          let current = 10;
+          valEl.textContent = current;
+          refreshDisabledState(current);
+          updatePill(card, current);
+          showToast(`تم إضافة 10 قطع فورية للمخزون`);
+          restockBtn.classList.add('hidden');
+        });
+      }
+    });
+
+    // Filtering chips logic
+    const chips = document.querySelectorAll('.filter-chip');
+    const items = document.querySelectorAll('.variant-item');
+
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        chips.forEach(c => {
+          c.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm');
+          c.classList.add('bg-surface-container', 'text-on-surface-variant');
+        });
+        chip.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        chip.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm');
+
+        const filter = chip.getAttribute('data-filter');
+        items.forEach(item => {
+          const itemStatus = item.getAttribute('data-status');
+          if (filter === 'all' || itemStatus === filter) {
+            item.style.display = 'flex';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Search filter logic
+    const searchInput = document.getElementById('search-input');
+    const clearSearch = document.getElementById('clear-search-btn');
+
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        const query = e.target.value.trim().toLowerCase();
+        if (query.length > 0) {
+          clearSearch.classList.remove('hidden');
+        } else {
+          clearSearch.classList.add('hidden');
+        }
+
+        items.forEach(item => {
+          const text = item.textContent.toLowerCase();
+          const sku = (item.getAttribute('data-sku') || '').toLowerCase();
+          if (text.includes(query) || sku.includes(query)) {
+            item.style.display = 'flex';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+
+      if (clearSearch) {
+        clearSearch.addEventListener('click', () => {
+          searchInput.value = '';
+          clearSearch.classList.add('hidden');
+          items.forEach(item => item.style.display = 'flex');
+        });
+      }
+    }
+
+    // Barcode scanner modal toggling
+    const openScanBtn = document.getElementById('open-scan-btn');
+    const closeScanBtn = document.getElementById('close-scan-btn');
+    const barcodeModal = document.getElementById('barcode-modal');
+    const simScanSuccess = document.getElementById('sim-scan-success');
+
+    function toggleModal(modal, show) {
+      if (!modal) return;
+      if (show) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      } else {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+    }
+
+    if (openScanBtn && barcodeModal) {
+      openScanBtn.addEventListener('click', () => toggleModal(barcodeModal, true));
+    }
+    if (closeScanBtn && barcodeModal) {
+      closeScanBtn.addEventListener('click', () => toggleModal(barcodeModal, false));
+    }
+    if (simScanSuccess && barcodeModal) {
+      simScanSuccess.addEventListener('click', () => {
+        toggleModal(barcodeModal, false);
+        showToast('تم التعرف على باركود: فستان ريفييرا مطرز');
+        if (searchInput) {
+          searchInput.value = 'GLW-DRS-041-M';
+          clearSearch.classList.remove('hidden');
+          items.forEach(item => {
+            if (item.getAttribute('data-sku') === 'GLW-DRS-041-M') {
+              item.style.display = 'flex';
+              item.classList.add('ring-2', 'ring-primary-container');
+              setTimeout(() => item.classList.remove('ring-2', 'ring-primary-container'), 2000);
+            } else {
+              item.style.display = 'none';
+            }
+          });
+        }
+      });
+    }
+
+    // Stock History Bottom Sheet toggling
+    const triggerHistory = document.getElementById('trigger-history-btn');
+    const historySheet = document.getElementById('history-sheet');
+    const closeHistoryBtn = document.getElementById('close-history-btn');
+    const closeHistoryAction = document.getElementById('close-history-action');
+
+    if (triggerHistory && historySheet) {
+      triggerHistory.addEventListener('click', () => toggleModal(historySheet, true));
+    }
+    if (closeHistoryBtn && historySheet) {
+      closeHistoryBtn.addEventListener('click', () => toggleModal(historySheet, false));
+    }
+    if (closeHistoryAction && historySheet) {
+      closeHistoryAction.addEventListener('click', () => toggleModal(historySheet, false));
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-4px_24px_-4px_rgba(164,60,18,0.08)]" data-active-classes="text-primary-container font-semibold"><div class="h-16 px-space-xs flex items-center justify-around"><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="seller-dashboard" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-label-sm">الرئيسية</span></a><a aria-current="page" class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 transition-colors text-primary-container font-semibold" data-path="products-catalog" href="#"><span class="material-symbols-outlined text-[24px]">inventory_2</span><span class="font-label-sm text-label-sm">المنتجات</span></a><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="orders-management" href="#"><span class="material-symbols-outlined text-[24px]">shopping_bag</span><span class="font-label-sm text-label-sm">الطلبات</span></a><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="earnings-wallet" href="#"><span class="material-symbols-outlined text-[24px]">account_balance_wallet</span><span class="font-label-sm text-label-sm">الأرباح</span></a><a class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="seller-more-menu" href="#"><span class="material-symbols-outlined text-[24px]">more_horiz</span><span class="font-label-sm text-label-sm">المزيد</span></a></div></nav></body></html>
